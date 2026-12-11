@@ -1,11 +1,11 @@
 "use client";
 
 import Link from "next/link";
-import { useCallback, useEffect, useRef, useState } from "react";
-import { CHAPTERS, CourseOutline } from "./CourseOutline";
+import { useCallback, useEffect, useRef, useState, type ReactNode } from "react";
+import { CHAPTERS, CourseOutline, type Chapter } from "./CourseOutline";
 import { SiteInfographic } from "./SiteInfographic";
 
-type Slide = {
+export type Slide = {
   id: string;
   topic: string;
   title: string;
@@ -13,6 +13,14 @@ type Slide = {
   scene?: "headline" | "congress" | "president" | "agencies" | "courts" | "record";
   quiz?: { options: string[]; correct: number; explanation: string };
   source?: string;
+  sourceUrl?: string;
+};
+
+export type PrimerCourse = {
+  slides: Slide[];
+  chapters: Chapter[];
+  description: string;
+  label: string;
 };
 
 const SLIDES: Slide[] = [
@@ -98,7 +106,12 @@ const ISSUES = [
   { label: "My commute", query: "transport" },
 ];
 
-export function CivicPrimer() {
+export function CivicPrimer({ course, renderExtra, finishAction, onRestart }: { course?: PrimerCourse; renderExtra?: (id: string) => ReactNode; finishAction?: ReactNode; onRestart?: () => void }) {
+  const slides = course?.slides ?? SLIDES;
+  const chapters = course?.chapters ?? CHAPTERS;
+  const related = course
+    ? { href: "/start-here", label: "← Go back to the basics" }
+    : { href: "/start-here/transport", label: "Try a real transport bill →" };
   const [index, setIndex] = useState(0);
   const [answers, setAnswers] = useState<Record<string, number>>({});
   const [issue, setIssue] = useState(0);
@@ -107,11 +120,11 @@ export function CivicPrimer() {
   const heading = useRef<HTMLHeadingElement>(null);
   const firstRender = useRef(true);
   const touch = useRef<{ x: number; y: number } | null>(null);
-  const slide = SLIDES[index];
+  const slide = slides[index];
   const answer = answers[slide.id];
   const revealed = answer !== undefined;
-  const last = index === SLIDES.length - 1;
-  const chapterIndex = CHAPTERS.findIndex((chapter) => chapter.lessons.some((lesson) => lesson.index === index));
+  const last = index === slides.length - 1;
+  const chapterIndex = chapters.findIndex((chapter) => chapter.lessons.some((lesson) => lesson.index === index));
 
   const chooseLesson = (target: number) => {
     if (mobileOutline.current) mobileOutline.current.open = false;
@@ -125,9 +138,9 @@ export function CivicPrimer() {
     if (slide.quiz && !revealed) {
       setAnswers((previous) => ({ ...previous, [slide.id]: -1 }));
     } else {
-      setIndex((previous) => Math.min(SLIDES.length - 1, previous + 1));
+      setIndex((previous) => Math.min(slides.length - 1, previous + 1));
     }
-  }, [slide, revealed]);
+  }, [slide, revealed, slides.length]);
   const back = useCallback(() => setIndex((previous) => Math.max(0, previous - 1)), []);
 
   useEffect(() => {
@@ -153,42 +166,44 @@ export function CivicPrimer() {
     <div className="grid flex-1 gap-6 min-[960px]:grid-cols-[224px_minmax(0,1fr)] min-[960px]:gap-8">
       <aside className="hidden self-start min-[960px]:sticky min-[960px]:top-8 min-[960px]:block" aria-labelledby="course-heading">
         <h2 id="course-heading" className="font-display text-2xl font-semibold text-navy-ink">Civics 101</h2>
-        <p className="mt-2 text-sm leading-relaxed text-gray-600">We’ll start with the news and work toward following an issue yourself.</p>
-        <p className="mb-6 mt-3 text-xs text-gray-500">{visited.size} of {SLIDES.length} lessons visited</p>
-        <CourseOutline index={index} visited={visited} onChoose={chooseLesson} />
+        <p className="mt-2 text-sm leading-relaxed text-gray-600">{course?.description ?? "We’ll start with the news and work toward following an issue yourself."}</p>
+        <Link href={related.href} className="mt-3 inline-flex min-h-10 items-center text-sm font-semibold text-navy-ink underline underline-offset-4 hover:text-crimson-ink">{related.label}</Link>
+        <p className="mb-6 mt-3 text-xs text-gray-500">{visited.size} of {slides.length} lessons visited</p>
+        <CourseOutline index={index} visited={visited} onChoose={chooseLesson} chapters={chapters} />
       </aside>
 
       <div className="mx-auto flex w-full min-w-0 max-w-2xl flex-col">
         <details ref={mobileOutline} className="primer-mobile-outline group mb-4 rounded-2xl border border-gray-200 bg-surface min-[960px]:hidden">
           <summary className="flex min-h-12 cursor-pointer list-none items-center justify-between gap-3 px-4 py-3 text-sm text-navy-ink [&::-webkit-details-marker]:hidden">
             <span className="font-semibold">Civics 101 <span className="ml-1 font-normal text-gray-600">· Course outline</span></span>
-            <span className="flex shrink-0 items-center gap-2 text-xs text-gray-500">{chapterIndex + 1} / {CHAPTERS.length}<svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.5" className="transition-transform group-open:rotate-180 motion-reduce:transition-none" aria-hidden="true"><path d="m4 6 4 4 4-4" /></svg></span>
+            <span className="flex shrink-0 items-center gap-2 text-xs text-gray-500">{chapterIndex + 1} / {chapters.length}<svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.5" className="transition-transform group-open:rotate-180 motion-reduce:transition-none" aria-hidden="true"><path d="m4 6 4 4 4-4" /></svg></span>
           </summary>
           <div className="border-t border-gray-200 px-4 py-5">
-            <p className="mb-5 text-xs text-gray-500">{visited.size} of {SLIDES.length} lessons visited. You can start wherever you like.</p>
-            <CourseOutline index={index} visited={visited} onChoose={chooseLesson} />
+            <p className="mb-5 text-xs text-gray-500">{visited.size} of {slides.length} lessons visited. You can start wherever you like.</p>
+            <CourseOutline index={index} visited={visited} onChoose={chooseLesson} chapters={chapters} />
+            <Link href={related.href} className="mt-5 inline-flex min-h-10 items-center text-sm font-semibold text-navy-ink underline underline-offset-4">{related.label}</Link>
           </div>
         </details>
 
-        <div role="region" aria-roledescription="carousel" aria-label="A short introduction to Philippine politics" className="flex flex-1 flex-col">
+        <div role="region" aria-roledescription="carousel" aria-label={course?.label ?? "A short introduction to Philippine politics"} className="flex flex-1 flex-col">
           <div className="primer-progress mb-5">
             <div className="mb-3 flex items-center justify-between gap-3 text-xs text-gray-600">
               <p>{slide.topic}</p>
-              <p className="shrink-0 tabular-nums" aria-hidden="true">{index + 1} / {SLIDES.length}</p>
+              <p className="shrink-0 tabular-nums" aria-hidden="true">{index + 1} / {slides.length}</p>
             </div>
-            <div role="progressbar" aria-label="Guide progress" aria-valuemin={1} aria-valuemax={SLIDES.length} aria-valuenow={index + 1} aria-valuetext={`Step ${index + 1} of ${SLIDES.length}`} className="flex gap-1.5">
-              {SLIDES.map((item, i) => <span key={item.id} className={`h-1 flex-1 rounded-full ${i === index ? "bg-navy-ink" : visited.has(i) ? "bg-navy-ink/40" : "bg-gray-200"}`} />)}
+            <div role="progressbar" aria-label="Guide progress" aria-valuemin={1} aria-valuemax={slides.length} aria-valuenow={index + 1} aria-valuetext={`Step ${index + 1} of ${slides.length}`} className="flex gap-1.5">
+              {slides.map((item, i) => <span key={item.id} className={`h-1 flex-1 rounded-full ${i === index ? "bg-navy-ink" : visited.has(i) ? "bg-navy-ink/40" : "bg-gray-200"}`} />)}
             </div>
           </div>
 
           <section
             key={slide.id}
             aria-roledescription="slide"
-            aria-label={`Step ${index + 1} of ${SLIDES.length}`}
+            aria-label={`Step ${index + 1} of ${slides.length}`}
             className="primer-slide flex flex-1 flex-col justify-center rounded-3xl border border-gray-200 bg-surface p-5 sm:p-8"
             onTouchStart={(event) => {
               touch.current = null;
-              if (event.touches.length !== 1 || (event.target as HTMLElement).closest("button, a, summary")) return;
+              if (event.touches.length !== 1 || (event.target as HTMLElement).closest("button, a, summary, input, textarea, select, label, [contenteditable]")) return;
               const point = event.touches[0];
               touch.current = { x: point.clientX, y: point.clientY };
             }}
@@ -208,6 +223,7 @@ export function CivicPrimer() {
 
             {slide.scene && <Scene kind={slide.scene} />}
             {slide.id === "using-site" && <SiteInfographic />}
+            {renderExtra?.(slide.id)}
 
             {slide.quiz && (
               <div className="primer-questions mt-6">
@@ -225,7 +241,7 @@ export function CivicPrimer() {
               </div>
             )}
 
-            {last && (
+            {last && !course && (
               <div className="mt-6">
                 <div role="group" aria-label="Choose an issue to follow" className="grid grid-cols-2 gap-3">
                   {ISSUES.map((item, i) => (
@@ -233,6 +249,7 @@ export function CivicPrimer() {
                   ))}
                 </div>
                 <p className="mt-5 text-sm leading-relaxed text-gray-600">You can save bills to your Watchlist without an account.</p>
+                <Link href={related.href} className="mt-3 inline-block py-2 text-sm font-semibold text-navy-ink underline underline-offset-4">{related.label}</Link>
               </div>
             )}
           </section>
@@ -240,15 +257,15 @@ export function CivicPrimer() {
           <div className={`primer-controls mt-5 flex items-center gap-4 ${index === 0 ? "justify-end" : "justify-between"}`} aria-label="Guide controls">
             <button type="button" onClick={back} disabled={index === 0} className="min-h-12 rounded-xl px-4 text-sm font-semibold text-gray-600 hover:bg-gray-100 disabled:hidden">← Back</button>
             {last ? (
-              <Link href={`/receipts?q=${encodeURIComponent(ISSUES[issue].query)}`} className="flex min-h-12 items-center justify-center gap-3 rounded-xl bg-crimson px-5 py-3 text-sm font-semibold text-white hover:bg-red-900">Show me the bills <span aria-hidden="true">→</span></Link>
+              finishAction ?? <Link href={`/receipts?q=${encodeURIComponent(ISSUES[issue].query)}`} className="flex min-h-12 items-center justify-center gap-3 rounded-xl bg-crimson px-5 py-3 text-sm font-semibold text-white hover:bg-red-900">Show me the bills <span aria-hidden="true">→</span></Link>
             ) : (
               <button type="button" onClick={next} className="flex min-h-12 items-center justify-center gap-3 rounded-xl bg-crimson px-5 py-3 text-sm font-semibold text-white hover:bg-red-900">{index === 0 ? "Walk me through it" : slide.quiz && !revealed ? "Show me why" : slide.id === "using-site" ? "Let’s pick an issue" : "Next"}<span aria-hidden="true">→</span></button>
             )}
           </div>
 
           {slide.id !== "using-site" && <div className="primer-hint flex min-h-12 items-center justify-center py-3 text-center text-xs leading-relaxed text-gray-500">
-            {slide.source ? <a href="https://lawphil.net/consti/cons1987.html" target="_blank" rel="noreferrer" className="underline underline-offset-4 hover:text-navy-ink">1987 Constitution · {slide.source} ↗</a>
-              : last ? <button type="button" onClick={() => { setAnswers({}); setIssue(0); setVisited(new Set([0])); setIndex(0); }} className="min-h-8 px-3 underline underline-offset-4 hover:text-navy-ink">Go through it again</button>
+            {slide.source ? <a href={slide.sourceUrl ?? "https://lawphil.net/consti/cons1987.html"} target="_blank" rel="noreferrer" className="underline underline-offset-4 hover:text-navy-ink">{slide.sourceUrl ? slide.source : `1987 Constitution · ${slide.source}`} ↗</a>
+              : last ? <button type="button" onClick={() => { setAnswers({}); setIssue(0); setVisited(new Set([0])); setIndex(0); onRestart?.(); }} className="min-h-8 px-3 underline underline-offset-4 hover:text-navy-ink">Go through it again</button>
               : <p>You can swipe or use the arrow keys, and go at your own pace.</p>}
           </div>}
         </div>

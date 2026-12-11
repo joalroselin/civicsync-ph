@@ -7,7 +7,8 @@ import type { SocialLink } from "@/lib/content";
 
 /** The primer gets a quiet, full-page frame; other pages keep their navigation. */
 export function SiteFrame({ children, announcement, socialLinks }: { children: React.ReactNode; announcement: React.ReactNode; socialLinks: SocialLink[] }) {
-  const focused = usePathname() === "/start-here";
+  const pathname = usePathname();
+  const focused = pathname === "/start-here" || pathname.startsWith("/start-here/");
   return (
     <>
       <div className="md:flex">

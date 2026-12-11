@@ -11,6 +11,7 @@ const BASE = (process.argv[2] ?? "http://localhost:3000").replace(/\/$/, "");
 const checks: { path: string; status?: number[]; contains?: string; type?: string }[] = [
   { path: "/", contains: "Latest from Congress" },
   { path: "/start-here", contains: "Walk me through it" },
+  { path: "/start-here/transport", contains: "Walk through a real bill" },
   { path: "/receipts?q=rice", contains: "Receipts" },
   { path: "/bills/SBN-1294", contains: "SB 1294" },
   { path: "/bills/HB08476", contains: "Now law" },

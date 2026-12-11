@@ -1,4 +1,4 @@
-type Chapter = {
+export type Chapter = {
   title: string;
   description: string;
   lessons: { index: number; label: string }[];
@@ -32,17 +32,17 @@ export const CHAPTERS: Chapter[] = [
   },
 ];
 
-export function CourseOutline({ index, visited, onChoose }: { index: number; visited: ReadonlySet<number>; onChoose: (index: number) => void }) {
+export function CourseOutline({ index, visited, onChoose, chapters = CHAPTERS }: { index: number; visited: ReadonlySet<number>; onChoose: (index: number) => void; chapters?: Chapter[] }) {
   return (
     <nav aria-label="Civics 101 course outline">
       <ol>
-        {CHAPTERS.map((chapter, i) => {
+        {chapters.map((chapter, i) => {
           const current = chapter.lessons.some((lesson) => lesson.index === index);
           const seen = chapter.lessons.filter((lesson) => visited.has(lesson.index)).length;
           const allSeen = seen === chapter.lessons.length;
           return (
             <li key={chapter.title} className="relative pb-5 pl-10 last:pb-0">
-              {i < CHAPTERS.length - 1 && <span aria-hidden="true" className={`absolute bottom-0 left-[13px] top-7 w-px ${allSeen ? "bg-navy-ink/40" : "bg-gray-200"}`} />}
+              {i < chapters.length - 1 && <span aria-hidden="true" className={`absolute bottom-0 left-[13px] top-7 w-px ${allSeen ? "bg-navy-ink/40" : "bg-gray-200"}`} />}
               <button
                 type="button"
                 onClick={() => onChoose(chapter.lessons[0].index)}
