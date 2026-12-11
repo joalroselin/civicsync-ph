@@ -4,6 +4,7 @@ import { PageHeader } from "../components/PageHeader";
 import { CopyButton } from "./CopyButton";
 import { ENQUIRY_SUBJECTS, getPressKit, getSiteSettings, mailtoHref, type SiteSettings } from "@/lib/content";
 import { formatDate } from "@/lib/format";
+import { getTrackerStats } from "@/lib/trackerStats";
 
 export const metadata: Metadata = {
   title: "Press kit",
@@ -12,14 +13,14 @@ export const metadata: Metadata = {
 
 const SITE_URL = "https://civicsync-ph-gamma.vercel.app";
 const REPO_URL = "https://github.com/joalroselin/civicsync-ph";
-function facts(stats: SiteSettings["stats"], social: SiteSettings["socialLinks"]): [string, React.ReactNode][] {
+function facts(social: SiteSettings["socialLinks"]): [string, React.ReactNode][] {
   return [
     ["Launched", "September 2026"],
     ["Built by", "HelloJoal, independent developer"],
     ["Price", "Free, no account required"],
     ["Platform", "Web app, installable on phones and desktops (PWA)"],
     ["Coverage", "13 congresses: 8th to 20th (1987 to present)"],
-    ["Records", `${stats.totalRecords} legislative records; ${stats.currentCongressBills} bills in the current 20th Congress`],
+    ...getTrackerStats().map(stat => [stat.label, `${stat.value === null ? "Unavailable" : stat.value.toLocaleString("en-PH")}${stat.asOf ? ` (as of ${formatDate(stat.asOf)})` : ""}`] as [string, React.ReactNode]),
     ["Live status", "20th Congress bills (status, committee, summaries)"],
     ["Data sources", "BetterGov Open Congress API; BatasWatch"],
     ["Website", <a key="w" href={SITE_URL} className="text-navy-ink underline">{SITE_URL.replace("https://", "")}</a>],
@@ -97,11 +98,11 @@ const COLORS = [
   { name: "Flag yellow", hex: "#FCD116", use: "Small highlights", text: "text-[#111827]" },
 ];
 
-/** Copy (descriptions, FAQ, contact, figures) is edited in Sanity Studio; see lib/content.ts. */
+/** Descriptions, FAQ and contact come from Sanity; figures follow the nightly tracker data. */
 export default async function PressPage() {
   const [press, settings] = await Promise.all([getPressKit(), getSiteSettings()]);
   const CONTACT_EMAIL = settings.contactEmail;
-  const FACTS = facts(settings.stats, settings.socialLinks);
+  const FACTS = facts(settings.socialLinks);
 
   return (
     <main className="px-5 pb-12 md:pt-4">
@@ -147,9 +148,6 @@ export default async function PressPage() {
             </div>
           ))}
         </dl>
-        {settings.stats.asOf && (
-          <p className="mt-2 text-xs text-gray-500">Record counts as of {formatDate(settings.stats.asOf)}.</p>
-        )}
       </Section>
 
       <Section title="Key features">

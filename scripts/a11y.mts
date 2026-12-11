@@ -9,6 +9,7 @@
 import { existsSync, readFileSync } from "node:fs";
 import { createRequire } from "node:module";
 import puppeteer from "puppeteer-core";
+import { COURSES } from "../app/start-here/curriculum.ts";
 
 const BASE = (process.argv[2] ?? "http://localhost:3000").replace(/\/$/, "");
 const chrome = [process.env.CHROME_PATH, "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome", "/usr/bin/google-chrome", "/usr/bin/google-chrome-stable"].find(
@@ -17,7 +18,7 @@ const chrome = [process.env.CHROME_PATH, "/Applications/Google Chrome.app/Conten
 if (!chrome) throw new Error("Chrome not found; set CHROME_PATH");
 const axeSource = readFileSync(createRequire(import.meta.url).resolve("axe-core/axe.min.js"), "utf8");
 
-const pages = ["/", "/start-here", "/start-here/transport", "/receipts", "/receipts?q=rice", "/receipts?q=SB%201294", "/bills/SBN-1294", "/bills/HB08476", "/people/01K5S6MAZ4YBST5GDJV827A0J8", "/topics", "/topics/health", "/laws", "/data", "/changes", "/feeds", "/lawmakers", "/compare?ids=01K5S6MAZ4YBST5GDJV827A0J8,01K5ST4BN36DFQBX19ZHFDCXPM", "/how-bills-become-law", "/watchlist", "/about", "/get-involved", "/press", "/privacy", "/offline", "/not-a-page"];
+const pages = ["/", ...COURSES.map(course => course.href), "/receipts", "/receipts?q=rice", "/receipts?q=SB%201294", "/bills/SBN-1294", "/bills/HB08476", "/people/01K5S6MAZ4YBST5GDJV827A0J8", "/topics", "/topics/health", "/laws", "/data", "/changes", "/feeds", "/lawmakers", "/compare?ids=01K5S6MAZ4YBST5GDJV827A0J8,01K5ST4BN36DFQBX19ZHFDCXPM", "/how-bills-become-law", "/watchlist", "/about", "/get-involved", "/press", "/privacy", "/offline", "/not-a-page"];
 
 const browser = await puppeteer.launch({ executablePath: chrome, headless: true, args: ["--no-sandbox"] });
 let failures = 0;

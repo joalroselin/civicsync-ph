@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { PortableText, type PortableTextComponents } from "@portabletext/react";
-import { getAboutPage, getSiteSettings } from "@/lib/content";
+import { getAboutPage } from "@/lib/content";
+import { getTrackerStats, sharedStatsDate } from "@/lib/trackerStats";
 import { formatDate } from "@/lib/format";
 import { PageHeader } from "../components/PageHeader";
 import { Credit } from "../components/Credit";
@@ -54,8 +55,9 @@ const components: PortableTextComponents = {
 };
 
 export default async function AboutPage() {
-  const [about, settings] = await Promise.all([getAboutPage(), getSiteSettings()]);
-  const { stats } = settings;
+  const about = await getAboutPage();
+  const stats = getTrackerStats();
+  const asOf = sharedStatsDate(stats);
 
   return (
     <main className="px-5 pb-12 md:pt-4">
@@ -67,12 +69,14 @@ export default async function AboutPage() {
           <p className="mt-3 text-base leading-relaxed text-gray-700 md:text-lg">{about.intro}</p>
         </section>
 
-        <dl className="mt-4 grid grid-cols-3 gap-3">
-          <Stat value="13" label="congresses since 1987" />
-          <Stat value={stats.totalRecords} label="legislative records" />
-          <Stat value={stats.currentCongressBills} label="bills this Congress" />
-        </dl>
-        {stats.asOf && <p className="mt-1.5 text-right text-[11px] text-gray-500">Figures as of {formatDate(stats.asOf)}</p>}
+        <section className="mt-6" aria-labelledby="tracker-figures-heading">
+          <h2 id="tracker-figures-heading" className="text-sm font-semibold text-navy-ink">Our 20th Congress tracker</h2>
+          <dl className="mt-3 grid grid-cols-3 gap-3">
+            {stats.map(stat => <Stat key={stat.key} value={stat.value === null ? "Unavailable" : stat.value.toLocaleString("en-PH")} label={stat.label} asOf={asOf ? null : stat.asOf} />)}
+          </dl>
+          {asOf && <p className="mt-2 text-right text-xs text-gray-500">Figures as of <time dateTime={asOf}>{formatDate(asOf)}</time></p>}
+          <p className="mt-3 text-xs leading-relaxed text-gray-500">These figures and their dates come from the saved data refreshed by our nightly run. <Link href="/data" className="text-navy-ink underline underline-offset-4">View data and coverage</Link>.</p>
+        </section>
 
         <article className="mt-8">
           <PortableText value={about.body} components={components} />
@@ -95,13 +99,14 @@ export default async function AboutPage() {
   );
 }
 
-function Stat({ value, label }: { value: string; label: string }) {
+function Stat({ value, label, asOf }: { value: string; label: string; asOf: string | null }) {
   return (
     <div className="rounded-2xl bg-surface p-3 text-center ring-1 ring-gray-200/70 md:p-4">
       <dt className="sr-only">{label}</dt>
       <dd>
         <span className="block font-display text-xl font-semibold text-navy-ink md:text-2xl">{value}</span>
         <span className="mt-0.5 block text-[11px] leading-tight text-gray-500 md:text-xs">{label}</span>
+        {asOf && <span className="mt-2 block text-[10px] text-gray-500">As of <time dateTime={asOf}>{formatDate(asOf)}</time></span>}
       </dd>
     </div>
   );

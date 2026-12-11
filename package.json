@@ -11,6 +11,7 @@
     "typecheck": "tsc --noEmit",
     "roadmap": "node --env-file-if-exists=.env.local scripts/roadmap.mts",
     "a11y": "node scripts/a11y.mts",
+    "civics": "node scripts/civics.mts",
     "extension:zip": "cd extension && rm -f ../civicsync-extension.zip && zip -qr ../civicsync-extension.zip . -x README.md",
     "start:offline": "BATASWATCH_BASE=http://127.0.0.1:9 next start -p 3100"
   },

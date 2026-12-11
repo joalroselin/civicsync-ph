@@ -1,6 +1,7 @@
 import type { MetadataRoute } from "next";
 import { SITE_URL } from "@/lib/site";
 import { listMeasures, listPolicyAreas, toBatasWatchNumber } from "@/lib/batasWatch";
+import { COURSES } from "./start-here/curriculum";
 
 /**
  * Every 20th Congress bill and every lawmaker, so search engines can find
@@ -44,7 +45,8 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
 
   const pages: MetadataRoute.Sitemap = [
     { url: SITE_URL, changeFrequency: "daily", priority: 1 },
-    ...["start-here", "start-here/transport", "receipts", "lawmakers", "laws", "data", "changes", "topics", "feeds", "how-bills-become-law", "about", "get-involved", "press", "privacy"].map((p) => ({ url: `${SITE_URL}/${p}`, changeFrequency: "weekly" as const, priority: 0.6 })),
+    ...COURSES.map(course => ({ url: `${SITE_URL}${course.href}`, changeFrequency: "weekly" as const, priority: 0.6 })),
+    ...["receipts", "lawmakers", "laws", "data", "changes", "topics", "feeds", "how-bills-become-law", "about", "get-involved", "press", "privacy"].map((p) => ({ url: `${SITE_URL}/${p}`, changeFrequency: "weekly" as const, priority: 0.6 })),
   ];
   const bills = (subtype: "SB" | "HB", max: number): MetadataRoute.Sitemap =>
     Array.from({ length: max }, (_, i) => ({

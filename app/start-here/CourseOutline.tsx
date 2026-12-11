@@ -41,12 +41,12 @@ export function CourseOutline({ index, visited, onChoose, chapters = CHAPTERS }:
           const seen = chapter.lessons.filter((lesson) => visited.has(lesson.index)).length;
           const allSeen = seen === chapter.lessons.length;
           return (
-            <li key={chapter.title} className="relative pb-5 pl-10 last:pb-0">
+            <li key={chapter.title} className="relative pb-4 pl-10 last:pb-0">
               {i < chapters.length - 1 && <span aria-hidden="true" className={`absolute bottom-0 left-[13px] top-7 w-px ${allSeen ? "bg-navy-ink/40" : "bg-gray-200"}`} />}
               <button
                 type="button"
                 onClick={() => onChoose(chapter.lessons[0].index)}
-                aria-label={`${chapter.title}${allSeen ? ", all lessons visited" : ""}`}
+                aria-label={`${chapter.title}${allSeen ? ", all steps visited" : ""}`}
                 className="group -my-1 block min-h-11 w-full rounded-lg py-1 text-left"
               >
                 <span aria-hidden="true" className={`absolute left-0 top-0 grid h-7 w-7 place-items-center rounded-full border text-xs font-semibold ${current ? "border-navy bg-navy text-white ring-4 ring-navy-ink/10" : allSeen ? "border-navy-ink/40 text-navy-ink" : "border-gray-200 bg-paper text-gray-500"}`}>

@@ -47,6 +47,7 @@ const tokens = (s: string) =>
     .filter(Boolean);
 
 export const indexDate = () => load().date;
+export const indexStats = () => ({ total: load().bills.length, date: load().date });
 export const indexedBill = (number: string) => load().byNumber.get(number) ?? null;
 
 const STOP = new Set(["the", "of", "and", "an", "a", "act", "for", "to", "in", "on", "bill"]);

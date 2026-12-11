@@ -3,15 +3,15 @@
 import Link from "next/link";
 import { useState } from "react";
 import { CivicPrimer, type PrimerCourse } from "../CivicPrimer";
-import { formatDate } from "@/lib/format";
+import { SavedBillStatus, lessonAction } from "../LessonElements";
+import { SOURCES, type BillLessonRecord } from "../curriculum";
 
-const PDF = "https://docs.congress.hrep.online/legisdocs/basic_20/HB11345.pdf";
-const HOUSE = "https://www.congress.gov.ph/index.php/committees/committee/view/E509";
+const PDF = SOURCES.commuterBill;
+const HOUSE = SOURCES.transportCommittee;
 const BILL = "/bills/HB11345";
 
-export type TransportRecord = { status: string | null; asOf: string | null };
-
 const COURSE: PrimerCourse = {
+  id: "transport",
   label: "Walk through a real transport bill",
   description: "Let’s use a commuter-rights proposal to practise reading a real bill.",
   chapters: [
@@ -77,12 +77,10 @@ const COURSE: PrimerCourse = {
 
 const textLink = "font-semibold text-navy-ink underline underline-offset-4 hover:text-crimson-ink";
 
-export function TransportLesson({ record }: { record: TransportRecord }) {
+export function TransportLesson({ record }: { record: BillLessonRecord }) {
   const [checkedStatus, setCheckedStatus] = useState(false);
   const [refundAnswer, setRefundAnswer] = useState<number | null>(null);
   const complete = checkedStatus && refundAnswer === 0;
-  const actionDates = record.status?.match(/\b\d{4}-\d{2}-\d{2}\b/g)?.sort() ?? [];
-  const actionDate = actionDates.at(-1);
 
   const renderExtra = (id: string) => {
     if (id === "transport-trip") return (
@@ -123,17 +121,7 @@ export function TransportLesson({ record }: { record: TransportRecord }) {
         <p className="mt-3 text-sm leading-relaxed text-gray-700">The text names the Department of Transportation, the transport franchising board, and local governments.</p>
       </div>
     );
-    if (id === "transport-status") return (
-      <div className="mt-6 rounded-2xl bg-gray-50 p-5">
-        <p className="text-xs font-semibold text-gray-500">CivicSync’s saved record · HB 11345</p>
-        {record.status ? <p className="mt-3 text-base leading-relaxed text-navy-ink">{record.status.split(/(\b\d{4}-\d{2}-\d{2}\b)/g).map((part, i) => /^\d{4}-\d{2}-\d{2}$/.test(part) ? <span key={i} className="whitespace-nowrap">{part}</span> : part)}</p> : <p className="mt-3 text-sm leading-relaxed text-gray-700">There isn’t a saved status to show right now. Use the bill page or the House listing to check.</p>}
-        <dl className="mt-4 grid gap-3 border-t border-gray-200 pt-4 text-sm sm:grid-cols-2">
-          <div><dt className="text-xs text-gray-500">Saved copy refreshed</dt><dd className="mt-1 text-gray-800">{record.asOf ? <time dateTime={record.asOf}>{formatDate(record.asOf)}</time> : "Date unavailable"}</dd></div>
-          <div><dt className="text-xs text-gray-500">Latest date in this status</dt><dd className="mt-1 text-gray-800">{actionDate ? <time dateTime={actionDate}>{formatDate(actionDate)}</time> : "No action date supplied"}</dd></div>
-        </dl>
-        <Link href={BILL} target="_blank" rel="noreferrer" className={`mt-3 inline-block py-2 text-sm ${textLink}`}>Open the bill’s record ↗</Link>
-      </div>
-    );
+    if (id === "transport-status") return <SavedBillStatus record={record} />;
     if (id === "transport-check-status") return (
       <div className="mt-5">
         <Link href={BILL} target="_blank" rel="noreferrer" className={`inline-block py-3 text-base ${textLink}`}>Open HB 11345’s record ↗</Link>
@@ -161,9 +149,10 @@ export function TransportLesson({ record }: { record: TransportRecord }) {
           {refundAnswer === 0 && !checkedStatus && <p>That matches the provision. Use Back to check the bill’s status and date as well.</p>}
           {complete && <p className="border-l-2 border-flag-yellow pl-3">You’ve practised checking a bill’s record and matching a claim to its wording. You can use the same steps with another bill.</p>}
         </div>
+        <Link href="/receipts?q=transport" className={`mt-3 inline-block py-2 text-sm ${textLink}`}>Explore transport bills</Link>
       </div>
     );
   };
 
-  return <CivicPrimer course={COURSE} renderExtra={renderExtra} finishAction={<Link href="/receipts?q=transport" className="flex min-h-12 items-center justify-center gap-3 rounded-xl bg-crimson px-4 py-3 text-sm font-semibold text-white hover:bg-red-900">Explore transport bills <span aria-hidden="true">→</span></Link>} onRestart={() => { setCheckedStatus(false); setRefundAnswer(null); }} />;
+  return <CivicPrimer course={COURSE} renderExtra={renderExtra} finishAction={<Link href="/start-here/claims" className={lessonAction}>Check a claim <span aria-hidden="true">→</span></Link>} onRestart={() => { setCheckedStatus(false); setRefundAnswer(null); }} />;
 }

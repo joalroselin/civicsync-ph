@@ -44,8 +44,9 @@ export const siteSettings = defineType({
     }),
     defineField({
       name: "stats",
-      title: "Headline numbers",
-      description: "Used on the About and Press pages. Update when the figures change.",
+      title: "Legacy headline numbers",
+      description: "Retained for reference. About and Press now use nightly tracker snapshots and their source dates.",
+      readOnly: true,
       type: "object",
       fields: [
         defineField({ name: "currentCongressBills", title: "Bills in the current Congress", type: "string", placeholder: "13,600+" }),
