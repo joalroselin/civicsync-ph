@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-10-26T22:54:54.695Z",
+ "generatedAt": "2026-12-11T22:43:31.762Z",
  "congress": 20,
- "billsScanned": 14020,
+ "billsScanned": 14146,
  "members": [
   {
    "id": "01K5ST3ZMKVXZKBCWK4MKFBZFN",
@@ -165,7 +165,7 @@
    "committees": [
     {
      "name": "JUSTICE",
-     "count": 7
+     "count": 9
     },
     {
      "name": "WAYS AND MEANS",
@@ -197,8 +197,13 @@
     }
    ],
    "filedThisCongress": 451,
-   "becameLaw": 4,
+   "becameLaw": 5,
    "laws": [
+    {
+     "number": "HB10971",
+     "ra": "12326",
+     "title": "AN ACT FIXING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN TO FIVE (5) YEARS, AMENDING REPUBLIC ACT NO. 12232 OR “AN ACT SETTING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN, AND FOR OTHER PURPOSES”"
+    },
     {
      "number": "HB08476",
      "ra": "12325",
@@ -282,7 +287,7 @@
     },
     {
      "name": "BASIC EDUCATION AND CULTURE",
-     "count": 39
+     "count": 40
     }
    ]
   },
@@ -398,18 +403,18 @@
    "congresses": [
     {
      "congress": 20,
-     "bills": 61
+     "bills": 64
     }
    ],
-   "filedThisCongress": 61,
+   "filedThisCongress": 64,
    "becameLaw": 0,
    "laws": [],
-   "totalOnRecord": 61,
+   "totalOnRecord": 64,
    "congressesServed": 1,
    "topTopics": [
     {
      "label": "Health",
-     "count": 17
+     "count": 20
     },
     {
      "label": "Public Order and Safety",
@@ -489,11 +494,11 @@
      "count": 13
     },
     {
-     "label": "Health",
+     "label": "Environment and Natural Resources",
      "count": 6
     },
     {
-     "label": "Environment and Natural Resources",
+     "label": "Health",
      "count": 6
     },
     {
@@ -556,14 +561,14 @@
      "title": "AN ACT ALLOWING THE DEPARTMENT OF EDUCATION THE FLEXIBILITY TO DETERMINE THE PEDAGOGICAL APPROACHES TO BE IMPLEMENTED IN THE BASIC EDUCATION CURRICULUM, AMENDING FOR THE PURPOSE SECTION 5 OF REPUBLIC ACT NO. 10533, OR THE \"ENHANCED BASIC EDUCATION ACT OF 2013\""
     },
     {
-     "number": "HB04745",
-     "ra": "12321",
-     "title": "AN ACT ESTABLISHING PUBLIC BASIC EDUCATION SCHOOLS IN GEOGRAPHICALLY ISOLATED AND DISADVANTAGED AND CONFLICT-AFFECTED AREAS, PROVIDING ACCESS ROADS LEADING TO LAST MILE SCHOOLS, AND APPROPRIATING FUNDS THEREFOR"
-    },
-    {
      "number": "HB04058",
      "ra": "12314",
      "title": "AN ACT APPROPRIATING FUNDS FOR THE OPERATION OF THE GOVERNMENT OF THE REPUBLIC OF THE PHILIPPINES FROM JANUARY ONE TO DECEMBER THIRTY ONE, TWO THOUSAND AND TWENTY SIX"
+    },
+    {
+     "number": "HB04745",
+     "ra": "12321",
+     "title": "AN ACT ESTABLISHING PUBLIC BASIC EDUCATION SCHOOLS IN GEOGRAPHICALLY ISOLATED AND DISADVANTAGED AND CONFLICT-AFFECTED AREAS, PROVIDING ACCESS ROADS LEADING TO LAST MILE SCHOOLS, AND APPROPRIATING FUNDS THEREFOR"
     }
    ],
    "totalOnRecord": 275,
@@ -726,8 +731,13 @@
     }
    ],
    "filedThisCongress": 20,
-   "becameLaw": 1,
+   "becameLaw": 2,
    "laws": [
+    {
+     "number": "HB10971",
+     "ra": "12326",
+     "title": "AN ACT FIXING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN TO FIVE (5) YEARS, AMENDING REPUBLIC ACT NO. 12232 OR “AN ACT SETTING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN, AND FOR OTHER PURPOSES”"
+    },
     {
      "number": "HB08476",
      "ra": "12325",
@@ -790,8 +800,13 @@
     }
    ],
    "filedThisCongress": 112,
-   "becameLaw": 1,
+   "becameLaw": 2,
    "laws": [
+    {
+     "number": "HB10971",
+     "ra": "12326",
+     "title": "AN ACT FIXING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN TO FIVE (5) YEARS, AMENDING REPUBLIC ACT NO. 12232 OR “AN ACT SETTING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN, AND FOR OTHER PURPOSES”"
+    },
     {
      "number": "HB08476",
      "ra": "12325",
@@ -861,12 +876,17 @@
    "congresses": [
     {
      "congress": 20,
-     "bills": 131
+     "bills": 132
     }
    ],
-   "filedThisCongress": 131,
-   "becameLaw": 4,
+   "filedThisCongress": 132,
+   "becameLaw": 5,
    "laws": [
+    {
+     "number": "HB10971",
+     "ra": "12326",
+     "title": "AN ACT FIXING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN TO FIVE (5) YEARS, AMENDING REPUBLIC ACT NO. 12232 OR “AN ACT SETTING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN, AND FOR OTHER PURPOSES”"
+    },
     {
      "number": "HB08476",
      "ra": "12325",
@@ -888,7 +908,7 @@
      "title": "AN ACT ESTABLISHING PUBLIC BASIC EDUCATION SCHOOLS IN GEOGRAPHICALLY ISOLATED AND DISADVANTAGED AND CONFLICT-AFFECTED AREAS, PROVIDING ACCESS ROADS LEADING TO LAST MILE SCHOOLS, AND APPROPRIATING FUNDS THEREFOR"
     }
    ],
-   "totalOnRecord": 131,
+   "totalOnRecord": 132,
    "congressesServed": 1,
    "topTopics": [
     {
@@ -1022,7 +1042,7 @@
      "count": 9
     },
     {
-     "name": "SUSTAINABLE DEVELOPMENT GOALS",
+     "name": "GOVERNMENT ENTERPRISES AND PRIVATIZATION",
      "count": 6
     }
    ]
@@ -1051,8 +1071,13 @@
     }
    ],
    "filedThisCongress": 41,
-   "becameLaw": 1,
+   "becameLaw": 2,
    "laws": [
+    {
+     "number": "HB10971",
+     "ra": "12326",
+     "title": "AN ACT FIXING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN TO FIVE (5) YEARS, AMENDING REPUBLIC ACT NO. 12232 OR “AN ACT SETTING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN, AND FOR OTHER PURPOSES”"
+    },
     {
      "number": "HB04058",
      "ra": "12314",
@@ -1219,11 +1244,11 @@
      "count": 1
     },
     {
-     "label": "Human Rights",
+     "label": "Local Government",
      "count": 1
     },
     {
-     "label": "Local Government",
+     "label": "Human Rights",
      "count": 1
     }
    ],
@@ -1238,7 +1263,7 @@
      "count": 1
     },
     {
-     "name": "INFORMATION AND COMMUNICATIONS TECHNOLOGY",
+     "name": "LOCAL GOVERNMENT",
      "count": 1
     }
    ]
@@ -1339,14 +1364,14 @@
    "becameLaw": 2,
    "laws": [
     {
-     "number": "HB04745",
-     "ra": "12321",
-     "title": "AN ACT ESTABLISHING PUBLIC BASIC EDUCATION SCHOOLS IN GEOGRAPHICALLY ISOLATED AND DISADVANTAGED AND CONFLICT-AFFECTED AREAS, PROVIDING ACCESS ROADS LEADING TO LAST MILE SCHOOLS, AND APPROPRIATING FUNDS THEREFOR"
-    },
-    {
      "number": "HB04058",
      "ra": "12314",
      "title": "AN ACT APPROPRIATING FUNDS FOR THE OPERATION OF THE GOVERNMENT OF THE REPUBLIC OF THE PHILIPPINES FROM JANUARY ONE TO DECEMBER THIRTY ONE, TWO THOUSAND AND TWENTY SIX"
+    },
+    {
+     "number": "HB04745",
+     "ra": "12321",
+     "title": "AN ACT ESTABLISHING PUBLIC BASIC EDUCATION SCHOOLS IN GEOGRAPHICALLY ISOLATED AND DISADVANTAGED AND CONFLICT-AFFECTED AREAS, PROVIDING ACCESS ROADS LEADING TO LAST MILE SCHOOLS, AND APPROPRIATING FUNDS THEREFOR"
     }
    ],
    "totalOnRecord": 428,
@@ -1386,8 +1411,8 @@
      "count": 63
     },
     {
-     "name": "RULES",
-     "count": 14
+     "name": "JUSTICE",
+     "count": 23
     },
     {
      "name": "ENERGY",
@@ -1521,8 +1546,13 @@
     }
    ],
    "filedThisCongress": 91,
-   "becameLaw": 3,
+   "becameLaw": 4,
    "laws": [
+    {
+     "number": "HB10971",
+     "ra": "12326",
+     "title": "AN ACT FIXING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN TO FIVE (5) YEARS, AMENDING REPUBLIC ACT NO. 12232 OR “AN ACT SETTING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN, AND FOR OTHER PURPOSES”"
+    },
     {
      "number": "HB08476",
      "ra": "12325",
@@ -1566,16 +1596,16 @@
    "coAuthors": [],
    "committees": [
     {
-     "name": "RULES",
-     "count": 30
+     "name": "JUSTICE",
+     "count": 40
     },
     {
      "name": "HIGHER AND TECHNICAL EDUCATION",
      "count": 20
     },
     {
-     "name": "JUSTICE",
-     "count": 10
+     "name": "LOCAL GOVERNMENT",
+     "count": 6
     }
    ]
   },
@@ -1849,8 +1879,13 @@
     }
    ],
    "filedThisCongress": 54,
-   "becameLaw": 1,
+   "becameLaw": 2,
    "laws": [
+    {
+     "number": "HB10971",
+     "ra": "12326",
+     "title": "AN ACT FIXING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN TO FIVE (5) YEARS, AMENDING REPUBLIC ACT NO. 12232 OR “AN ACT SETTING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN, AND FOR OTHER PURPOSES”"
+    },
     {
      "number": "HB08418",
      "ra": "12316",
@@ -1888,12 +1923,12 @@
      "count": 16
     },
     {
-     "name": "BASIC EDUCATION AND CULTURE",
+     "name": "JUSTICE",
      "count": 4
     },
     {
-     "name": "LOCAL GOVERNMENT",
-     "count": 3
+     "name": "BASIC EDUCATION AND CULTURE",
+     "count": 4
     }
    ]
   },
@@ -1960,11 +1995,11 @@
    "coAuthors": [],
    "committees": [
     {
-     "name": "RULES",
-     "count": 3
+     "name": "JUSTICE",
+     "count": 4
     },
     {
-     "name": "JUSTICE",
+     "name": "GOVERNMENT ENTERPRISES AND PRIVATIZATION",
      "count": 2
     },
     {
@@ -1985,7 +2020,7 @@
    "congresses": [
     {
      "congress": 20,
-     "bills": 99
+     "bills": 100
     },
     {
      "congress": 17,
@@ -1996,10 +2031,10 @@
      "bills": 107
     }
    ],
-   "filedThisCongress": 99,
+   "filedThisCongress": 100,
    "becameLaw": 0,
    "laws": [],
-   "totalOnRecord": 394,
+   "totalOnRecord": 395,
    "congressesServed": 3,
    "topTopics": [
     {
@@ -2016,7 +2051,7 @@
     },
     {
      "label": "Social Welfare",
-     "count": 4
+     "count": 5
     },
     {
      "label": "Labor and Employment",
@@ -2092,11 +2127,11 @@
      "count": 8
     },
     {
-     "name": "HEALTH",
+     "name": "BASIC EDUCATION AND CULTURE",
      "count": 3
     },
     {
-     "name": "BASIC EDUCATION AND CULTURE",
+     "name": "HEALTH",
      "count": 3
     }
    ]
@@ -2283,11 +2318,11 @@
    ],
    "committees": [
     {
-     "name": "HEALTH",
+     "name": "ENERGY",
      "count": 6
     },
     {
-     "name": "ENERGY",
+     "name": "HEALTH",
      "count": 6
     },
     {
@@ -2372,15 +2407,15 @@
    ],
    "committees": [
     {
-     "name": "RULES",
-     "count": 32
-    },
-    {
      "name": "JUSTICE",
-     "count": 9
+     "count": 39
     },
     {
      "name": "LOCAL GOVERNMENT",
+     "count": 7
+    },
+    {
+     "name": "BASIC EDUCATION AND CULTURE",
      "count": 7
     }
    ]
@@ -2665,16 +2700,16 @@
    ],
    "committees": [
     {
+     "name": "JUSTICE",
+     "count": 22
+    },
+    {
      "name": "LEGISLATIVE FRANCHISES",
      "count": 20
     },
     {
-     "name": "RULES",
-     "count": 14
-    },
-    {
-     "name": "JUSTICE",
-     "count": 8
+     "name": "HEALTH",
+     "count": 3
     }
    ]
   },
@@ -2890,11 +2925,11 @@
      "count": 6
     },
     {
-     "label": "Health",
+     "label": "Energy",
      "count": 3
     },
     {
-     "label": "Energy",
+     "label": "Taxation",
      "count": 3
     }
    ],
@@ -2908,7 +2943,7 @@
    "committees": [
     {
      "name": "JUSTICE",
-     "count": 6
+     "count": 8
     },
     {
      "name": "LOCAL GOVERNMENT",
@@ -2969,11 +3004,11 @@
      "count": 63
     },
     {
-     "name": "HEALTH",
+     "name": "LOCAL GOVERNMENT",
      "count": 3
     },
     {
-     "name": "LOCAL GOVERNMENT",
+     "name": "INDIGENOUS CULTURAL COMMUNITIES AND INDIGENOUS PEOPLES",
      "count": 3
     }
    ]
@@ -2990,7 +3025,7 @@
    "congresses": [
     {
      "congress": 20,
-     "bills": 156
+     "bills": 160
     },
     {
      "congress": 19,
@@ -3001,7 +3036,7 @@
      "bills": 54
     }
    ],
-   "filedThisCongress": 156,
+   "filedThisCongress": 160,
    "becameLaw": 1,
    "laws": [
     {
@@ -3010,7 +3045,7 @@
      "title": "AN ACT APPROPRIATING FUNDS FOR THE OPERATION OF THE GOVERNMENT OF THE REPUBLIC OF THE PHILIPPINES FROM JANUARY ONE TO DECEMBER THIRTY ONE, TWO THOUSAND AND TWENTY SIX"
     }
    ],
-   "totalOnRecord": 327,
+   "totalOnRecord": 331,
    "congressesServed": 3,
    "topTopics": [
     {
@@ -3022,16 +3057,16 @@
      "count": 15
     },
     {
+     "label": "Public Works and Infrastructure",
+     "count": 11
+    },
+    {
      "label": "Agriculture and Fisheries",
      "count": 11
     },
     {
-     "label": "Public Works and Infrastructure",
-     "count": 10
-    },
-    {
      "label": "Culture, Arts and Heritage",
-     "count": 7
+     "count": 8
     }
    ],
    "coAuthors": [],
@@ -3101,8 +3136,8 @@
    "coAuthors": [],
    "committees": [
     {
-     "name": "RULES",
-     "count": 12
+     "name": "JUSTICE",
+     "count": 14
     },
     {
      "name": "HIGHER AND TECHNICAL EDUCATION",
@@ -3126,7 +3161,7 @@
    "congresses": [
     {
      "congress": 20,
-     "bills": 77
+     "bills": 79
     },
     {
      "congress": 19,
@@ -3137,7 +3172,7 @@
      "bills": 40
     }
    ],
-   "filedThisCongress": 77,
+   "filedThisCongress": 79,
    "becameLaw": 4,
    "laws": [
     {
@@ -3151,17 +3186,17 @@
      "title": "AN ACT AUTHORIZING THE PRESIDENT OF THE PHILIPPINES TO SUSPEND OR REDUCE THE EXCISE TAXES ON PETROLEUM PRODUCTS DURING NATIONAL OR GLOBAL ECONOMIC EMERGENCIES, AMENDING FOR THE PURPOSE THE NATIONAL INTERNAL REVENUE CODE OF 1997, AS AMENDED"
     },
     {
-     "number": "HB04745",
-     "ra": "12321",
-     "title": "AN ACT ESTABLISHING PUBLIC BASIC EDUCATION SCHOOLS IN GEOGRAPHICALLY ISOLATED AND DISADVANTAGED AND CONFLICT-AFFECTED AREAS, PROVIDING ACCESS ROADS LEADING TO LAST MILE SCHOOLS, AND APPROPRIATING FUNDS THEREFOR"
-    },
-    {
      "number": "HB04058",
      "ra": "12314",
      "title": "AN ACT APPROPRIATING FUNDS FOR THE OPERATION OF THE GOVERNMENT OF THE REPUBLIC OF THE PHILIPPINES FROM JANUARY ONE TO DECEMBER THIRTY ONE, TWO THOUSAND AND TWENTY SIX"
+    },
+    {
+     "number": "HB04745",
+     "ra": "12321",
+     "title": "AN ACT ESTABLISHING PUBLIC BASIC EDUCATION SCHOOLS IN GEOGRAPHICALLY ISOLATED AND DISADVANTAGED AND CONFLICT-AFFECTED AREAS, PROVIDING ACCESS ROADS LEADING TO LAST MILE SCHOOLS, AND APPROPRIATING FUNDS THEREFOR"
     }
    ],
-   "totalOnRecord": 228,
+   "totalOnRecord": 230,
    "congressesServed": 3,
    "topTopics": [
     {
@@ -3181,8 +3216,8 @@
      "count": 8
     },
     {
-     "label": "Public Order and Safety",
-     "count": 6
+     "label": "Public Works and Infrastructure",
+     "count": 7
     }
    ],
    "coAuthors": [],
@@ -3334,11 +3369,11 @@
      "count": 15
     },
     {
-     "name": "PERSONS WITH DISABILITIES",
-     "count": 10
+     "name": "LOCAL GOVERNMENT",
+     "count": 11
     },
     {
-     "name": "LOCAL GOVERNMENT",
+     "name": "PERSONS WITH DISABILITIES",
      "count": 10
     }
    ]
@@ -3447,14 +3482,14 @@
      "title": "AN ACT EXTENDING THE DURATION OF THE SECOND CONGRESSIONAL COMMISSION ON EDUCATION, AMENDING FOR THE PURPOSE REPUBLIC ACT NO. 11899, OTHERWISE KNOWN AS THE “SECOND CONGRESSIONAL COMMISSION ON EDUCATION (EDCOM II) ACT”"
     },
     {
-     "number": "HB04745",
-     "ra": "12321",
-     "title": "AN ACT ESTABLISHING PUBLIC BASIC EDUCATION SCHOOLS IN GEOGRAPHICALLY ISOLATED AND DISADVANTAGED AND CONFLICT-AFFECTED AREAS, PROVIDING ACCESS ROADS LEADING TO LAST MILE SCHOOLS, AND APPROPRIATING FUNDS THEREFOR"
-    },
-    {
      "number": "HB04058",
      "ra": "12314",
      "title": "AN ACT APPROPRIATING FUNDS FOR THE OPERATION OF THE GOVERNMENT OF THE REPUBLIC OF THE PHILIPPINES FROM JANUARY ONE TO DECEMBER THIRTY ONE, TWO THOUSAND AND TWENTY SIX"
+    },
+    {
+     "number": "HB04745",
+     "ra": "12321",
+     "title": "AN ACT ESTABLISHING PUBLIC BASIC EDUCATION SCHOOLS IN GEOGRAPHICALLY ISOLATED AND DISADVANTAGED AND CONFLICT-AFFECTED AREAS, PROVIDING ACCESS ROADS LEADING TO LAST MILE SCHOOLS, AND APPROPRIATING FUNDS THEREFOR"
     }
    ],
    "totalOnRecord": 118,
@@ -3513,8 +3548,8 @@
      "count": 19
     },
     {
-     "name": "RULES",
-     "count": 16
+     "name": "JUSTICE",
+     "count": 17
     }
    ]
   },
@@ -3582,16 +3617,16 @@
    "coAuthors": [],
    "committees": [
     {
-     "name": "RULES",
-     "count": 15
+     "name": "JUSTICE",
+     "count": 22
     },
     {
      "name": "TRANSPORTATION",
-     "count": 13
+     "count": 15
     },
     {
-     "name": "JUSTICE",
-     "count": 8
+     "name": "BASIC EDUCATION AND CULTURE",
+     "count": 6
     }
    ]
   },
@@ -3619,14 +3654,14 @@
      "title": "AN ACT EXPANDING THE COVERAGE OF THE TERTIARY EDUCATION SUBSIDY, AMENDING FOR THE PURPOSE REPUBLIC ACT NO. 10931, OTHERWISE KNOWN AS THE “UNIVERSAL ACCESS TO QUALITY TERTIARY EDUCATION ACT”, AND APPROPRIATING FUNDS THEREFOR"
     },
     {
-     "number": "HB04745",
-     "ra": "12321",
-     "title": "AN ACT ESTABLISHING PUBLIC BASIC EDUCATION SCHOOLS IN GEOGRAPHICALLY ISOLATED AND DISADVANTAGED AND CONFLICT-AFFECTED AREAS, PROVIDING ACCESS ROADS LEADING TO LAST MILE SCHOOLS, AND APPROPRIATING FUNDS THEREFOR"
-    },
-    {
      "number": "HB04058",
      "ra": "12314",
      "title": "AN ACT APPROPRIATING FUNDS FOR THE OPERATION OF THE GOVERNMENT OF THE REPUBLIC OF THE PHILIPPINES FROM JANUARY ONE TO DECEMBER THIRTY ONE, TWO THOUSAND AND TWENTY SIX"
+    },
+    {
+     "number": "HB04745",
+     "ra": "12321",
+     "title": "AN ACT ESTABLISHING PUBLIC BASIC EDUCATION SCHOOLS IN GEOGRAPHICALLY ISOLATED AND DISADVANTAGED AND CONFLICT-AFFECTED AREAS, PROVIDING ACCESS ROADS LEADING TO LAST MILE SCHOOLS, AND APPROPRIATING FUNDS THEREFOR"
     }
    ],
    "totalOnRecord": 132,
@@ -3697,8 +3732,13 @@
     }
    ],
    "filedThisCongress": 23,
-   "becameLaw": 1,
+   "becameLaw": 2,
    "laws": [
+    {
+     "number": "HB10971",
+     "ra": "12326",
+     "title": "AN ACT FIXING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN TO FIVE (5) YEARS, AMENDING REPUBLIC ACT NO. 12232 OR “AN ACT SETTING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN, AND FOR OTHER PURPOSES”"
+    },
     {
      "number": "HB04745",
      "ra": "12321",
@@ -3761,8 +3801,13 @@
     }
    ],
    "filedThisCongress": 163,
-   "becameLaw": 4,
+   "becameLaw": 5,
    "laws": [
+    {
+     "number": "HB10971",
+     "ra": "12326",
+     "title": "AN ACT FIXING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN TO FIVE (5) YEARS, AMENDING REPUBLIC ACT NO. 12232 OR “AN ACT SETTING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN, AND FOR OTHER PURPOSES”"
+    },
     {
      "number": "HB08476",
      "ra": "12325",
@@ -3774,14 +3819,14 @@
      "title": "AN ACT ALLOWING THE DEPARTMENT OF EDUCATION THE FLEXIBILITY TO DETERMINE THE PEDAGOGICAL APPROACHES TO BE IMPLEMENTED IN THE BASIC EDUCATION CURRICULUM, AMENDING FOR THE PURPOSE SECTION 5 OF REPUBLIC ACT NO. 10533, OR THE \"ENHANCED BASIC EDUCATION ACT OF 2013\""
     },
     {
-     "number": "HB04745",
-     "ra": "12321",
-     "title": "AN ACT ESTABLISHING PUBLIC BASIC EDUCATION SCHOOLS IN GEOGRAPHICALLY ISOLATED AND DISADVANTAGED AND CONFLICT-AFFECTED AREAS, PROVIDING ACCESS ROADS LEADING TO LAST MILE SCHOOLS, AND APPROPRIATING FUNDS THEREFOR"
-    },
-    {
      "number": "HB04058",
      "ra": "12314",
      "title": "AN ACT APPROPRIATING FUNDS FOR THE OPERATION OF THE GOVERNMENT OF THE REPUBLIC OF THE PHILIPPINES FROM JANUARY ONE TO DECEMBER THIRTY ONE, TWO THOUSAND AND TWENTY SIX"
+    },
+    {
+     "number": "HB04745",
+     "ra": "12321",
+     "title": "AN ACT ESTABLISHING PUBLIC BASIC EDUCATION SCHOOLS IN GEOGRAPHICALLY ISOLATED AND DISADVANTAGED AND CONFLICT-AFFECTED AREAS, PROVIDING ACCESS ROADS LEADING TO LAST MILE SCHOOLS, AND APPROPRIATING FUNDS THEREFOR"
     }
    ],
    "totalOnRecord": 163,
@@ -4128,15 +4173,15 @@
    "coAuthors": [],
    "committees": [
     {
-     "name": "RULES",
-     "count": 5
-    },
-    {
      "name": "JUSTICE",
-     "count": 5
+     "count": 10
     },
     {
      "name": "LOCAL GOVERNMENT",
+     "count": 2
+    },
+    {
+     "name": "HIGHER AND TECHNICAL EDUCATION",
      "count": 2
     }
    ]
@@ -4177,11 +4222,11 @@
      "count": 11
     },
     {
-     "label": "Health",
+     "label": "Social Welfare",
      "count": 6
     },
     {
-     "label": "Social Welfare",
+     "label": "Health",
      "count": 6
     },
     {
@@ -4217,24 +4262,24 @@
    "congresses": [
     {
      "congress": 20,
-     "bills": 63
+     "bills": 64
     }
    ],
-   "filedThisCongress": 63,
+   "filedThisCongress": 64,
    "becameLaw": 2,
    "laws": [
-    {
-     "number": "HB04745",
-     "ra": "12321",
-     "title": "AN ACT ESTABLISHING PUBLIC BASIC EDUCATION SCHOOLS IN GEOGRAPHICALLY ISOLATED AND DISADVANTAGED AND CONFLICT-AFFECTED AREAS, PROVIDING ACCESS ROADS LEADING TO LAST MILE SCHOOLS, AND APPROPRIATING FUNDS THEREFOR"
-    },
     {
      "number": "HB04058",
      "ra": "12314",
      "title": "AN ACT APPROPRIATING FUNDS FOR THE OPERATION OF THE GOVERNMENT OF THE REPUBLIC OF THE PHILIPPINES FROM JANUARY ONE TO DECEMBER THIRTY ONE, TWO THOUSAND AND TWENTY SIX"
+    },
+    {
+     "number": "HB04745",
+     "ra": "12321",
+     "title": "AN ACT ESTABLISHING PUBLIC BASIC EDUCATION SCHOOLS IN GEOGRAPHICALLY ISOLATED AND DISADVANTAGED AND CONFLICT-AFFECTED AREAS, PROVIDING ACCESS ROADS LEADING TO LAST MILE SCHOOLS, AND APPROPRIATING FUNDS THEREFOR"
     }
    ],
-   "totalOnRecord": 63,
+   "totalOnRecord": 64,
    "congressesServed": 1,
    "topTopics": [
     {
@@ -4267,16 +4312,16 @@
    ],
    "committees": [
     {
-     "name": "RULES",
-     "count": 14
-    },
-    {
      "name": "JUSTICE",
-     "count": 9
+     "count": 23
     },
     {
      "name": "PUBLIC WORKS AND HIGHWAYS",
      "count": 8
+    },
+    {
+     "name": "BASIC EDUCATION AND CULTURE",
+     "count": 6
     }
    ]
   },
@@ -4315,14 +4360,14 @@
    "becameLaw": 2,
    "laws": [
     {
-     "number": "HB04745",
-     "ra": "12321",
-     "title": "AN ACT ESTABLISHING PUBLIC BASIC EDUCATION SCHOOLS IN GEOGRAPHICALLY ISOLATED AND DISADVANTAGED AND CONFLICT-AFFECTED AREAS, PROVIDING ACCESS ROADS LEADING TO LAST MILE SCHOOLS, AND APPROPRIATING FUNDS THEREFOR"
-    },
-    {
      "number": "HB04058",
      "ra": "12314",
      "title": "AN ACT APPROPRIATING FUNDS FOR THE OPERATION OF THE GOVERNMENT OF THE REPUBLIC OF THE PHILIPPINES FROM JANUARY ONE TO DECEMBER THIRTY ONE, TWO THOUSAND AND TWENTY SIX"
+    },
+    {
+     "number": "HB04745",
+     "ra": "12321",
+     "title": "AN ACT ESTABLISHING PUBLIC BASIC EDUCATION SCHOOLS IN GEOGRAPHICALLY ISOLATED AND DISADVANTAGED AND CONFLICT-AFFECTED AREAS, PROVIDING ACCESS ROADS LEADING TO LAST MILE SCHOOLS, AND APPROPRIATING FUNDS THEREFOR"
     }
    ],
    "totalOnRecord": 150,
@@ -4531,12 +4576,12 @@
      "count": 6
     },
     {
-     "name": "RULES",
-     "count": 5
-    },
-    {
      "name": "LOCAL GOVERNMENT",
      "count": 4
+    },
+    {
+     "name": "RULES",
+     "count": 3
     }
    ]
   },
@@ -4708,8 +4753,8 @@
      "count": 40
     },
     {
-     "name": "RULES",
-     "count": 14
+     "name": "JUSTICE",
+     "count": 22
     }
    ]
   },
@@ -5232,8 +5277,8 @@
      "count": 66
     },
     {
-     "name": "RULES",
-     "count": 19
+     "name": "JUSTICE",
+     "count": 28
     },
     {
      "name": "LOCAL GOVERNMENT",
@@ -5281,25 +5326,25 @@
      "title": "AN ACT EXPANDING THE COVERAGE OF THE TERTIARY EDUCATION SUBSIDY, AMENDING FOR THE PURPOSE REPUBLIC ACT NO. 10931, OTHERWISE KNOWN AS THE “UNIVERSAL ACCESS TO QUALITY TERTIARY EDUCATION ACT”, AND APPROPRIATING FUNDS THEREFOR"
     },
     {
-     "number": "HB04745",
-     "ra": "12321",
-     "title": "AN ACT ESTABLISHING PUBLIC BASIC EDUCATION SCHOOLS IN GEOGRAPHICALLY ISOLATED AND DISADVANTAGED AND CONFLICT-AFFECTED AREAS, PROVIDING ACCESS ROADS LEADING TO LAST MILE SCHOOLS, AND APPROPRIATING FUNDS THEREFOR"
-    },
-    {
      "number": "HB04058",
      "ra": "12314",
      "title": "AN ACT APPROPRIATING FUNDS FOR THE OPERATION OF THE GOVERNMENT OF THE REPUBLIC OF THE PHILIPPINES FROM JANUARY ONE TO DECEMBER THIRTY ONE, TWO THOUSAND AND TWENTY SIX"
+    },
+    {
+     "number": "HB04745",
+     "ra": "12321",
+     "title": "AN ACT ESTABLISHING PUBLIC BASIC EDUCATION SCHOOLS IN GEOGRAPHICALLY ISOLATED AND DISADVANTAGED AND CONFLICT-AFFECTED AREAS, PROVIDING ACCESS ROADS LEADING TO LAST MILE SCHOOLS, AND APPROPRIATING FUNDS THEREFOR"
     }
    ],
    "totalOnRecord": 177,
    "congressesServed": 5,
    "topTopics": [
     {
-     "label": "Health",
+     "label": "Education",
      "count": 3
     },
     {
-     "label": "Education",
+     "label": "Health",
      "count": 3
     },
     {
@@ -5339,11 +5384,11 @@
    ],
    "committees": [
     {
-     "name": "HEALTH",
+     "name": "TOURISM",
      "count": 3
     },
     {
-     "name": "TOURISM",
+     "name": "HEALTH",
      "count": 3
     },
     {
@@ -5475,14 +5520,14 @@
      "title": "AN ACT EXPANDING THE COVERAGE OF THE TERTIARY EDUCATION SUBSIDY, AMENDING FOR THE PURPOSE REPUBLIC ACT NO. 10931, OTHERWISE KNOWN AS THE “UNIVERSAL ACCESS TO QUALITY TERTIARY EDUCATION ACT”, AND APPROPRIATING FUNDS THEREFOR"
     },
     {
-     "number": "HB04745",
-     "ra": "12321",
-     "title": "AN ACT ESTABLISHING PUBLIC BASIC EDUCATION SCHOOLS IN GEOGRAPHICALLY ISOLATED AND DISADVANTAGED AND CONFLICT-AFFECTED AREAS, PROVIDING ACCESS ROADS LEADING TO LAST MILE SCHOOLS, AND APPROPRIATING FUNDS THEREFOR"
-    },
-    {
      "number": "HB04058",
      "ra": "12314",
      "title": "AN ACT APPROPRIATING FUNDS FOR THE OPERATION OF THE GOVERNMENT OF THE REPUBLIC OF THE PHILIPPINES FROM JANUARY ONE TO DECEMBER THIRTY ONE, TWO THOUSAND AND TWENTY SIX"
+    },
+    {
+     "number": "HB04745",
+     "ra": "12321",
+     "title": "AN ACT ESTABLISHING PUBLIC BASIC EDUCATION SCHOOLS IN GEOGRAPHICALLY ISOLATED AND DISADVANTAGED AND CONFLICT-AFFECTED AREAS, PROVIDING ACCESS ROADS LEADING TO LAST MILE SCHOOLS, AND APPROPRIATING FUNDS THEREFOR"
     }
    ],
    "totalOnRecord": 39,
@@ -5547,8 +5592,14 @@
     }
    ],
    "filedThisCongress": 77,
-   "becameLaw": 0,
-   "laws": [],
+   "becameLaw": 1,
+   "laws": [
+    {
+     "number": "HB10971",
+     "ra": "12326",
+     "title": "AN ACT FIXING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN TO FIVE (5) YEARS, AMENDING REPUBLIC ACT NO. 12232 OR “AN ACT SETTING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN, AND FOR OTHER PURPOSES”"
+    }
+   ],
    "totalOnRecord": 77,
    "congressesServed": 1,
    "topTopics": [
@@ -5601,63 +5652,17 @@
    "congresses": [
     {
      "congress": 20,
-     "bills": 36
+     "bills": 0
     }
    ],
-   "filedThisCongress": 36,
-   "becameLaw": 1,
-   "laws": [
-    {
-     "number": "HB08476",
-     "ra": "12325",
-     "title": "AN ACT EXPANDING THE COVERAGE OF THE TERTIARY EDUCATION SUBSIDY, AMENDING FOR THE PURPOSE REPUBLIC ACT NO. 10931, OTHERWISE KNOWN AS THE “UNIVERSAL ACCESS TO QUALITY TERTIARY EDUCATION ACT”, AND APPROPRIATING FUNDS THEREFOR"
-    }
-   ],
-   "totalOnRecord": 36,
+   "filedThisCongress": 0,
+   "becameLaw": 0,
+   "laws": [],
+   "totalOnRecord": 0,
    "congressesServed": 1,
-   "topTopics": [
-    {
-     "label": "Justice and Judiciary",
-     "count": 19
-    },
-    {
-     "label": "Health",
-     "count": 3
-    },
-    {
-     "label": "Education",
-     "count": 2
-    },
-    {
-     "label": "Social Welfare",
-     "count": 2
-    },
-    {
-     "label": "Information and Communications Technology",
-     "count": 1
-    }
-   ],
-   "coAuthors": [
-    {
-     "id": "01K5ST46Q6H4FXG0EWPMT74TR3",
-     "name": "Alfredo Garbin",
-     "count": 7
-    }
-   ],
-   "committees": [
-    {
-     "name": "RULES",
-     "count": 14
-    },
-    {
-     "name": "JUSTICE",
-     "count": 6
-    },
-    {
-     "name": "HEALTH",
-     "count": 3
-    }
-   ]
+   "topTopics": [],
+   "coAuthors": [],
+   "committees": []
   },
   {
    "id": "01K5ST43REY3Q5W42H557BZ2BS",
@@ -5679,8 +5684,13 @@
     }
    ],
    "filedThisCongress": 81,
-   "becameLaw": 1,
+   "becameLaw": 2,
    "laws": [
+    {
+     "number": "HB10971",
+     "ra": "12326",
+     "title": "AN ACT FIXING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN TO FIVE (5) YEARS, AMENDING REPUBLIC ACT NO. 12232 OR “AN ACT SETTING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN, AND FOR OTHER PURPOSES”"
+    },
     {
      "number": "HB08418",
      "ra": "12316",
@@ -5754,8 +5764,13 @@
     }
    ],
    "filedThisCongress": 141,
-   "becameLaw": 2,
+   "becameLaw": 3,
    "laws": [
+    {
+     "number": "HB10971",
+     "ra": "12326",
+     "title": "AN ACT FIXING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN TO FIVE (5) YEARS, AMENDING REPUBLIC ACT NO. 12232 OR “AN ACT SETTING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN, AND FOR OTHER PURPOSES”"
+    },
     {
      "number": "HB08220",
      "ra": "12317",
@@ -5909,10 +5924,10 @@
    "congresses": [
     {
      "congress": 20,
-     "bills": 189
+     "bills": 188
     }
    ],
-   "filedThisCongress": 189,
+   "filedThisCongress": 188,
    "becameLaw": 2,
    "laws": [
     {
@@ -5926,7 +5941,7 @@
      "title": "AN ACT ESTABLISHING PUBLIC BASIC EDUCATION SCHOOLS IN GEOGRAPHICALLY ISOLATED AND DISADVANTAGED AND CONFLICT-AFFECTED AREAS, PROVIDING ACCESS ROADS LEADING TO LAST MILE SCHOOLS, AND APPROPRIATING FUNDS THEREFOR"
     }
    ],
-   "totalOnRecord": 189,
+   "totalOnRecord": 188,
    "congressesServed": 1,
    "topTopics": [
     {
@@ -6002,22 +6017,27 @@
     }
    ],
    "filedThisCongress": 122,
-   "becameLaw": 3,
+   "becameLaw": 4,
    "laws": [
+    {
+     "number": "HB10971",
+     "ra": "12326",
+     "title": "AN ACT FIXING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN TO FIVE (5) YEARS, AMENDING REPUBLIC ACT NO. 12232 OR “AN ACT SETTING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN, AND FOR OTHER PURPOSES”"
+    },
     {
      "number": "HB08220",
      "ra": "12317",
      "title": "AN ACT PROVIDING FOR THE DATE OF THE FIRST REGULAR PARLIAMENTARY ELECTIONS IN THE BANGSAMORO AUTONOMOUS REGION IN MUSLIM MINDANAO, FURTHER AMENDING FOR THE PURPOSE SECTION 13, ARTICLE XVI OF REPUBLIC ACT NO. 11054, AS AMENDED, OTHERWISE KNOWN AS THE “ORGANIC LAW FOR THE BANGSAMORO AUTONOMOUS REGION IN MUSLIM MINDANAO”"
     },
     {
-     "number": "HB04745",
-     "ra": "12321",
-     "title": "AN ACT ESTABLISHING PUBLIC BASIC EDUCATION SCHOOLS IN GEOGRAPHICALLY ISOLATED AND DISADVANTAGED AND CONFLICT-AFFECTED AREAS, PROVIDING ACCESS ROADS LEADING TO LAST MILE SCHOOLS, AND APPROPRIATING FUNDS THEREFOR"
-    },
-    {
      "number": "HB04058",
      "ra": "12314",
      "title": "AN ACT APPROPRIATING FUNDS FOR THE OPERATION OF THE GOVERNMENT OF THE REPUBLIC OF THE PHILIPPINES FROM JANUARY ONE TO DECEMBER THIRTY ONE, TWO THOUSAND AND TWENTY SIX"
+    },
+    {
+     "number": "HB04745",
+     "ra": "12321",
+     "title": "AN ACT ESTABLISHING PUBLIC BASIC EDUCATION SCHOOLS IN GEOGRAPHICALLY ISOLATED AND DISADVANTAGED AND CONFLICT-AFFECTED AREAS, PROVIDING ACCESS ROADS LEADING TO LAST MILE SCHOOLS, AND APPROPRIATING FUNDS THEREFOR"
     }
    ],
    "totalOnRecord": 408,
@@ -6032,11 +6052,11 @@
      "count": 13
     },
     {
-     "label": "Health",
+     "label": "Energy",
      "count": 10
     },
     {
-     "label": "Energy",
+     "label": "Health",
      "count": 10
     },
     {
@@ -6109,8 +6129,8 @@
    "coAuthors": [],
    "committees": [
     {
-     "name": "RULES",
-     "count": 16
+     "name": "JUSTICE",
+     "count": 18
     },
     {
      "name": "HIGHER AND TECHNICAL EDUCATION",
@@ -6209,16 +6229,16 @@
    ],
    "committees": [
     {
-     "name": "RULES",
-     "count": 14
-    },
-    {
      "name": "JUSTICE",
-     "count": 8
+     "count": 22
     },
     {
      "name": "ENERGY",
      "count": 8
+    },
+    {
+     "name": "LOCAL GOVERNMENT",
+     "count": 5
     }
    ]
   },
@@ -6275,7 +6295,7 @@
      "count": 24
     },
     {
-     "name": "RULES",
+     "name": "ENERGY",
      "count": 12
     }
    ]
@@ -6300,8 +6320,13 @@
     }
    ],
    "filedThisCongress": 176,
-   "becameLaw": 5,
+   "becameLaw": 6,
    "laws": [
+    {
+     "number": "HB10971",
+     "ra": "12326",
+     "title": "AN ACT FIXING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN TO FIVE (5) YEARS, AMENDING REPUBLIC ACT NO. 12232 OR “AN ACT SETTING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN, AND FOR OTHER PURPOSES”"
+    },
     {
      "number": "HB08476",
      "ra": "12325",
@@ -6318,14 +6343,14 @@
      "title": "AN ACT EXTENDING THE DURATION OF THE SECOND CONGRESSIONAL COMMISSION ON EDUCATION, AMENDING FOR THE PURPOSE REPUBLIC ACT NO. 11899, OTHERWISE KNOWN AS THE “SECOND CONGRESSIONAL COMMISSION ON EDUCATION (EDCOM II) ACT”"
     },
     {
-     "number": "HB04745",
-     "ra": "12321",
-     "title": "AN ACT ESTABLISHING PUBLIC BASIC EDUCATION SCHOOLS IN GEOGRAPHICALLY ISOLATED AND DISADVANTAGED AND CONFLICT-AFFECTED AREAS, PROVIDING ACCESS ROADS LEADING TO LAST MILE SCHOOLS, AND APPROPRIATING FUNDS THEREFOR"
-    },
-    {
      "number": "HB04058",
      "ra": "12314",
      "title": "AN ACT APPROPRIATING FUNDS FOR THE OPERATION OF THE GOVERNMENT OF THE REPUBLIC OF THE PHILIPPINES FROM JANUARY ONE TO DECEMBER THIRTY ONE, TWO THOUSAND AND TWENTY SIX"
+    },
+    {
+     "number": "HB04745",
+     "ra": "12321",
+     "title": "AN ACT ESTABLISHING PUBLIC BASIC EDUCATION SCHOOLS IN GEOGRAPHICALLY ISOLATED AND DISADVANTAGED AND CONFLICT-AFFECTED AREAS, PROVIDING ACCESS ROADS LEADING TO LAST MILE SCHOOLS, AND APPROPRIATING FUNDS THEREFOR"
     }
    ],
    "totalOnRecord": 304,
@@ -6425,14 +6450,14 @@
    "congresses": [
     {
      "congress": 20,
-     "bills": 148
+     "bills": 149
     },
     {
      "congress": 19,
      "bills": 293
     }
    ],
-   "filedThisCongress": 148,
+   "filedThisCongress": 149,
    "becameLaw": 4,
    "laws": [
     {
@@ -6446,17 +6471,17 @@
      "title": "AN ACT EXTENDING THE DURATION OF THE SECOND CONGRESSIONAL COMMISSION ON EDUCATION, AMENDING FOR THE PURPOSE REPUBLIC ACT NO. 11899, OTHERWISE KNOWN AS THE “SECOND CONGRESSIONAL COMMISSION ON EDUCATION (EDCOM II) ACT”"
     },
     {
-     "number": "HB04745",
-     "ra": "12321",
-     "title": "AN ACT ESTABLISHING PUBLIC BASIC EDUCATION SCHOOLS IN GEOGRAPHICALLY ISOLATED AND DISADVANTAGED AND CONFLICT-AFFECTED AREAS, PROVIDING ACCESS ROADS LEADING TO LAST MILE SCHOOLS, AND APPROPRIATING FUNDS THEREFOR"
-    },
-    {
      "number": "HB04058",
      "ra": "12314",
      "title": "AN ACT APPROPRIATING FUNDS FOR THE OPERATION OF THE GOVERNMENT OF THE REPUBLIC OF THE PHILIPPINES FROM JANUARY ONE TO DECEMBER THIRTY ONE, TWO THOUSAND AND TWENTY SIX"
+    },
+    {
+     "number": "HB04745",
+     "ra": "12321",
+     "title": "AN ACT ESTABLISHING PUBLIC BASIC EDUCATION SCHOOLS IN GEOGRAPHICALLY ISOLATED AND DISADVANTAGED AND CONFLICT-AFFECTED AREAS, PROVIDING ACCESS ROADS LEADING TO LAST MILE SCHOOLS, AND APPROPRIATING FUNDS THEREFOR"
     }
    ],
-   "totalOnRecord": 441,
+   "totalOnRecord": 442,
    "congressesServed": 2,
    "topTopics": [
     {
@@ -6468,11 +6493,11 @@
      "count": 22
     },
     {
-     "label": "Labor and Employment",
-     "count": 13
+     "label": "Health",
+     "count": 14
     },
     {
-     "label": "Health",
+     "label": "Labor and Employment",
      "count": 13
     },
     {
@@ -6483,16 +6508,16 @@
    "coAuthors": [],
    "committees": [
     {
-     "name": "RULES",
-     "count": 32
+     "name": "JUSTICE",
+     "count": 40
     },
     {
      "name": "BASIC EDUCATION AND CULTURE",
      "count": 14
     },
     {
-     "name": "JUSTICE",
-     "count": 10
+     "name": "YOUTH AND SPORTS DEVELOPMENT",
+     "count": 7
     }
    ]
   },
@@ -6512,8 +6537,13 @@
     }
    ],
    "filedThisCongress": 74,
-   "becameLaw": 1,
+   "becameLaw": 2,
    "laws": [
+    {
+     "number": "HB10971",
+     "ra": "12326",
+     "title": "AN ACT FIXING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN TO FIVE (5) YEARS, AMENDING REPUBLIC ACT NO. 12232 OR “AN ACT SETTING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN, AND FOR OTHER PURPOSES”"
+    },
     {
      "number": "HB06429",
      "ra": "12315",
@@ -6546,13 +6576,13 @@
    ],
    "coAuthors": [
     {
-     "id": "01K5ST4A0X6GB62G2QZNJYXR84",
-     "name": "Raymond Democrito Mendoza",
+     "id": "01K5ST4DY2Q2G3VYZKAWZQRMEW",
+     "name": "Ma. Alana Samantha Santos",
      "count": 2
     },
     {
-     "id": "01K5ST4DY2Q2G3VYZKAWZQRMEW",
-     "name": "Ma. Alana Samantha Santos",
+     "id": "01K5ST4A0X6GB62G2QZNJYXR84",
+     "name": "Raymond Democrito Mendoza",
      "count": 2
     }
    ],
@@ -6841,8 +6871,8 @@
      "count": 65
     },
     {
-     "name": "RULES",
-     "count": 15
+     "name": "JUSTICE",
+     "count": 22
     },
     {
      "name": "LEGISLATIVE FRANCHISES",
@@ -7213,14 +7243,14 @@
    "committees": [
     {
      "name": "JUSTICE",
-     "count": 14
+     "count": 20
     },
     {
      "name": "HEALTH",
      "count": 9
     },
     {
-     "name": "RULES",
+     "name": "BASIC EDUCATION AND CULTURE",
      "count": 8
     }
    ]
@@ -7412,8 +7442,8 @@
      "count": 20
     },
     {
-     "name": "RULES",
-     "count": 11
+     "name": "JUSTICE",
+     "count": 12
     },
     {
      "name": "HEALTH",
@@ -7617,7 +7647,7 @@
     },
     {
      "name": "BASIC EDUCATION AND CULTURE",
-     "count": 13
+     "count": 15
     },
     {
      "name": "AGRICULTURE AND FOOD",
@@ -7705,8 +7735,13 @@
     }
    ],
    "filedThisCongress": 65,
-   "becameLaw": 2,
+   "becameLaw": 3,
    "laws": [
+    {
+     "number": "HB10971",
+     "ra": "12326",
+     "title": "AN ACT FIXING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN TO FIVE (5) YEARS, AMENDING REPUBLIC ACT NO. 12232 OR “AN ACT SETTING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN, AND FOR OTHER PURPOSES”"
+    },
     {
      "number": "HB08476",
      "ra": "12325",
@@ -7782,8 +7817,13 @@
     }
    ],
    "filedThisCongress": 26,
-   "becameLaw": 1,
+   "becameLaw": 2,
    "laws": [
+    {
+     "number": "HB10971",
+     "ra": "12326",
+     "title": "AN ACT FIXING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN TO FIVE (5) YEARS, AMENDING REPUBLIC ACT NO. 12232 OR “AN ACT SETTING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN, AND FOR OTHER PURPOSES”"
+    },
     {
      "number": "HB04058",
      "ra": "12314",
@@ -7827,12 +7867,12 @@
      "count": 6
     },
     {
-     "name": "REFORESTATION",
+     "name": "LOCAL GOVERNMENT",
      "count": 3
     },
     {
-     "name": "RULES",
-     "count": 2
+     "name": "REFORESTATION",
+     "count": 3
     }
    ]
   },
@@ -8161,7 +8201,7 @@
      "count": 1
     },
     {
-     "label": "Taxation",
+     "label": "Constitutional and Electoral Matters",
      "count": 1
     }
    ],
@@ -8252,7 +8292,7 @@
      "count": 4
     },
     {
-     "name": "REVISION OF LAWS",
+     "name": "LABOR AND EMPLOYMENT",
      "count": 3
     }
    ]
@@ -8543,7 +8583,7 @@
    "committees": [
     {
      "name": "GOVERNMENT ENTERPRISES AND PRIVATIZATION",
-     "count": 4
+     "count": 5
     },
     {
      "name": "WAYS AND MEANS",
@@ -8656,7 +8696,7 @@
    "committees": [
     {
      "name": "JUSTICE",
-     "count": 19
+     "count": 20
     },
     {
      "name": "YOUTH AND SPORTS DEVELOPMENT",
@@ -8752,7 +8792,7 @@
    "congresses": [
     {
      "congress": 20,
-     "bills": 134
+     "bills": 138
     },
     {
      "congress": 19,
@@ -8771,7 +8811,7 @@
      "bills": 138
     }
    ],
-   "filedThisCongress": 134,
+   "filedThisCongress": 138,
    "becameLaw": 1,
    "laws": [
     {
@@ -8780,7 +8820,7 @@
      "title": "AUTOMATIC SUSPENSION OR REDUCTION OF EXCISE TАХ ON PETROLEUM PRODUCTS"
     }
    ],
-   "totalOnRecord": 832,
+   "totalOnRecord": 836,
    "congressesServed": 5,
    "topTopics": [
     {
@@ -8792,11 +8832,11 @@
      "count": 14
     },
     {
-     "label": "Transportation",
-     "count": 11
+     "label": "Labor and Employment",
+     "count": 12
     },
     {
-     "label": "Labor and Employment",
+     "label": "Transportation",
      "count": 11
     },
     {
@@ -8811,12 +8851,12 @@
      "count": 16
     },
     {
-     "name": "PUBLIC SERVICES",
+     "name": "BASIC EDUCATION",
      "count": 10
     },
     {
-     "name": "BASIC EDUCATION",
-     "count": 9
+     "name": "PUBLIC SERVICES",
+     "count": 10
     }
    ]
   },
@@ -8832,7 +8872,7 @@
    "congresses": [
     {
      "congress": 20,
-     "bills": 326
+     "bills": 329
     },
     {
      "congress": 19,
@@ -8855,15 +8895,15 @@
      "bills": 275
     }
    ],
-   "filedThisCongress": 326,
+   "filedThisCongress": 329,
    "becameLaw": 0,
    "laws": [],
-   "totalOnRecord": 2714,
+   "totalOnRecord": 2717,
    "congressesServed": 6,
    "topTopics": [
     {
      "label": "Education",
-     "count": 45
+     "count": 46
     },
     {
      "label": "Health",
@@ -8886,15 +8926,15 @@
    "committees": [
     {
      "name": "HEALTH AND DEMOGRAPHY",
-     "count": 28
+     "count": 29
+    },
+    {
+     "name": "BASIC EDUCATION",
+     "count": 22
     },
     {
      "name": "JUSTICE AND HUMAN RIGHTS",
      "count": 22
-    },
-    {
-     "name": "BASIC EDUCATION",
-     "count": 21
     }
    ]
   },
@@ -9170,11 +9210,11 @@
    ],
    "committees": [
     {
-     "name": "RULES",
+     "name": "GOVERNMENT ENTERPRISES AND PRIVATIZATION",
      "count": 3
     },
     {
-     "name": "GOVERNMENT ENTERPRISES AND PRIVATIZATION",
+     "name": "JUSTICE",
      "count": 2
     },
     {
@@ -9195,7 +9235,7 @@
    "congresses": [
     {
      "congress": 20,
-     "bills": 37
+     "bills": 39
     },
     {
      "congress": 18,
@@ -9210,7 +9250,7 @@
      "bills": 23
     }
    ],
-   "filedThisCongress": 37,
+   "filedThisCongress": 39,
    "becameLaw": 1,
    "laws": [
     {
@@ -9219,12 +9259,16 @@
      "title": "AN ACT ESTABLISHING PUBLIC BASIC EDUCATION SCHOOLS IN GEOGRAPHICALLY ISOLATED AND DISADVANTAGED AND CONFLICT-AFFECTED AREAS, PROVIDING ACCESS ROADS LEADING TO LAST MILE SCHOOLS, AND APPROPRIATING FUNDS THEREFOR"
     }
    ],
-   "totalOnRecord": 124,
+   "totalOnRecord": 126,
    "congressesServed": 4,
    "topTopics": [
     {
      "label": "Education",
      "count": 8
+    },
+    {
+     "label": "Health",
+     "count": 6
     },
     {
      "label": "Public Order and Safety",
@@ -9233,10 +9277,6 @@
     {
      "label": "Government Administration",
      "count": 5
-    },
-    {
-     "label": "Health",
-     "count": 4
     },
     {
      "label": "Energy",
@@ -9305,8 +9345,13 @@
     }
    ],
    "filedThisCongress": 153,
-   "becameLaw": 4,
+   "becameLaw": 5,
    "laws": [
+    {
+     "number": "HB10971",
+     "ra": "12326",
+     "title": "AN ACT FIXING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN TO FIVE (5) YEARS, AMENDING REPUBLIC ACT NO. 12232 OR “AN ACT SETTING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN, AND FOR OTHER PURPOSES”"
+    },
     {
      "number": "HB08476",
      "ra": "12325",
@@ -9318,14 +9363,14 @@
      "title": "AN ACT ALLOWING THE DEPARTMENT OF EDUCATION THE FLEXIBILITY TO DETERMINE THE PEDAGOGICAL APPROACHES TO BE IMPLEMENTED IN THE BASIC EDUCATION CURRICULUM, AMENDING FOR THE PURPOSE SECTION 5 OF REPUBLIC ACT NO. 10533, OR THE \"ENHANCED BASIC EDUCATION ACT OF 2013\""
     },
     {
-     "number": "HB04745",
-     "ra": "12321",
-     "title": "AN ACT ESTABLISHING PUBLIC BASIC EDUCATION SCHOOLS IN GEOGRAPHICALLY ISOLATED AND DISADVANTAGED AND CONFLICT-AFFECTED AREAS, PROVIDING ACCESS ROADS LEADING TO LAST MILE SCHOOLS, AND APPROPRIATING FUNDS THEREFOR"
-    },
-    {
      "number": "HB04058",
      "ra": "12314",
      "title": "AN ACT APPROPRIATING FUNDS FOR THE OPERATION OF THE GOVERNMENT OF THE REPUBLIC OF THE PHILIPPINES FROM JANUARY ONE TO DECEMBER THIRTY ONE, TWO THOUSAND AND TWENTY SIX"
+    },
+    {
+     "number": "HB04745",
+     "ra": "12321",
+     "title": "AN ACT ESTABLISHING PUBLIC BASIC EDUCATION SCHOOLS IN GEOGRAPHICALLY ISOLATED AND DISADVANTAGED AND CONFLICT-AFFECTED AREAS, PROVIDING ACCESS ROADS LEADING TO LAST MILE SCHOOLS, AND APPROPRIATING FUNDS THEREFOR"
     }
    ],
    "totalOnRecord": 372,
@@ -9355,16 +9400,16 @@
    "coAuthors": [],
    "committees": [
     {
+     "name": "JUSTICE",
+     "count": 24
+    },
+    {
      "name": "HIGHER AND TECHNICAL EDUCATION",
      "count": 18
     },
     {
      "name": "BASIC EDUCATION AND CULTURE",
      "count": 17
-    },
-    {
-     "name": "RULES",
-     "count": 15
     }
    ]
   },
@@ -9380,7 +9425,7 @@
    "congresses": [
     {
      "congress": 20,
-     "bills": 77
+     "bills": 81
     },
     {
      "congress": 19,
@@ -9415,10 +9460,10 @@
      "bills": 75
     }
    ],
-   "filedThisCongress": 77,
+   "filedThisCongress": 81,
    "becameLaw": 0,
    "laws": [],
-   "totalOnRecord": 1293,
+   "totalOnRecord": 1297,
    "congressesServed": 9,
    "topTopics": [
     {
@@ -9426,19 +9471,19 @@
      "count": 12
     },
     {
+     "label": "Taxation",
+     "count": 9
+    },
+    {
      "label": "Energy",
      "count": 8
     },
     {
-     "label": "Taxation",
-     "count": 8
-    },
-    {
-     "label": "Public Works and Infrastructure",
+     "label": "Public Order and Safety",
      "count": 5
     },
     {
-     "label": "Government Administration",
+     "label": "Public Works and Infrastructure",
      "count": 5
     }
    ],
@@ -9450,7 +9495,7 @@
     },
     {
      "name": "RULES",
-     "count": 9
+     "count": 8
     },
     {
      "name": "CIVIL SERVICE, GOVERNMENT REORGANIZATION AND PROFESSIONAL REGULATION",
@@ -9519,15 +9564,15 @@
    "committees": [
     {
      "name": "HIGHER AND TECHNICAL EDUCATION",
-     "count": 29
-    },
-    {
-     "name": "RULES",
-     "count": 16
+     "count": 30
     },
     {
      "name": "JUSTICE",
-     "count": 8
+     "count": 22
+    },
+    {
+     "name": "BANKS AND FINANCIAL INTERMEDIARIES",
+     "count": 5
     }
    ]
   },
@@ -9572,14 +9617,14 @@
      "title": "AN ACT AUTHORIZING THE PRESIDENT OF THE PHILIPPINES TO SUSPEND OR REDUCE THE EXCISE TAXES ON PETROLEUM PRODUCTS DURING NATIONAL OR GLOBAL ECONOMIC EMERGENCIES, AMENDING FOR THE PURPOSE THE NATIONAL INTERNAL REVENUE CODE OF 1997, AS AMENDED"
     },
     {
-     "number": "HB04745",
-     "ra": "12321",
-     "title": "AN ACT ESTABLISHING PUBLIC BASIC EDUCATION SCHOOLS IN GEOGRAPHICALLY ISOLATED AND DISADVANTAGED AND CONFLICT-AFFECTED AREAS, PROVIDING ACCESS ROADS LEADING TO LAST MILE SCHOOLS, AND APPROPRIATING FUNDS THEREFOR"
-    },
-    {
      "number": "HB04058",
      "ra": "12314",
      "title": "AN ACT APPROPRIATING FUNDS FOR THE OPERATION OF THE GOVERNMENT OF THE REPUBLIC OF THE PHILIPPINES FROM JANUARY ONE TO DECEMBER THIRTY ONE, TWO THOUSAND AND TWENTY SIX"
+    },
+    {
+     "number": "HB04745",
+     "ra": "12321",
+     "title": "AN ACT ESTABLISHING PUBLIC BASIC EDUCATION SCHOOLS IN GEOGRAPHICALLY ISOLATED AND DISADVANTAGED AND CONFLICT-AFFECTED AREAS, PROVIDING ACCESS ROADS LEADING TO LAST MILE SCHOOLS, AND APPROPRIATING FUNDS THEREFOR"
     }
    ],
    "totalOnRecord": 184,
@@ -9609,16 +9654,16 @@
    "coAuthors": [],
    "committees": [
     {
-     "name": "RULES",
-     "count": 15
-    },
-    {
      "name": "JUSTICE",
-     "count": 8
+     "count": 22
     },
     {
      "name": "HIGHER AND TECHNICAL EDUCATION",
      "count": 5
+    },
+    {
+     "name": "BASIC EDUCATION AND CULTURE",
+     "count": 3
     }
    ]
   },
@@ -9724,14 +9769,14 @@
      "title": "AN ACT ALLOWING THE DEPARTMENT OF EDUCATION THE FLEXIBILITY TO DETERMINE THE PEDAGOGICAL APPROACHES TO BE IMPLEMENTED IN THE BASIC EDUCATION CURRICULUM, AMENDING FOR THE PURPOSE SECTION 5 OF REPUBLIC ACT NO. 10533, OR THE \"ENHANCED BASIC EDUCATION ACT OF 2013\""
     },
     {
-     "number": "HB04745",
-     "ra": "12321",
-     "title": "AN ACT ESTABLISHING PUBLIC BASIC EDUCATION SCHOOLS IN GEOGRAPHICALLY ISOLATED AND DISADVANTAGED AND CONFLICT-AFFECTED AREAS, PROVIDING ACCESS ROADS LEADING TO LAST MILE SCHOOLS, AND APPROPRIATING FUNDS THEREFOR"
-    },
-    {
      "number": "HB04058",
      "ra": "12314",
      "title": "AN ACT APPROPRIATING FUNDS FOR THE OPERATION OF THE GOVERNMENT OF THE REPUBLIC OF THE PHILIPPINES FROM JANUARY ONE TO DECEMBER THIRTY ONE, TWO THOUSAND AND TWENTY SIX"
+    },
+    {
+     "number": "HB04745",
+     "ra": "12321",
+     "title": "AN ACT ESTABLISHING PUBLIC BASIC EDUCATION SCHOOLS IN GEOGRAPHICALLY ISOLATED AND DISADVANTAGED AND CONFLICT-AFFECTED AREAS, PROVIDING ACCESS ROADS LEADING TO LAST MILE SCHOOLS, AND APPROPRIATING FUNDS THEREFOR"
     }
    ],
    "totalOnRecord": 110,
@@ -9765,11 +9810,11 @@
      "count": 21
     },
     {
-     "name": "RULES",
-     "count": 8
+     "name": "JUSTICE",
+     "count": 11
     },
     {
-     "name": "JUSTICE",
+     "name": "HOUSING AND URBAN DEVELOPMENT",
      "count": 5
     }
    ]
@@ -9955,16 +10000,16 @@
    ],
    "committees": [
     {
-     "name": "RULES",
-     "count": 23
-    },
-    {
      "name": "JUSTICE",
-     "count": 13
+     "count": 36
     },
     {
      "name": "HIGHER AND TECHNICAL EDUCATION",
      "count": 12
+    },
+    {
+     "name": "HEALTH",
+     "count": 6
     }
    ]
   },
@@ -9980,19 +10025,23 @@
    "congresses": [
     {
      "congress": 20,
-     "bills": 67
+     "bills": 76
     },
     {
      "congress": 19,
      "bills": 193
     }
    ],
-   "filedThisCongress": 67,
+   "filedThisCongress": 76,
    "becameLaw": 0,
    "laws": [],
-   "totalOnRecord": 260,
+   "totalOnRecord": 269,
    "congressesServed": 2,
    "topTopics": [
+    {
+     "label": "Education",
+     "count": 10
+    },
     {
      "label": "Health",
      "count": 8
@@ -10002,16 +10051,12 @@
      "count": 8
     },
     {
-     "label": "Transportation",
-     "count": 6
-    },
-    {
      "label": "Public Works and Infrastructure",
      "count": 6
     },
     {
-     "label": "Social Welfare",
-     "count": 5
+     "label": "Transportation",
+     "count": 6
     }
    ],
    "coAuthors": [],
@@ -10232,14 +10277,14 @@
    "becameLaw": 2,
    "laws": [
     {
-     "number": "HB04745",
-     "ra": "12321",
-     "title": "AN ACT ESTABLISHING PUBLIC BASIC EDUCATION SCHOOLS IN GEOGRAPHICALLY ISOLATED AND DISADVANTAGED AND CONFLICT-AFFECTED AREAS, PROVIDING ACCESS ROADS LEADING TO LAST MILE SCHOOLS, AND APPROPRIATING FUNDS THEREFOR"
-    },
-    {
      "number": "HB04058",
      "ra": "12314",
      "title": "AN ACT APPROPRIATING FUNDS FOR THE OPERATION OF THE GOVERNMENT OF THE REPUBLIC OF THE PHILIPPINES FROM JANUARY ONE TO DECEMBER THIRTY ONE, TWO THOUSAND AND TWENTY SIX"
+    },
+    {
+     "number": "HB04745",
+     "ra": "12321",
+     "title": "AN ACT ESTABLISHING PUBLIC BASIC EDUCATION SCHOOLS IN GEOGRAPHICALLY ISOLATED AND DISADVANTAGED AND CONFLICT-AFFECTED AREAS, PROVIDING ACCESS ROADS LEADING TO LAST MILE SCHOOLS, AND APPROPRIATING FUNDS THEREFOR"
     }
    ],
    "totalOnRecord": 311,
@@ -10269,15 +10314,15 @@
    "coAuthors": [],
    "committees": [
     {
-     "name": "RULES",
-     "count": 30
-    },
-    {
      "name": "JUSTICE",
-     "count": 10
+     "count": 40
     },
     {
      "name": "ENERGY",
+     "count": 4
+    },
+    {
+     "name": "BASIC EDUCATION AND CULTURE",
      "count": 4
     }
    ]
@@ -10339,16 +10384,16 @@
    ],
    "committees": [
     {
-     "name": "RULES",
-     "count": 14
+     "name": "JUSTICE",
+     "count": 24
     },
     {
      "name": "APPROPRIATIONS",
      "count": 12
     },
     {
-     "name": "JUSTICE",
-     "count": 10
+     "name": "HIGHER AND TECHNICAL EDUCATION",
+     "count": 8
     }
    ]
   },
@@ -10493,8 +10538,8 @@
    "coAuthors": [
     {
      "id": null,
-     "name": "Jan Franz Norbert Joselito Almario Chan",
-     "count": 7
+     "name": "Jan Almario Chan",
+     "count": 8
     }
    ],
    "committees": [
@@ -10544,17 +10589,22 @@
     }
    ],
    "filedThisCongress": 82,
-   "becameLaw": 2,
+   "becameLaw": 3,
    "laws": [
     {
-     "number": "HB04745",
-     "ra": "12321",
-     "title": "AN ACT ESTABLISHING PUBLIC BASIC EDUCATION SCHOOLS IN GEOGRAPHICALLY ISOLATED AND DISADVANTAGED AND CONFLICT-AFFECTED AREAS, PROVIDING ACCESS ROADS LEADING TO LAST MILE SCHOOLS, AND APPROPRIATING FUNDS THEREFOR"
+     "number": "HB10971",
+     "ra": "12326",
+     "title": "AN ACT FIXING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN TO FIVE (5) YEARS, AMENDING REPUBLIC ACT NO. 12232 OR “AN ACT SETTING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN, AND FOR OTHER PURPOSES”"
     },
     {
      "number": "HB04058",
      "ra": "12314",
      "title": "AN ACT APPROPRIATING FUNDS FOR THE OPERATION OF THE GOVERNMENT OF THE REPUBLIC OF THE PHILIPPINES FROM JANUARY ONE TO DECEMBER THIRTY ONE, TWO THOUSAND AND TWENTY SIX"
+    },
+    {
+     "number": "HB04745",
+     "ra": "12321",
+     "title": "AN ACT ESTABLISHING PUBLIC BASIC EDUCATION SCHOOLS IN GEOGRAPHICALLY ISOLATED AND DISADVANTAGED AND CONFLICT-AFFECTED AREAS, PROVIDING ACCESS ROADS LEADING TO LAST MILE SCHOOLS, AND APPROPRIATING FUNDS THEREFOR"
     }
    ],
    "totalOnRecord": 190,
@@ -10595,16 +10645,16 @@
    ],
    "committees": [
     {
-     "name": "RULES",
-     "count": 32
-    },
-    {
      "name": "JUSTICE",
-     "count": 10
+     "count": 40
     },
     {
      "name": "LOCAL GOVERNMENT",
      "count": 5
+    },
+    {
+     "name": "BASIC EDUCATION AND CULTURE",
+     "count": 4
     }
    ]
   },
@@ -10679,16 +10729,16 @@
    ],
    "committees": [
     {
-     "name": "RULES",
-     "count": 15
-    },
-    {
      "name": "JUSTICE",
-     "count": 9
+     "count": 23
     },
     {
      "name": "HEALTH",
      "count": 6
+    },
+    {
+     "name": "HIGHER AND TECHNICAL EDUCATION",
+     "count": 5
     }
    ]
   },
@@ -10850,8 +10900,13 @@
     }
    ],
    "filedThisCongress": 60,
-   "becameLaw": 1,
+   "becameLaw": 2,
    "laws": [
+    {
+     "number": "HB10971",
+     "ra": "12326",
+     "title": "AN ACT FIXING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN TO FIVE (5) YEARS, AMENDING REPUBLIC ACT NO. 12232 OR “AN ACT SETTING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN, AND FOR OTHER PURPOSES”"
+    },
     {
      "number": "HB04058",
      "ra": "12314",
@@ -10896,8 +10951,8 @@
    ],
    "committees": [
     {
-     "name": "RULES",
-     "count": 17
+     "name": "JUSTICE",
+     "count": 18
     },
     {
      "name": "LOCAL GOVERNMENT",
@@ -11003,8 +11058,13 @@
     }
    ],
    "filedThisCongress": 56,
-   "becameLaw": 2,
+   "becameLaw": 3,
    "laws": [
+    {
+     "number": "HB10971",
+     "ra": "12326",
+     "title": "AN ACT FIXING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN TO FIVE (5) YEARS, AMENDING REPUBLIC ACT NO. 12232 OR “AN ACT SETTING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN, AND FOR OTHER PURPOSES”"
+    },
     {
      "number": "HB08476",
      "ra": "12325",
@@ -11036,7 +11096,7 @@
      "count": 2
     },
     {
-     "label": "Health",
+     "label": "Information and Communications Technology",
      "count": 2
     }
    ],
@@ -11069,16 +11129,16 @@
    ],
    "committees": [
     {
-     "name": "RULES",
-     "count": 14
+     "name": "JUSTICE",
+     "count": 22
     },
     {
      "name": "LEGISLATIVE FRANCHISES",
      "count": 13
     },
     {
-     "name": "JUSTICE",
-     "count": 8
+     "name": "LOCAL GOVERNMENT",
+     "count": 2
     }
    ]
   },
@@ -11094,10 +11154,10 @@
    "congresses": [
     {
      "congress": 20,
-     "bills": 175
+     "bills": 183
     }
    ],
-   "filedThisCongress": 175,
+   "filedThisCongress": 183,
    "becameLaw": 4,
    "laws": [
     {
@@ -11121,24 +11181,24 @@
      "title": "AN ACT ESTABLISHING PUBLIC BASIC EDUCATION SCHOOLS IN GEOGRAPHICALLY ISOLATED AND DISADVANTAGED AND CONFLICT-AFFECTED AREAS, PROVIDING ACCESS ROADS LEADING TO LAST MILE SCHOOLS, AND APPROPRIATING FUNDS THEREFOR"
     }
    ],
-   "totalOnRecord": 175,
+   "totalOnRecord": 183,
    "congressesServed": 1,
    "topTopics": [
     {
      "label": "Education",
-     "count": 55
+     "count": 57
     },
     {
      "label": "Justice and Judiciary",
      "count": 24
     },
     {
-     "label": "Health",
-     "count": 10
+     "label": "Social Welfare",
+     "count": 11
     },
     {
-     "label": "Social Welfare",
-     "count": 9
+     "label": "Health",
+     "count": 11
     },
     {
      "label": "Transportation",
@@ -11178,8 +11238,8 @@
      "count": 41
     },
     {
-     "name": "RULES",
-     "count": 22
+     "name": "JUSTICE",
+     "count": 25
     },
     {
      "name": "BASIC EDUCATION AND CULTURE",
@@ -11241,11 +11301,11 @@
      "count": 8
     },
     {
-     "label": "Social Welfare",
+     "label": "Taxation",
      "count": 7
     },
     {
-     "label": "Taxation",
+     "label": "Social Welfare",
      "count": 7
     }
    ],
@@ -11444,7 +11504,7 @@
    "congresses": [
     {
      "congress": 20,
-     "bills": 102
+     "bills": 113
     },
     {
      "congress": 19,
@@ -11455,31 +11515,31 @@
      "bills": 112
     }
    ],
-   "filedThisCongress": 102,
+   "filedThisCongress": 113,
    "becameLaw": 0,
    "laws": [],
-   "totalOnRecord": 357,
+   "totalOnRecord": 368,
    "congressesServed": 3,
    "topTopics": [
     {
      "label": "Health",
-     "count": 21
+     "count": 23
     },
     {
      "label": "Education",
-     "count": 12
+     "count": 18
     },
     {
      "label": "Labor and Employment",
-     "count": 9
+     "count": 10
+    },
+    {
+     "label": "Social Welfare",
+     "count": 7
     },
     {
      "label": "Housing and Urban Development",
      "count": 7
-    },
-    {
-     "label": "Social Welfare",
-     "count": 6
     }
    ],
    "coAuthors": [],
@@ -11490,11 +11550,11 @@
     },
     {
      "name": "HEALTH AND DEMOGRAPHY",
-     "count": 10
+     "count": 13
     },
     {
-     "name": "BASIC EDUCATION",
-     "count": 8
+     "name": "RULES",
+     "count": 10
     }
    ]
   },
@@ -11510,7 +11570,7 @@
    "congresses": [
     {
      "congress": 20,
-     "bills": 11
+     "bills": 12
     },
     {
      "congress": 19,
@@ -11521,16 +11581,21 @@
      "bills": 11
     }
    ],
-   "filedThisCongress": 11,
-   "becameLaw": 1,
+   "filedThisCongress": 12,
+   "becameLaw": 2,
    "laws": [
+    {
+     "number": "HB10971",
+     "ra": "12326",
+     "title": "AN ACT FIXING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN TO FIVE (5) YEARS, AMENDING REPUBLIC ACT NO. 12232 OR “AN ACT SETTING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN, AND FOR OTHER PURPOSES”"
+    },
     {
      "number": "HB04058",
      "ra": "12314",
      "title": "AN ACT APPROPRIATING FUNDS FOR THE OPERATION OF THE GOVERNMENT OF THE REPUBLIC OF THE PHILIPPINES FROM JANUARY ONE TO DECEMBER THIRTY ONE, TWO THOUSAND AND TWENTY SIX"
     }
    ],
-   "totalOnRecord": 162,
+   "totalOnRecord": 163,
    "congressesServed": 3,
    "topTopics": [
     {
@@ -11546,11 +11611,11 @@
      "count": 2
     },
     {
-     "label": "Education",
+     "label": "Appropriations and Public Finance",
      "count": 1
     },
     {
-     "label": "Taxation",
+     "label": "Education",
      "count": 1
     }
    ],
@@ -11581,8 +11646,8 @@
      "count": 2
     },
     {
-     "name": "SUFFRAGE AND ELECTORAL REFORMS",
-     "count": 1
+     "name": "APPROPRIATIONS",
+     "count": 2
     }
    ]
   },
@@ -11598,16 +11663,21 @@
    "congresses": [
     {
      "congress": 20,
-     "bills": 110
+     "bills": 111
     },
     {
      "congress": 19,
      "bills": 195
     }
    ],
-   "filedThisCongress": 110,
-   "becameLaw": 2,
+   "filedThisCongress": 111,
+   "becameLaw": 3,
    "laws": [
+    {
+     "number": "HB10971",
+     "ra": "12326",
+     "title": "AN ACT FIXING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN TO FIVE (5) YEARS, AMENDING REPUBLIC ACT NO. 12232 OR “AN ACT SETTING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN, AND FOR OTHER PURPOSES”"
+    },
     {
      "number": "HB08476",
      "ra": "12325",
@@ -11619,7 +11689,7 @@
      "title": "AN ACT APPROPRIATING FUNDS FOR THE OPERATION OF THE GOVERNMENT OF THE REPUBLIC OF THE PHILIPPINES FROM JANUARY ONE TO DECEMBER THIRTY ONE, TWO THOUSAND AND TWENTY SIX"
     }
    ],
-   "totalOnRecord": 305,
+   "totalOnRecord": 306,
    "congressesServed": 2,
    "topTopics": [
     {
@@ -11627,11 +11697,11 @@
      "count": 15
     },
     {
-     "label": "Education",
-     "count": 11
+     "label": "Health",
+     "count": 12
     },
     {
-     "label": "Health",
+     "label": "Education",
      "count": 11
     },
     {
@@ -11660,7 +11730,7 @@
      "count": 7
     },
     {
-     "name": "AGRICULTURE AND FOOD",
+     "name": "YOUTH AND SPORTS DEVELOPMENT",
      "count": 7
     }
    ]
@@ -11693,14 +11763,14 @@
      "title": "AN ACT EXPANDING THE COVERAGE OF THE TERTIARY EDUCATION SUBSIDY, AMENDING FOR THE PURPOSE REPUBLIC ACT NO. 10931, OTHERWISE KNOWN AS THE “UNIVERSAL ACCESS TO QUALITY TERTIARY EDUCATION ACT”, AND APPROPRIATING FUNDS THEREFOR"
     },
     {
-     "number": "HB04745",
-     "ra": "12321",
-     "title": "AN ACT ESTABLISHING PUBLIC BASIC EDUCATION SCHOOLS IN GEOGRAPHICALLY ISOLATED AND DISADVANTAGED AND CONFLICT-AFFECTED AREAS, PROVIDING ACCESS ROADS LEADING TO LAST MILE SCHOOLS, AND APPROPRIATING FUNDS THEREFOR"
-    },
-    {
      "number": "HB04058",
      "ra": "12314",
      "title": "AN ACT APPROPRIATING FUNDS FOR THE OPERATION OF THE GOVERNMENT OF THE REPUBLIC OF THE PHILIPPINES FROM JANUARY ONE TO DECEMBER THIRTY ONE, TWO THOUSAND AND TWENTY SIX"
+    },
+    {
+     "number": "HB04745",
+     "ra": "12321",
+     "title": "AN ACT ESTABLISHING PUBLIC BASIC EDUCATION SCHOOLS IN GEOGRAPHICALLY ISOLATED AND DISADVANTAGED AND CONFLICT-AFFECTED AREAS, PROVIDING ACCESS ROADS LEADING TO LAST MILE SCHOOLS, AND APPROPRIATING FUNDS THEREFOR"
     }
    ],
    "totalOnRecord": 124,
@@ -11730,16 +11800,16 @@
    "coAuthors": [],
    "committees": [
     {
-     "name": "RULES",
-     "count": 15
-    },
-    {
      "name": "JUSTICE",
-     "count": 8
+     "count": 22
     },
     {
      "name": "BASIC EDUCATION AND CULTURE",
      "count": 7
+    },
+    {
+     "name": "HEALTH",
+     "count": 4
     }
    ]
   },
@@ -11759,8 +11829,13 @@
     }
    ],
    "filedThisCongress": 109,
-   "becameLaw": 4,
+   "becameLaw": 5,
    "laws": [
+    {
+     "number": "HB10971",
+     "ra": "12326",
+     "title": "AN ACT FIXING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN TO FIVE (5) YEARS, AMENDING REPUBLIC ACT NO. 12232 OR “AN ACT SETTING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN, AND FOR OTHER PURPOSES”"
+    },
     {
      "number": "HB08476",
      "ra": "12325",
@@ -11838,8 +11913,13 @@
     }
    ],
    "filedThisCongress": 45,
-   "becameLaw": 2,
+   "becameLaw": 3,
    "laws": [
+    {
+     "number": "HB10971",
+     "ra": "12326",
+     "title": "AN ACT FIXING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN TO FIVE (5) YEARS, AMENDING REPUBLIC ACT NO. 12232 OR “AN ACT SETTING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN, AND FOR OTHER PURPOSES”"
+    },
     {
      "number": "HB05939",
      "ra": "12322",
@@ -11923,8 +12003,13 @@
     }
    ],
    "filedThisCongress": 47,
-   "becameLaw": 1,
+   "becameLaw": 2,
    "laws": [
+    {
+     "number": "HB10971",
+     "ra": "12326",
+     "title": "AN ACT FIXING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN TO FIVE (5) YEARS, AMENDING REPUBLIC ACT NO. 12232 OR “AN ACT SETTING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN, AND FOR OTHER PURPOSES”"
+    },
     {
      "number": "HB04058",
      "ra": "12314",
@@ -12088,11 +12173,11 @@
      "count": 4
     },
     {
-     "label": "Health",
+     "label": "Taxation",
      "count": 2
     },
     {
-     "label": "Taxation",
+     "label": "Health",
      "count": 2
     }
    ],
@@ -12429,8 +12514,13 @@
     }
    ],
    "filedThisCongress": 132,
-   "becameLaw": 4,
+   "becameLaw": 5,
    "laws": [
+    {
+     "number": "HB10971",
+     "ra": "12326",
+     "title": "AN ACT FIXING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN TO FIVE (5) YEARS, AMENDING REPUBLIC ACT NO. 12232 OR “AN ACT SETTING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN, AND FOR OTHER PURPOSES”"
+    },
     {
      "number": "HB08476",
      "ra": "12325",
@@ -12442,14 +12532,14 @@
      "title": "AN ACT PROVIDING FOR THE DATE OF THE FIRST REGULAR PARLIAMENTARY ELECTIONS IN THE BANGSAMORO AUTONOMOUS REGION IN MUSLIM MINDANAO, FURTHER AMENDING FOR THE PURPOSE SECTION 13, ARTICLE XVI OF REPUBLIC ACT NO. 11054, AS AMENDED, OTHERWISE KNOWN AS THE “ORGANIC LAW FOR THE BANGSAMORO AUTONOMOUS REGION IN MUSLIM MINDANAO”"
     },
     {
-     "number": "HB04745",
-     "ra": "12321",
-     "title": "AN ACT ESTABLISHING PUBLIC BASIC EDUCATION SCHOOLS IN GEOGRAPHICALLY ISOLATED AND DISADVANTAGED AND CONFLICT-AFFECTED AREAS, PROVIDING ACCESS ROADS LEADING TO LAST MILE SCHOOLS, AND APPROPRIATING FUNDS THEREFOR"
-    },
-    {
      "number": "HB04058",
      "ra": "12314",
      "title": "AN ACT APPROPRIATING FUNDS FOR THE OPERATION OF THE GOVERNMENT OF THE REPUBLIC OF THE PHILIPPINES FROM JANUARY ONE TO DECEMBER THIRTY ONE, TWO THOUSAND AND TWENTY SIX"
+    },
+    {
+     "number": "HB04745",
+     "ra": "12321",
+     "title": "AN ACT ESTABLISHING PUBLIC BASIC EDUCATION SCHOOLS IN GEOGRAPHICALLY ISOLATED AND DISADVANTAGED AND CONFLICT-AFFECTED AREAS, PROVIDING ACCESS ROADS LEADING TO LAST MILE SCHOOLS, AND APPROPRIATING FUNDS THEREFOR"
     }
    ],
    "totalOnRecord": 438,
@@ -12485,8 +12575,8 @@
    ],
    "committees": [
     {
-     "name": "RULES",
-     "count": 16
+     "name": "JUSTICE",
+     "count": 17
     },
     {
      "name": "HIGHER AND TECHNICAL EDUCATION",
@@ -12547,11 +12637,11 @@
      "count": 3
     },
     {
-     "name": "CIVIL SERVICE AND PROFESSIONAL REGULATION",
+     "name": "JUSTICE",
      "count": 2
     },
     {
-     "name": "SUFFRAGE AND ELECTORAL REFORMS",
+     "name": "CIVIL SERVICE AND PROFESSIONAL REGULATION",
      "count": 2
     }
    ]
@@ -12597,14 +12687,14 @@
      "title": "AN ACT PROVIDING FOR THE DATE OF THE FIRST REGULAR PARLIAMENTARY ELECTIONS IN THE BANGSAMORO AUTONOMOUS REGION IN MUSLIM MINDANAO, FURTHER AMENDING FOR THE PURPOSE SECTION 13, ARTICLE XVI OF REPUBLIC ACT NO. 11054, AS AMENDED, OTHERWISE KNOWN AS THE “ORGANIC LAW FOR THE BANGSAMORO AUTONOMOUS REGION IN MUSLIM MINDANAO”"
     },
     {
-     "number": "HB04745",
-     "ra": "12321",
-     "title": "AN ACT ESTABLISHING PUBLIC BASIC EDUCATION SCHOOLS IN GEOGRAPHICALLY ISOLATED AND DISADVANTAGED AND CONFLICT-AFFECTED AREAS, PROVIDING ACCESS ROADS LEADING TO LAST MILE SCHOOLS, AND APPROPRIATING FUNDS THEREFOR"
-    },
-    {
      "number": "HB04058",
      "ra": "12314",
      "title": "AN ACT APPROPRIATING FUNDS FOR THE OPERATION OF THE GOVERNMENT OF THE REPUBLIC OF THE PHILIPPINES FROM JANUARY ONE TO DECEMBER THIRTY ONE, TWO THOUSAND AND TWENTY SIX"
+    },
+    {
+     "number": "HB04745",
+     "ra": "12321",
+     "title": "AN ACT ESTABLISHING PUBLIC BASIC EDUCATION SCHOOLS IN GEOGRAPHICALLY ISOLATED AND DISADVANTAGED AND CONFLICT-AFFECTED AREAS, PROVIDING ACCESS ROADS LEADING TO LAST MILE SCHOOLS, AND APPROPRIATING FUNDS THEREFOR"
     }
    ],
    "totalOnRecord": 183,
@@ -12663,8 +12753,8 @@
      "count": 7
     },
     {
-     "name": "JUSTICE",
-     "count": 4
+     "name": "LOCAL GOVERNMENT",
+     "count": 6
     }
    ]
   },
@@ -12684,8 +12774,14 @@
     }
    ],
    "filedThisCongress": 54,
-   "becameLaw": 0,
-   "laws": [],
+   "becameLaw": 1,
+   "laws": [
+    {
+     "number": "HB10971",
+     "ra": "12326",
+     "title": "AN ACT FIXING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN TO FIVE (5) YEARS, AMENDING REPUBLIC ACT NO. 12232 OR “AN ACT SETTING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN, AND FOR OTHER PURPOSES”"
+    }
+   ],
    "totalOnRecord": 54,
    "congressesServed": 1,
    "topTopics": [
@@ -12738,7 +12834,7 @@
    "congresses": [
     {
      "congress": 20,
-     "bills": 103
+     "bills": 104
     },
     {
      "congress": 19,
@@ -12761,10 +12857,10 @@
      "bills": 7
     }
    ],
-   "filedThisCongress": 103,
+   "filedThisCongress": 104,
    "becameLaw": 0,
    "laws": [],
-   "totalOnRecord": 533,
+   "totalOnRecord": 534,
    "congressesServed": 6,
    "topTopics": [
     {
@@ -12796,7 +12892,7 @@
     },
     {
      "name": "WOMEN, CHILDREN, FAMILY RELATIONS AND GENDER EQUALITY",
-     "count": 14
+     "count": 15
     },
     {
      "name": "CIVIL SERVICE, GOVERNMENT REORGANIZATION AND PROFESSIONAL REGULATION",
@@ -12827,14 +12923,14 @@
    "becameLaw": 2,
    "laws": [
     {
-     "number": "HB04745",
-     "ra": "12321",
-     "title": "AN ACT ESTABLISHING PUBLIC BASIC EDUCATION SCHOOLS IN GEOGRAPHICALLY ISOLATED AND DISADVANTAGED AND CONFLICT-AFFECTED AREAS, PROVIDING ACCESS ROADS LEADING TO LAST MILE SCHOOLS, AND APPROPRIATING FUNDS THEREFOR"
-    },
-    {
      "number": "HB04058",
      "ra": "12314",
      "title": "AN ACT APPROPRIATING FUNDS FOR THE OPERATION OF THE GOVERNMENT OF THE REPUBLIC OF THE PHILIPPINES FROM JANUARY ONE TO DECEMBER THIRTY ONE, TWO THOUSAND AND TWENTY SIX"
+    },
+    {
+     "number": "HB04745",
+     "ra": "12321",
+     "title": "AN ACT ESTABLISHING PUBLIC BASIC EDUCATION SCHOOLS IN GEOGRAPHICALLY ISOLATED AND DISADVANTAGED AND CONFLICT-AFFECTED AREAS, PROVIDING ACCESS ROADS LEADING TO LAST MILE SCHOOLS, AND APPROPRIATING FUNDS THEREFOR"
     }
    ],
    "totalOnRecord": 677,
@@ -13009,15 +13105,15 @@
    "congressesServed": 2,
    "topTopics": [
     {
-     "label": "Health",
-     "count": 2
-    },
-    {
      "label": "Social Welfare",
      "count": 2
     },
     {
      "label": "Local Government",
+     "count": 2
+    },
+    {
+     "label": "Health",
      "count": 2
     },
     {
@@ -13036,7 +13132,7 @@
      "count": 2
     },
     {
-     "name": "HEALTH",
+     "name": "GOVERNMENT ENTERPRISES AND PRIVATIZATION",
      "count": 2
     },
     {
@@ -13244,11 +13340,11 @@
      "count": 8
     },
     {
-     "label": "Social Welfare",
+     "label": "Culture, Arts and Heritage",
      "count": 4
     },
     {
-     "label": "Culture, Arts and Heritage",
+     "label": "Social Welfare",
      "count": 4
     }
    ],
@@ -13388,8 +13484,13 @@
     }
    ],
    "filedThisCongress": 33,
-   "becameLaw": 1,
+   "becameLaw": 2,
    "laws": [
+    {
+     "number": "HB10971",
+     "ra": "12326",
+     "title": "AN ACT FIXING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN TO FIVE (5) YEARS, AMENDING REPUBLIC ACT NO. 12232 OR “AN ACT SETTING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN, AND FOR OTHER PURPOSES”"
+    },
     {
      "number": "HB08418",
      "ra": "12316",
@@ -13656,14 +13757,14 @@
      "title": "AN ACT ALLOWING THE DEPARTMENT OF EDUCATION THE FLEXIBILITY TO DETERMINE THE PEDAGOGICAL APPROACHES TO BE IMPLEMENTED IN THE BASIC EDUCATION CURRICULUM, AMENDING FOR THE PURPOSE SECTION 5 OF REPUBLIC ACT NO. 10533, OR THE \"ENHANCED BASIC EDUCATION ACT OF 2013\""
     },
     {
-     "number": "HB04745",
-     "ra": "12321",
-     "title": "AN ACT ESTABLISHING PUBLIC BASIC EDUCATION SCHOOLS IN GEOGRAPHICALLY ISOLATED AND DISADVANTAGED AND CONFLICT-AFFECTED AREAS, PROVIDING ACCESS ROADS LEADING TO LAST MILE SCHOOLS, AND APPROPRIATING FUNDS THEREFOR"
-    },
-    {
      "number": "HB04058",
      "ra": "12314",
      "title": "AN ACT APPROPRIATING FUNDS FOR THE OPERATION OF THE GOVERNMENT OF THE REPUBLIC OF THE PHILIPPINES FROM JANUARY ONE TO DECEMBER THIRTY ONE, TWO THOUSAND AND TWENTY SIX"
+    },
+    {
+     "number": "HB04745",
+     "ra": "12321",
+     "title": "AN ACT ESTABLISHING PUBLIC BASIC EDUCATION SCHOOLS IN GEOGRAPHICALLY ISOLATED AND DISADVANTAGED AND CONFLICT-AFFECTED AREAS, PROVIDING ACCESS ROADS LEADING TO LAST MILE SCHOOLS, AND APPROPRIATING FUNDS THEREFOR"
     }
    ],
    "totalOnRecord": 46,
@@ -13693,7 +13794,7 @@
    "coAuthors": [],
    "committees": [
     {
-     "name": "RULES",
+     "name": "JUSTICE",
      "count": 12
     },
     {
@@ -13740,14 +13841,14 @@
      "title": "AN ACT ALLOWING THE DEPARTMENT OF EDUCATION THE FLEXIBILITY TO DETERMINE THE PEDAGOGICAL APPROACHES TO BE IMPLEMENTED IN THE BASIC EDUCATION CURRICULUM, AMENDING FOR THE PURPOSE SECTION 5 OF REPUBLIC ACT NO. 10533, OR THE \"ENHANCED BASIC EDUCATION ACT OF 2013\""
     },
     {
-     "number": "HB04745",
-     "ra": "12321",
-     "title": "AN ACT ESTABLISHING PUBLIC BASIC EDUCATION SCHOOLS IN GEOGRAPHICALLY ISOLATED AND DISADVANTAGED AND CONFLICT-AFFECTED AREAS, PROVIDING ACCESS ROADS LEADING TO LAST MILE SCHOOLS, AND APPROPRIATING FUNDS THEREFOR"
-    },
-    {
      "number": "HB04058",
      "ra": "12314",
      "title": "AN ACT APPROPRIATING FUNDS FOR THE OPERATION OF THE GOVERNMENT OF THE REPUBLIC OF THE PHILIPPINES FROM JANUARY ONE TO DECEMBER THIRTY ONE, TWO THOUSAND AND TWENTY SIX"
+    },
+    {
+     "number": "HB04745",
+     "ra": "12321",
+     "title": "AN ACT ESTABLISHING PUBLIC BASIC EDUCATION SCHOOLS IN GEOGRAPHICALLY ISOLATED AND DISADVANTAGED AND CONFLICT-AFFECTED AREAS, PROVIDING ACCESS ROADS LEADING TO LAST MILE SCHOOLS, AND APPROPRIATING FUNDS THEREFOR"
     }
    ],
    "totalOnRecord": 56,
@@ -13808,7 +13909,7 @@
    "congresses": [
     {
      "congress": 20,
-     "bills": 37
+     "bills": 38
     },
     {
      "congress": 18,
@@ -13835,15 +13936,19 @@
      "bills": 0
     }
    ],
-   "filedThisCongress": 37,
+   "filedThisCongress": 38,
    "becameLaw": 0,
    "laws": [],
-   "totalOnRecord": 349,
+   "totalOnRecord": 350,
    "congressesServed": 7,
    "topTopics": [
     {
      "label": "Government Administration",
      "count": 6
+    },
+    {
+     "label": "Health",
+     "count": 4
     },
     {
      "label": "Public Works and Infrastructure",
@@ -13854,10 +13959,6 @@
      "count": 4
     },
     {
-     "label": "Health",
-     "count": 3
-    },
-    {
      "label": "Social Welfare",
      "count": 3
     }
@@ -13865,16 +13966,16 @@
    "coAuthors": [],
    "committees": [
     {
+     "name": "HEALTH AND DEMOGRAPHY",
+     "count": 5
+    },
+    {
      "name": "PUBLIC ORDER AND DANGEROUS DRUGS",
      "count": 4
     },
     {
      "name": "BANKS, FINANCIAL INSTITUTIONS AND CURRENCIES",
      "count": 4
-    },
-    {
-     "name": "WAYS AND MEANS",
-     "count": 3
     }
    ]
   },
@@ -13959,12 +14060,12 @@
      "count": 37
     },
     {
-     "name": "RULES",
-     "count": 24
+     "name": "JUSTICE",
+     "count": 31
     },
     {
      "name": "LOCAL GOVERNMENT",
-     "count": 12
+     "count": 13
     }
    ]
   },
@@ -13987,14 +14088,14 @@
    "becameLaw": 2,
    "laws": [
     {
-     "number": "HB04745",
-     "ra": "12321",
-     "title": "AN ACT ESTABLISHING PUBLIC BASIC EDUCATION SCHOOLS IN GEOGRAPHICALLY ISOLATED AND DISADVANTAGED AND CONFLICT-AFFECTED AREAS, PROVIDING ACCESS ROADS LEADING TO LAST MILE SCHOOLS, AND APPROPRIATING FUNDS THEREFOR"
-    },
-    {
      "number": "HB04058",
      "ra": "12314",
      "title": "AN ACT APPROPRIATING FUNDS FOR THE OPERATION OF THE GOVERNMENT OF THE REPUBLIC OF THE PHILIPPINES FROM JANUARY ONE TO DECEMBER THIRTY ONE, TWO THOUSAND AND TWENTY SIX"
+    },
+    {
+     "number": "HB04745",
+     "ra": "12321",
+     "title": "AN ACT ESTABLISHING PUBLIC BASIC EDUCATION SCHOOLS IN GEOGRAPHICALLY ISOLATED AND DISADVANTAGED AND CONFLICT-AFFECTED AREAS, PROVIDING ACCESS ROADS LEADING TO LAST MILE SCHOOLS, AND APPROPRIATING FUNDS THEREFOR"
     }
    ],
    "totalOnRecord": 57,
@@ -14044,7 +14145,7 @@
     },
     {
      "name": "RULES",
-     "count": 3
+     "count": 2
     }
    ]
   },
@@ -14072,22 +14173,27 @@
     }
    ],
    "filedThisCongress": 81,
-   "becameLaw": 3,
+   "becameLaw": 4,
    "laws": [
+    {
+     "number": "HB10971",
+     "ra": "12326",
+     "title": "AN ACT FIXING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN TO FIVE (5) YEARS, AMENDING REPUBLIC ACT NO. 12232 OR “AN ACT SETTING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN, AND FOR OTHER PURPOSES”"
+    },
     {
      "number": "HB08476",
      "ra": "12325",
      "title": "AN ACT EXPANDING THE COVERAGE OF THE TERTIARY EDUCATION SUBSIDY, AMENDING FOR THE PURPOSE REPUBLIC ACT NO. 10931, OTHERWISE KNOWN AS THE “UNIVERSAL ACCESS TO QUALITY TERTIARY EDUCATION ACT”, AND APPROPRIATING FUNDS THEREFOR"
     },
     {
-     "number": "HB04745",
-     "ra": "12321",
-     "title": "AN ACT ESTABLISHING PUBLIC BASIC EDUCATION SCHOOLS IN GEOGRAPHICALLY ISOLATED AND DISADVANTAGED AND CONFLICT-AFFECTED AREAS, PROVIDING ACCESS ROADS LEADING TO LAST MILE SCHOOLS, AND APPROPRIATING FUNDS THEREFOR"
-    },
-    {
      "number": "HB04058",
      "ra": "12314",
      "title": "AN ACT APPROPRIATING FUNDS FOR THE OPERATION OF THE GOVERNMENT OF THE REPUBLIC OF THE PHILIPPINES FROM JANUARY ONE TO DECEMBER THIRTY ONE, TWO THOUSAND AND TWENTY SIX"
+    },
+    {
+     "number": "HB04745",
+     "ra": "12321",
+     "title": "AN ACT ESTABLISHING PUBLIC BASIC EDUCATION SCHOOLS IN GEOGRAPHICALLY ISOLATED AND DISADVANTAGED AND CONFLICT-AFFECTED AREAS, PROVIDING ACCESS ROADS LEADING TO LAST MILE SCHOOLS, AND APPROPRIATING FUNDS THEREFOR"
     }
    ],
    "totalOnRecord": 82,
@@ -14117,16 +14223,16 @@
    "coAuthors": [],
    "committees": [
     {
-     "name": "RULES",
-     "count": 32
+     "name": "JUSTICE",
+     "count": 39
     },
     {
      "name": "LEGISLATIVE FRANCHISES",
      "count": 18
     },
     {
-     "name": "JUSTICE",
-     "count": 9
+     "name": "BASIC EDUCATION AND CULTURE",
+     "count": 3
     }
    ]
   },
@@ -14142,7 +14248,7 @@
    "congresses": [
     {
      "congress": 20,
-     "bills": 39
+     "bills": 40
     },
     {
      "congress": 12,
@@ -14153,10 +14259,10 @@
      "bills": 19
     }
    ],
-   "filedThisCongress": 39,
+   "filedThisCongress": 40,
    "becameLaw": 0,
    "laws": [],
-   "totalOnRecord": 81,
+   "totalOnRecord": 82,
    "congressesServed": 3,
    "topTopics": [
     {
@@ -14363,7 +14469,7 @@
      "count": 4
     },
     {
-     "name": "HIGHER AND TECHNICAL EDUCATION",
+     "name": "GOVERNMENT ENTERPRISES AND PRIVATIZATION",
      "count": 3
     }
    ]
@@ -14380,7 +14486,7 @@
    "congresses": [
     {
      "congress": 20,
-     "bills": 113
+     "bills": 116
     },
     {
      "congress": 19,
@@ -14407,31 +14513,31 @@
      "bills": 46
     }
    ],
-   "filedThisCongress": 113,
+   "filedThisCongress": 116,
    "becameLaw": 0,
    "laws": [],
-   "totalOnRecord": 1029,
+   "totalOnRecord": 1032,
    "congressesServed": 7,
    "topTopics": [
     {
-     "label": "Labor and Employment",
-     "count": 13
+     "label": "Education",
+     "count": 14
     },
     {
-     "label": "Education",
-     "count": 12
+     "label": "Labor and Employment",
+     "count": 13
     },
     {
      "label": "Health",
      "count": 10
     },
     {
-     "label": "Social Welfare",
+     "label": "Culture, Arts and Heritage",
      "count": 8
     },
     {
-     "label": "Culture, Arts and Heritage",
-     "count": 7
+     "label": "Social Welfare",
+     "count": 8
     }
    ],
    "coAuthors": [],
@@ -14514,7 +14620,7 @@
     },
     {
      "name": "LOCAL GOVERNMENT",
-     "count": 9
+     "count": 11
     },
     {
      "name": "HEALTH",
@@ -14538,8 +14644,13 @@
     }
    ],
    "filedThisCongress": 78,
-   "becameLaw": 3,
+   "becameLaw": 4,
    "laws": [
+    {
+     "number": "HB10971",
+     "ra": "12326",
+     "title": "AN ACT FIXING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN TO FIVE (5) YEARS, AMENDING REPUBLIC ACT NO. 12232 OR “AN ACT SETTING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN, AND FOR OTHER PURPOSES”"
+    },
     {
      "number": "HB06429",
      "ra": "12315",
@@ -14654,11 +14765,11 @@
      "count": 1
     },
     {
-     "label": "Taxation",
+     "label": "Government Administration",
      "count": 1
     },
     {
-     "label": "Government Administration",
+     "label": "Education",
      "count": 1
     }
    ],
@@ -14734,12 +14845,12 @@
    "coAuthors": [],
    "committees": [
     {
-     "name": "LOCAL GOVERNMENT",
-     "count": 21
+     "name": "JUSTICE",
+     "count": 27
     },
     {
-     "name": "RULES",
-     "count": 16
+     "name": "LOCAL GOVERNMENT",
+     "count": 21
     },
     {
      "name": "HEALTH",
@@ -14821,7 +14932,7 @@
    "congresses": [
     {
      "congress": 20,
-     "bills": 188
+     "bills": 191
     },
     {
      "congress": 19,
@@ -14856,7 +14967,7 @@
      "bills": 0
     }
    ],
-   "filedThisCongress": 188,
+   "filedThisCongress": 191,
    "becameLaw": 1,
    "laws": [
     {
@@ -14865,7 +14976,7 @@
      "title": "PHILIPPINE VETERANS' MONTH ACT"
     }
    ],
-   "totalOnRecord": 1379,
+   "totalOnRecord": 1382,
    "congressesServed": 9,
    "topTopics": [
     {
@@ -14874,7 +14985,7 @@
     },
     {
      "label": "Culture, Arts and Heritage",
-     "count": 24
+     "count": 26
     },
     {
      "label": "Environment and Natural Resources",
@@ -14897,7 +15008,7 @@
     },
     {
      "name": "CULTURE AND THE ARTS",
-     "count": 22
+     "count": 24
     },
     {
      "name": "BASIC EDUCATION",
@@ -15007,13 +15118,19 @@
    "congresses": [
     {
      "congress": 20,
-     "bills": 14
+     "bills": 15
     }
    ],
-   "filedThisCongress": 14,
-   "becameLaw": 0,
-   "laws": [],
-   "totalOnRecord": 14,
+   "filedThisCongress": 15,
+   "becameLaw": 1,
+   "laws": [
+    {
+     "number": "HB10971",
+     "ra": "12326",
+     "title": "AN ACT FIXING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN TO FIVE (5) YEARS, AMENDING REPUBLIC ACT NO. 12232 OR “AN ACT SETTING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN, AND FOR OTHER PURPOSES”"
+    }
+   ],
+   "totalOnRecord": 15,
    "congressesServed": 1,
    "topTopics": [
     {
@@ -15041,7 +15158,7 @@
    "committees": [
     {
      "name": "YOUTH AND SPORTS DEVELOPMENT",
-     "count": 2
+     "count": 3
     },
     {
      "name": "HIGHER AND TECHNICAL EDUCATION",
@@ -15082,14 +15199,14 @@
      "title": "AN ACT ALLOWING THE DEPARTMENT OF EDUCATION THE FLEXIBILITY TO DETERMINE THE PEDAGOGICAL APPROACHES TO BE IMPLEMENTED IN THE BASIC EDUCATION CURRICULUM, AMENDING FOR THE PURPOSE SECTION 5 OF REPUBLIC ACT NO. 10533, OR THE \"ENHANCED BASIC EDUCATION ACT OF 2013\""
     },
     {
-     "number": "HB04745",
-     "ra": "12321",
-     "title": "AN ACT ESTABLISHING PUBLIC BASIC EDUCATION SCHOOLS IN GEOGRAPHICALLY ISOLATED AND DISADVANTAGED AND CONFLICT-AFFECTED AREAS, PROVIDING ACCESS ROADS LEADING TO LAST MILE SCHOOLS, AND APPROPRIATING FUNDS THEREFOR"
-    },
-    {
      "number": "HB04058",
      "ra": "12314",
      "title": "AN ACT APPROPRIATING FUNDS FOR THE OPERATION OF THE GOVERNMENT OF THE REPUBLIC OF THE PHILIPPINES FROM JANUARY ONE TO DECEMBER THIRTY ONE, TWO THOUSAND AND TWENTY SIX"
+    },
+    {
+     "number": "HB04745",
+     "ra": "12321",
+     "title": "AN ACT ESTABLISHING PUBLIC BASIC EDUCATION SCHOOLS IN GEOGRAPHICALLY ISOLATED AND DISADVANTAGED AND CONFLICT-AFFECTED AREAS, PROVIDING ACCESS ROADS LEADING TO LAST MILE SCHOOLS, AND APPROPRIATING FUNDS THEREFOR"
     }
    ],
    "totalOnRecord": 10,
@@ -15152,8 +15269,13 @@
     }
    ],
    "filedThisCongress": 75,
-   "becameLaw": 1,
+   "becameLaw": 2,
    "laws": [
+    {
+     "number": "HB10971",
+     "ra": "12326",
+     "title": "AN ACT FIXING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN TO FIVE (5) YEARS, AMENDING REPUBLIC ACT NO. 12232 OR “AN ACT SETTING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN, AND FOR OTHER PURPOSES”"
+    },
     {
      "number": "HB08476",
      "ra": "12325",
@@ -15217,12 +15339,12 @@
      "count": 22
     },
     {
-     "name": "POVERTY ALLEVIATION",
-     "count": 8
+     "name": "JUSTICE",
+     "count": 13
     },
     {
-     "name": "PUBLIC WORKS AND HIGHWAYS",
-     "count": 7
+     "name": "POVERTY ALLEVIATION",
+     "count": 8
     }
    ]
   },
@@ -15255,14 +15377,14 @@
      "title": "AN ACT PROVIDING FOR THE DATE OF THE FIRST REGULAR PARLIAMENTARY ELECTIONS IN THE BANGSAMORO AUTONOMOUS REGION IN MUSLIM MINDANAO, FURTHER AMENDING FOR THE PURPOSE SECTION 13, ARTICLE XVI OF REPUBLIC ACT NO. 11054, AS AMENDED, OTHERWISE KNOWN AS THE “ORGANIC LAW FOR THE BANGSAMORO AUTONOMOUS REGION IN MUSLIM MINDANAO”"
     },
     {
-     "number": "HB04745",
-     "ra": "12321",
-     "title": "AN ACT ESTABLISHING PUBLIC BASIC EDUCATION SCHOOLS IN GEOGRAPHICALLY ISOLATED AND DISADVANTAGED AND CONFLICT-AFFECTED AREAS, PROVIDING ACCESS ROADS LEADING TO LAST MILE SCHOOLS, AND APPROPRIATING FUNDS THEREFOR"
-    },
-    {
      "number": "HB04058",
      "ra": "12314",
      "title": "AN ACT APPROPRIATING FUNDS FOR THE OPERATION OF THE GOVERNMENT OF THE REPUBLIC OF THE PHILIPPINES FROM JANUARY ONE TO DECEMBER THIRTY ONE, TWO THOUSAND AND TWENTY SIX"
+    },
+    {
+     "number": "HB04745",
+     "ra": "12321",
+     "title": "AN ACT ESTABLISHING PUBLIC BASIC EDUCATION SCHOOLS IN GEOGRAPHICALLY ISOLATED AND DISADVANTAGED AND CONFLICT-AFFECTED AREAS, PROVIDING ACCESS ROADS LEADING TO LAST MILE SCHOOLS, AND APPROPRIATING FUNDS THEREFOR"
     }
    ],
    "totalOnRecord": 180,
@@ -15308,15 +15430,15 @@
    ],
    "committees": [
     {
-     "name": "RULES",
-     "count": 32
-    },
-    {
      "name": "JUSTICE",
-     "count": 13
+     "count": 43
     },
     {
      "name": "SUFFRAGE AND ELECTORAL REFORMS",
+     "count": 13
+    },
+    {
+     "name": "HIGHER AND TECHNICAL EDUCATION",
      "count": 13
     }
    ]
@@ -15387,16 +15509,16 @@
    "coAuthors": [],
    "committees": [
     {
+     "name": "JUSTICE",
+     "count": 39
+    },
+    {
      "name": "HIGHER AND TECHNICAL EDUCATION",
      "count": 35
     },
     {
-     "name": "RULES",
-     "count": 30
-    },
-    {
-     "name": "JUSTICE",
-     "count": 9
+     "name": "WOMEN AND GENDER EQUALITY",
+     "count": 3
     }
    ]
   },
@@ -15429,14 +15551,14 @@
      "title": "AN ACT EXTENDING THE DURATION OF THE SECOND CONGRESSIONAL COMMISSION ON EDUCATION, AMENDING FOR THE PURPOSE REPUBLIC ACT NO. 11899, OTHERWISE KNOWN AS THE “SECOND CONGRESSIONAL COMMISSION ON EDUCATION (EDCOM II) ACT”"
     },
     {
-     "number": "HB04745",
-     "ra": "12321",
-     "title": "AN ACT ESTABLISHING PUBLIC BASIC EDUCATION SCHOOLS IN GEOGRAPHICALLY ISOLATED AND DISADVANTAGED AND CONFLICT-AFFECTED AREAS, PROVIDING ACCESS ROADS LEADING TO LAST MILE SCHOOLS, AND APPROPRIATING FUNDS THEREFOR"
-    },
-    {
      "number": "HB04058",
      "ra": "12314",
      "title": "AN ACT APPROPRIATING FUNDS FOR THE OPERATION OF THE GOVERNMENT OF THE REPUBLIC OF THE PHILIPPINES FROM JANUARY ONE TO DECEMBER THIRTY ONE, TWO THOUSAND AND TWENTY SIX"
+    },
+    {
+     "number": "HB04745",
+     "ra": "12321",
+     "title": "AN ACT ESTABLISHING PUBLIC BASIC EDUCATION SCHOOLS IN GEOGRAPHICALLY ISOLATED AND DISADVANTAGED AND CONFLICT-AFFECTED AREAS, PROVIDING ACCESS ROADS LEADING TO LAST MILE SCHOOLS, AND APPROPRIATING FUNDS THEREFOR"
     }
    ],
    "totalOnRecord": 106,
@@ -15466,8 +15588,8 @@
    "coAuthors": [],
    "committees": [
     {
-     "name": "RULES",
-     "count": 15
+     "name": "JUSTICE",
+     "count": 22
     },
     {
      "name": "LEGISLATIVE FRANCHISES",
@@ -15573,8 +15695,13 @@
     }
    ],
    "filedThisCongress": 141,
-   "becameLaw": 5,
+   "becameLaw": 6,
    "laws": [
+    {
+     "number": "HB10971",
+     "ra": "12326",
+     "title": "AN ACT FIXING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN TO FIVE (5) YEARS, AMENDING REPUBLIC ACT NO. 12232 OR “AN ACT SETTING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN, AND FOR OTHER PURPOSES”"
+    },
     {
      "number": "HB06644",
      "ra": "12324",
@@ -15655,15 +15782,15 @@
    "committees": [
     {
      "name": "JUSTICE",
-     "count": 35
-    },
-    {
-     "name": "RULES",
-     "count": 30
+     "count": 65
     },
     {
      "name": "BASIC EDUCATION AND CULTURE",
      "count": 8
+    },
+    {
+     "name": "INFORMATION AND COMMUNICATIONS TECHNOLOGY",
+     "count": 6
     }
    ]
   },
@@ -15687,8 +15814,13 @@
     }
    ],
    "filedThisCongress": 44,
-   "becameLaw": 2,
+   "becameLaw": 3,
    "laws": [
+    {
+     "number": "HB10971",
+     "ra": "12326",
+     "title": "AN ACT FIXING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN TO FIVE (5) YEARS, AMENDING REPUBLIC ACT NO. 12232 OR “AN ACT SETTING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN, AND FOR OTHER PURPOSES”"
+    },
     {
      "number": "HB08476",
      "ra": "12325",
@@ -15793,14 +15925,14 @@
      "title": "AN ACT DECLARING THE MONTH OF APRIL EVERY YEAR AS THE \" PHILIPPINE VETERANS' MONTH \""
     },
     {
-     "number": "HB04745",
-     "ra": "12321",
-     "title": "AN ACT ESTABLISHING PUBLIC BASIC EDUCATION SCHOOLS IN GEOGRAPHICALLY ISOLATED AND DISADVANTAGED AND CONFLICT-AFFECTED AREAS, PROVIDING ACCESS ROADS LEADING TO LAST MILE SCHOOLS, AND APPROPRIATING FUNDS THEREFOR"
-    },
-    {
      "number": "HB04058",
      "ra": "12314",
      "title": "AN ACT APPROPRIATING FUNDS FOR THE OPERATION OF THE GOVERNMENT OF THE REPUBLIC OF THE PHILIPPINES FROM JANUARY ONE TO DECEMBER THIRTY ONE, TWO THOUSAND AND TWENTY SIX"
+    },
+    {
+     "number": "HB04745",
+     "ra": "12321",
+     "title": "AN ACT ESTABLISHING PUBLIC BASIC EDUCATION SCHOOLS IN GEOGRAPHICALLY ISOLATED AND DISADVANTAGED AND CONFLICT-AFFECTED AREAS, PROVIDING ACCESS ROADS LEADING TO LAST MILE SCHOOLS, AND APPROPRIATING FUNDS THEREFOR"
     }
    ],
    "totalOnRecord": 495,
@@ -15879,15 +16011,15 @@
      "count": 2
     },
     {
-     "label": "Energy",
-     "count": 2
-    },
-    {
      "label": "Government Administration",
      "count": 2
     },
     {
      "label": "Public Works and Infrastructure",
+     "count": 2
+    },
+    {
+     "label": "Energy",
      "count": 2
     }
    ],
@@ -15901,14 +16033,14 @@
    "committees": [
     {
      "name": "GOVERNMENT ENTERPRISES AND PRIVATIZATION",
-     "count": 4
+     "count": 5
     },
     {
      "name": "SUFFRAGE AND ELECTORAL REFORMS",
      "count": 2
     },
     {
-     "name": "ENERGY",
+     "name": "CIVIL SERVICE AND PROFESSIONAL REGULATION",
      "count": 2
     }
    ]
@@ -16158,16 +16290,16 @@
    "coAuthors": [],
    "committees": [
     {
+     "name": "JUSTICE",
+     "count": 24
+    },
+    {
      "name": "SENIOR CITIZENS",
      "count": 15
     },
     {
-     "name": "RULES",
-     "count": 14
-    },
-    {
-     "name": "JUSTICE",
-     "count": 10
+     "name": "HEALTH",
+     "count": 9
     }
    ]
   },
@@ -16258,8 +16390,8 @@
    ],
    "committees": [
     {
-     "name": "RULES",
-     "count": 11
+     "name": "JUSTICE",
+     "count": 12
     },
     {
      "name": "NATIONAL DEFENSE AND SECURITY",
@@ -16291,8 +16423,13 @@
     }
    ],
    "filedThisCongress": 29,
-   "becameLaw": 1,
+   "becameLaw": 2,
    "laws": [
+    {
+     "number": "HB10971",
+     "ra": "12326",
+     "title": "AN ACT FIXING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN TO FIVE (5) YEARS, AMENDING REPUBLIC ACT NO. 12232 OR “AN ACT SETTING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN, AND FOR OTHER PURPOSES”"
+    },
     {
      "number": "HB08220",
      "ra": "12317",
@@ -16651,7 +16788,7 @@
    "congresses": [
     {
      "congress": 20,
-     "bills": 175
+     "bills": 180
     },
     {
      "congress": 19,
@@ -16674,27 +16811,27 @@
      "bills": 178
     }
    ],
-   "filedThisCongress": 175,
+   "filedThisCongress": 180,
    "becameLaw": 0,
    "laws": [],
-   "totalOnRecord": 1318,
+   "totalOnRecord": 1323,
    "congressesServed": 6,
    "topTopics": [
     {
      "label": "Health",
-     "count": 23
+     "count": 24
     },
     {
      "label": "Education",
-     "count": 20
+     "count": 21
     },
     {
      "label": "Agriculture and Fisheries",
-     "count": 18
+     "count": 19
     },
     {
      "label": "Culture, Arts and Heritage",
-     "count": 13
+     "count": 14
     },
     {
      "label": "Social Welfare",
@@ -16709,7 +16846,7 @@
     },
     {
      "name": "AGRICULTURE, FOOD AND AGRARIAN REFORM",
-     "count": 19
+     "count": 20
     },
     {
      "name": "HEALTH AND DEMOGRAPHY",
@@ -16808,7 +16945,7 @@
     },
     {
      "name": "LOCAL GOVERNMENT",
-     "count": 7
+     "count": 8
     },
     {
      "name": "HIGHER AND TECHNICAL EDUCATION",
@@ -16832,8 +16969,13 @@
     }
    ],
    "filedThisCongress": 103,
-   "becameLaw": 3,
+   "becameLaw": 4,
    "laws": [
+    {
+     "number": "HB10971",
+     "ra": "12326",
+     "title": "AN ACT FIXING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN TO FIVE (5) YEARS, AMENDING REPUBLIC ACT NO. 12232 OR “AN ACT SETTING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN, AND FOR OTHER PURPOSES”"
+    },
     {
      "number": "HB06429",
      "ra": "12315",
@@ -16898,8 +17040,8 @@
    ],
    "committees": [
     {
-     "name": "RULES",
-     "count": 19
+     "name": "JUSTICE",
+     "count": 22
     },
     {
      "name": "BASIC EDUCATION AND CULTURE",
@@ -16993,8 +17135,13 @@
     }
    ],
    "filedThisCongress": 84,
-   "becameLaw": 1,
+   "becameLaw": 2,
    "laws": [
+    {
+     "number": "HB10971",
+     "ra": "12326",
+     "title": "AN ACT FIXING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN TO FIVE (5) YEARS, AMENDING REPUBLIC ACT NO. 12232 OR “AN ACT SETTING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN, AND FOR OTHER PURPOSES”"
+    },
     {
      "number": "HB08220",
      "ra": "12317",
@@ -17032,12 +17179,12 @@
      "count": 13
     },
     {
-     "name": "GOVERNMENT ENTERPRISES AND PRIVATIZATION",
-     "count": 9
+     "name": "JUSTICE",
+     "count": 10
     },
     {
-     "name": "HEALTH",
-     "count": 8
+     "name": "GOVERNMENT ENTERPRISES AND PRIVATIZATION",
+     "count": 10
     }
    ]
   },
@@ -17069,22 +17216,27 @@
     }
    ],
    "filedThisCongress": 43,
-   "becameLaw": 3,
+   "becameLaw": 4,
    "laws": [
+    {
+     "number": "HB10971",
+     "ra": "12326",
+     "title": "AN ACT FIXING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN TO FIVE (5) YEARS, AMENDING REPUBLIC ACT NO. 12232 OR “AN ACT SETTING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN, AND FOR OTHER PURPOSES”"
+    },
     {
      "number": "HB08220",
      "ra": "12317",
      "title": "AN ACT PROVIDING FOR THE DATE OF THE FIRST REGULAR PARLIAMENTARY ELECTIONS IN THE BANGSAMORO AUTONOMOUS REGION IN MUSLIM MINDANAO, FURTHER AMENDING FOR THE PURPOSE SECTION 13, ARTICLE XVI OF REPUBLIC ACT NO. 11054, AS AMENDED, OTHERWISE KNOWN AS THE “ORGANIC LAW FOR THE BANGSAMORO AUTONOMOUS REGION IN MUSLIM MINDANAO”"
     },
     {
-     "number": "HB04745",
-     "ra": "12321",
-     "title": "AN ACT ESTABLISHING PUBLIC BASIC EDUCATION SCHOOLS IN GEOGRAPHICALLY ISOLATED AND DISADVANTAGED AND CONFLICT-AFFECTED AREAS, PROVIDING ACCESS ROADS LEADING TO LAST MILE SCHOOLS, AND APPROPRIATING FUNDS THEREFOR"
-    },
-    {
      "number": "HB04058",
      "ra": "12314",
      "title": "AN ACT APPROPRIATING FUNDS FOR THE OPERATION OF THE GOVERNMENT OF THE REPUBLIC OF THE PHILIPPINES FROM JANUARY ONE TO DECEMBER THIRTY ONE, TWO THOUSAND AND TWENTY SIX"
+    },
+    {
+     "number": "HB04745",
+     "ra": "12321",
+     "title": "AN ACT ESTABLISHING PUBLIC BASIC EDUCATION SCHOOLS IN GEOGRAPHICALLY ISOLATED AND DISADVANTAGED AND CONFLICT-AFFECTED AREAS, PROVIDING ACCESS ROADS LEADING TO LAST MILE SCHOOLS, AND APPROPRIATING FUNDS THEREFOR"
     }
    ],
    "totalOnRecord": 165,
@@ -17114,16 +17266,16 @@
    "coAuthors": [],
    "committees": [
     {
+     "name": "JUSTICE",
+     "count": 12
+    },
+    {
      "name": "LOCAL GOVERNMENT",
      "count": 7
     },
     {
-     "name": "RULES",
-     "count": 6
-    },
-    {
-     "name": "JUSTICE",
-     "count": 6
+     "name": "PUBLIC WORKS AND HIGHWAYS",
+     "count": 4
     }
    ]
   },
@@ -17167,8 +17319,13 @@
     }
    ],
    "filedThisCongress": 48,
-   "becameLaw": 2,
+   "becameLaw": 3,
    "laws": [
+    {
+     "number": "HB10971",
+     "ra": "12326",
+     "title": "AN ACT FIXING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN TO FIVE (5) YEARS, AMENDING REPUBLIC ACT NO. 12232 OR “AN ACT SETTING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN, AND FOR OTHER PURPOSES”"
+    },
     {
      "number": "HB08476",
      "ra": "12325",
@@ -17279,8 +17436,13 @@
     }
    ],
    "filedThisCongress": 43,
-   "becameLaw": 1,
+   "becameLaw": 2,
    "laws": [
+    {
+     "number": "HB10971",
+     "ra": "12326",
+     "title": "AN ACT FIXING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN TO FIVE (5) YEARS, AMENDING REPUBLIC ACT NO. 12232 OR “AN ACT SETTING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN, AND FOR OTHER PURPOSES”"
+    },
     {
      "number": "HB04058",
      "ra": "12314",
@@ -17355,8 +17517,14 @@
     }
    ],
    "filedThisCongress": 144,
-   "becameLaw": 0,
-   "laws": [],
+   "becameLaw": 1,
+   "laws": [
+    {
+     "number": "HB10971",
+     "ra": "12326",
+     "title": "AN ACT FIXING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN TO FIVE (5) YEARS, AMENDING REPUBLIC ACT NO. 12232 OR “AN ACT SETTING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN, AND FOR OTHER PURPOSES”"
+    }
+   ],
    "totalOnRecord": 203,
    "congressesServed": 4,
    "topTopics": [
@@ -17410,16 +17578,16 @@
    ],
    "committees": [
     {
+     "name": "LOCAL GOVERNMENT",
+     "count": 73
+    },
+    {
      "name": "TOURISM",
      "count": 64
     },
     {
-     "name": "LOCAL GOVERNMENT",
-     "count": 62
-    },
-    {
-     "name": "RULES",
-     "count": 11
+     "name": "HEALTH",
+     "count": 2
     }
    ]
   },
@@ -17460,14 +17628,14 @@
      "title": "AN ACT PROVIDING FOR THE DATE OF THE FIRST REGULAR PARLIAMENTARY ELECTIONS IN THE BANGSAMORO AUTONOMOUS REGION IN MUSLIM MINDANAO, FURTHER AMENDING FOR THE PURPOSE SECTION 13, ARTICLE XVI OF REPUBLIC ACT NO. 11054, AS AMENDED, OTHERWISE KNOWN AS THE “ORGANIC LAW FOR THE BANGSAMORO AUTONOMOUS REGION IN MUSLIM MINDANAO”"
     },
     {
-     "number": "HB04745",
-     "ra": "12321",
-     "title": "AN ACT ESTABLISHING PUBLIC BASIC EDUCATION SCHOOLS IN GEOGRAPHICALLY ISOLATED AND DISADVANTAGED AND CONFLICT-AFFECTED AREAS, PROVIDING ACCESS ROADS LEADING TO LAST MILE SCHOOLS, AND APPROPRIATING FUNDS THEREFOR"
-    },
-    {
      "number": "HB04058",
      "ra": "12314",
      "title": "AN ACT APPROPRIATING FUNDS FOR THE OPERATION OF THE GOVERNMENT OF THE REPUBLIC OF THE PHILIPPINES FROM JANUARY ONE TO DECEMBER THIRTY ONE, TWO THOUSAND AND TWENTY SIX"
+    },
+    {
+     "number": "HB04745",
+     "ra": "12321",
+     "title": "AN ACT ESTABLISHING PUBLIC BASIC EDUCATION SCHOOLS IN GEOGRAPHICALLY ISOLATED AND DISADVANTAGED AND CONFLICT-AFFECTED AREAS, PROVIDING ACCESS ROADS LEADING TO LAST MILE SCHOOLS, AND APPROPRIATING FUNDS THEREFOR"
     }
    ],
    "totalOnRecord": 321,
@@ -17522,8 +17690,8 @@
      "count": 64
     },
     {
-     "name": "RULES",
-     "count": 16
+     "name": "JUSTICE",
+     "count": 22
     },
     {
      "name": "PUBLIC WORKS AND HIGHWAYS",
@@ -17603,16 +17771,16 @@
    ],
    "committees": [
     {
+     "name": "JUSTICE",
+     "count": 23
+    },
+    {
      "name": "HEALTH",
      "count": 21
     },
     {
      "name": "HIGHER AND TECHNICAL EDUCATION",
      "count": 20
-    },
-    {
-     "name": "RULES",
-     "count": 15
     }
    ]
   },
@@ -17767,22 +17935,22 @@
    "congresses": [
     {
      "congress": 20,
-     "bills": 80
+     "bills": 86
     },
     {
      "congress": 19,
      "bills": 112
     }
    ],
-   "filedThisCongress": 80,
+   "filedThisCongress": 86,
    "becameLaw": 0,
    "laws": [],
-   "totalOnRecord": 192,
+   "totalOnRecord": 198,
    "congressesServed": 2,
    "topTopics": [
     {
      "label": "Health",
-     "count": 15
+     "count": 16
     },
     {
      "label": "Education",
@@ -17793,12 +17961,12 @@
      "count": 9
     },
     {
-     "label": "Social Welfare",
+     "label": "Environment and Natural Resources",
      "count": 6
     },
     {
-     "label": "Consumer Protection",
-     "count": 5
+     "label": "Social Welfare",
+     "count": 6
     }
    ],
    "coAuthors": [
@@ -17848,8 +18016,14 @@
     }
    ],
    "filedThisCongress": 9,
-   "becameLaw": 0,
-   "laws": [],
+   "becameLaw": 1,
+   "laws": [
+    {
+     "number": "HB10971",
+     "ra": "12326",
+     "title": "AN ACT FIXING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN TO FIVE (5) YEARS, AMENDING REPUBLIC ACT NO. 12232 OR “AN ACT SETTING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN, AND FOR OTHER PURPOSES”"
+    }
+   ],
    "totalOnRecord": 29,
    "congressesServed": 2,
    "topTopics": [
@@ -17902,8 +18076,14 @@
     }
    ],
    "filedThisCongress": 55,
-   "becameLaw": 0,
-   "laws": [],
+   "becameLaw": 1,
+   "laws": [
+    {
+     "number": "HB10971",
+     "ra": "12326",
+     "title": "AN ACT FIXING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN TO FIVE (5) YEARS, AMENDING REPUBLIC ACT NO. 12232 OR “AN ACT SETTING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN, AND FOR OTHER PURPOSES”"
+    }
+   ],
    "totalOnRecord": 55,
    "congressesServed": 1,
    "topTopics": [
@@ -17951,7 +18131,7 @@
     },
     {
      "name": "JUSTICE",
-     "count": 3
+     "count": 5
     }
    ]
   },
@@ -18235,22 +18415,27 @@
     }
    ],
    "filedThisCongress": 48,
-   "becameLaw": 3,
+   "becameLaw": 4,
    "laws": [
+    {
+     "number": "HB10971",
+     "ra": "12326",
+     "title": "AN ACT FIXING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN TO FIVE (5) YEARS, AMENDING REPUBLIC ACT NO. 12232 OR “AN ACT SETTING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN, AND FOR OTHER PURPOSES”"
+    },
     {
      "number": "HB08476",
      "ra": "12325",
      "title": "AN ACT EXPANDING THE COVERAGE OF THE TERTIARY EDUCATION SUBSIDY, AMENDING FOR THE PURPOSE REPUBLIC ACT NO. 10931, OTHERWISE KNOWN AS THE “UNIVERSAL ACCESS TO QUALITY TERTIARY EDUCATION ACT”, AND APPROPRIATING FUNDS THEREFOR"
     },
     {
-     "number": "HB04745",
-     "ra": "12321",
-     "title": "AN ACT ESTABLISHING PUBLIC BASIC EDUCATION SCHOOLS IN GEOGRAPHICALLY ISOLATED AND DISADVANTAGED AND CONFLICT-AFFECTED AREAS, PROVIDING ACCESS ROADS LEADING TO LAST MILE SCHOOLS, AND APPROPRIATING FUNDS THEREFOR"
-    },
-    {
      "number": "HB04058",
      "ra": "12314",
      "title": "AN ACT APPROPRIATING FUNDS FOR THE OPERATION OF THE GOVERNMENT OF THE REPUBLIC OF THE PHILIPPINES FROM JANUARY ONE TO DECEMBER THIRTY ONE, TWO THOUSAND AND TWENTY SIX"
+    },
+    {
+     "number": "HB04745",
+     "ra": "12321",
+     "title": "AN ACT ESTABLISHING PUBLIC BASIC EDUCATION SCHOOLS IN GEOGRAPHICALLY ISOLATED AND DISADVANTAGED AND CONFLICT-AFFECTED AREAS, PROVIDING ACCESS ROADS LEADING TO LAST MILE SCHOOLS, AND APPROPRIATING FUNDS THEREFOR"
     }
    ],
    "totalOnRecord": 80,
@@ -18378,16 +18563,16 @@
    "coAuthors": [],
    "committees": [
     {
+     "name": "JUSTICE",
+     "count": 24
+    },
+    {
      "name": "SENIOR CITIZENS",
      "count": 20
     },
     {
-     "name": "RULES",
-     "count": 15
-    },
-    {
-     "name": "JUSTICE",
-     "count": 10
+     "name": "SUFFRAGE AND ELECTORAL REFORMS",
+     "count": 6
     }
    ]
   },
@@ -18403,10 +18588,10 @@
    "congresses": [
     {
      "congress": 20,
-     "bills": 162
+     "bills": 164
     }
    ],
-   "filedThisCongress": 162,
+   "filedThisCongress": 164,
    "becameLaw": 4,
    "laws": [
     {
@@ -18420,17 +18605,17 @@
      "title": "AN ACT EXTENDING THE DURATION OF THE SECOND CONGRESSIONAL COMMISSION ON EDUCATION, AMENDING FOR THE PURPOSE REPUBLIC ACT NO. 11899, OTHERWISE KNOWN AS THE “SECOND CONGRESSIONAL COMMISSION ON EDUCATION (EDCOM II) ACT”"
     },
     {
-     "number": "HB04745",
-     "ra": "12321",
-     "title": "AN ACT ESTABLISHING PUBLIC BASIC EDUCATION SCHOOLS IN GEOGRAPHICALLY ISOLATED AND DISADVANTAGED AND CONFLICT-AFFECTED AREAS, PROVIDING ACCESS ROADS LEADING TO LAST MILE SCHOOLS, AND APPROPRIATING FUNDS THEREFOR"
-    },
-    {
      "number": "HB04058",
      "ra": "12314",
      "title": "AN ACT APPROPRIATING FUNDS FOR THE OPERATION OF THE GOVERNMENT OF THE REPUBLIC OF THE PHILIPPINES FROM JANUARY ONE TO DECEMBER THIRTY ONE, TWO THOUSAND AND TWENTY SIX"
+    },
+    {
+     "number": "HB04745",
+     "ra": "12321",
+     "title": "AN ACT ESTABLISHING PUBLIC BASIC EDUCATION SCHOOLS IN GEOGRAPHICALLY ISOLATED AND DISADVANTAGED AND CONFLICT-AFFECTED AREAS, PROVIDING ACCESS ROADS LEADING TO LAST MILE SCHOOLS, AND APPROPRIATING FUNDS THEREFOR"
     }
    ],
-   "totalOnRecord": 162,
+   "totalOnRecord": 164,
    "congressesServed": 1,
    "topTopics": [
     {
@@ -18443,15 +18628,15 @@
     },
     {
      "label": "Health",
-     "count": 11
+     "count": 12
+    },
+    {
+     "label": "Housing and Urban Development",
+     "count": 6
     },
     {
      "label": "Government Administration",
      "count": 6
-    },
-    {
-     "label": "Housing and Urban Development",
-     "count": 5
     }
    ],
    "coAuthors": [
@@ -18484,15 +18669,15 @@
    "committees": [
     {
      "name": "HIGHER AND TECHNICAL EDUCATION",
-     "count": 57
+     "count": 59
     },
     {
-     "name": "RULES",
-     "count": 15
+     "name": "JUSTICE",
+     "count": 23
     },
     {
      "name": "BASIC EDUCATION AND CULTURE",
-     "count": 11
+     "count": 15
     }
    ]
   },
@@ -18516,8 +18701,14 @@
     }
    ],
    "filedThisCongress": 50,
-   "becameLaw": 0,
-   "laws": [],
+   "becameLaw": 1,
+   "laws": [
+    {
+     "number": "HB10971",
+     "ra": "12326",
+     "title": "AN ACT FIXING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN TO FIVE (5) YEARS, AMENDING REPUBLIC ACT NO. 12232 OR “AN ACT SETTING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN, AND FOR OTHER PURPOSES”"
+    }
+   ],
    "totalOnRecord": 246,
    "congressesServed": 2,
    "topTopics": [
@@ -18616,14 +18807,14 @@
      "title": "AN ACT ALLOWING THE DEPARTMENT OF EDUCATION THE FLEXIBILITY TO DETERMINE THE PEDAGOGICAL APPROACHES TO BE IMPLEMENTED IN THE BASIC EDUCATION CURRICULUM, AMENDING FOR THE PURPOSE SECTION 5 OF REPUBLIC ACT NO. 10533, OR THE \"ENHANCED BASIC EDUCATION ACT OF 2013\""
     },
     {
-     "number": "HB04745",
-     "ra": "12321",
-     "title": "AN ACT ESTABLISHING PUBLIC BASIC EDUCATION SCHOOLS IN GEOGRAPHICALLY ISOLATED AND DISADVANTAGED AND CONFLICT-AFFECTED AREAS, PROVIDING ACCESS ROADS LEADING TO LAST MILE SCHOOLS, AND APPROPRIATING FUNDS THEREFOR"
-    },
-    {
      "number": "HB04058",
      "ra": "12314",
      "title": "AN ACT APPROPRIATING FUNDS FOR THE OPERATION OF THE GOVERNMENT OF THE REPUBLIC OF THE PHILIPPINES FROM JANUARY ONE TO DECEMBER THIRTY ONE, TWO THOUSAND AND TWENTY SIX"
+    },
+    {
+     "number": "HB04745",
+     "ra": "12321",
+     "title": "AN ACT ESTABLISHING PUBLIC BASIC EDUCATION SCHOOLS IN GEOGRAPHICALLY ISOLATED AND DISADVANTAGED AND CONFLICT-AFFECTED AREAS, PROVIDING ACCESS ROADS LEADING TO LAST MILE SCHOOLS, AND APPROPRIATING FUNDS THEREFOR"
     }
    ],
    "totalOnRecord": 215,
@@ -18678,10 +18869,10 @@
    "congresses": [
     {
      "congress": 20,
-     "bills": 96
+     "bills": 97
     }
    ],
-   "filedThisCongress": 96,
+   "filedThisCongress": 97,
    "becameLaw": 1,
    "laws": [
     {
@@ -18690,7 +18881,7 @@
      "title": "AN ACT EXPANDING THE COVERAGE OF THE TERTIARY EDUCATION SUBSIDY, AMENDING FOR THE PURPOSE REPUBLIC ACT NO. 10931, OTHERWISE KNOWN AS THE “UNIVERSAL ACCESS TO QUALITY TERTIARY EDUCATION ACT”, AND APPROPRIATING FUNDS THEREFOR"
     }
    ],
-   "totalOnRecord": 96,
+   "totalOnRecord": 97,
    "congressesServed": 1,
    "topTopics": [
     {
@@ -18717,16 +18908,16 @@
    "coAuthors": [],
    "committees": [
     {
-     "name": "RULES",
-     "count": 14
-    },
-    {
      "name": "JUSTICE",
-     "count": 8
+     "count": 21
     },
     {
      "name": "AGRICULTURE AND FOOD",
      "count": 7
+    },
+    {
+     "name": "LOCAL GOVERNMENT",
+     "count": 5
     }
    ]
   },
@@ -18742,17 +18933,17 @@
    "congresses": [
     {
      "congress": 20,
-     "bills": 87
+     "bills": 89
     },
     {
      "congress": 19,
      "bills": 124
     }
    ],
-   "filedThisCongress": 87,
+   "filedThisCongress": 89,
    "becameLaw": 0,
    "laws": [],
-   "totalOnRecord": 211,
+   "totalOnRecord": 213,
    "congressesServed": 2,
    "topTopics": [
     {
@@ -18764,12 +18955,12 @@
      "count": 13
     },
     {
-     "label": "Social Welfare",
+     "label": "Public Order and Safety",
      "count": 7
     },
     {
-     "label": "Public Order and Safety",
-     "count": 6
+     "label": "Social Welfare",
+     "count": 7
     },
     {
      "label": "Health",
@@ -18788,7 +18979,7 @@
     },
     {
      "name": "CULTURAL COMMUNITIES AND MUSLIM AFFAIRS",
-     "count": 7
+     "count": 8
     }
    ]
   },
@@ -18832,30 +19023,30 @@
      "count": 5
     },
     {
-     "label": "Health",
-     "count": 3
-    },
-    {
      "label": "Education",
      "count": 3
     },
     {
      "label": "Defense and National Security",
      "count": 3
+    },
+    {
+     "label": "Health",
+     "count": 3
     }
    ],
    "coAuthors": [],
    "committees": [
     {
-     "name": "RULES",
-     "count": 11
-    },
-    {
-     "name": "HEALTH",
-     "count": 3
+     "name": "JUSTICE",
+     "count": 12
     },
     {
      "name": "NATIONAL DEFENSE AND SECURITY",
+     "count": 3
+    },
+    {
+     "name": "NATURAL RESOURCES",
      "count": 3
     }
    ]
@@ -18893,14 +19084,14 @@
      "title": "AN ACT PROVIDING FOR THE DATE OF THE FIRST REGULAR PARLIAMENTARY ELECTIONS IN THE BANGSAMORO AUTONOMOUS REGION IN MUSLIM MINDANAO, FURTHER AMENDING FOR THE PURPOSE SECTION 13, ARTICLE XVI OF REPUBLIC ACT NO. 11054, AS AMENDED, OTHERWISE KNOWN AS THE “ORGANIC LAW FOR THE BANGSAMORO AUTONOMOUS REGION IN MUSLIM MINDANAO”"
     },
     {
-     "number": "HB04745",
-     "ra": "12321",
-     "title": "AN ACT ESTABLISHING PUBLIC BASIC EDUCATION SCHOOLS IN GEOGRAPHICALLY ISOLATED AND DISADVANTAGED AND CONFLICT-AFFECTED AREAS, PROVIDING ACCESS ROADS LEADING TO LAST MILE SCHOOLS, AND APPROPRIATING FUNDS THEREFOR"
-    },
-    {
      "number": "HB04058",
      "ra": "12314",
      "title": "AN ACT APPROPRIATING FUNDS FOR THE OPERATION OF THE GOVERNMENT OF THE REPUBLIC OF THE PHILIPPINES FROM JANUARY ONE TO DECEMBER THIRTY ONE, TWO THOUSAND AND TWENTY SIX"
+    },
+    {
+     "number": "HB04745",
+     "ra": "12321",
+     "title": "AN ACT ESTABLISHING PUBLIC BASIC EDUCATION SCHOOLS IN GEOGRAPHICALLY ISOLATED AND DISADVANTAGED AND CONFLICT-AFFECTED AREAS, PROVIDING ACCESS ROADS LEADING TO LAST MILE SCHOOLS, AND APPROPRIATING FUNDS THEREFOR"
     }
    ],
    "totalOnRecord": 211,
@@ -18930,12 +19121,12 @@
    "coAuthors": [],
    "committees": [
     {
-     "name": "RULES",
-     "count": 18
+     "name": "JUSTICE",
+     "count": 19
     },
     {
-     "name": "JUSTICE",
-     "count": 3
+     "name": "GOVERNMENT ENTERPRISES AND PRIVATIZATION",
+     "count": 2
     },
     {
      "name": "APPROPRIATIONS",
@@ -18955,7 +19146,7 @@
    "congresses": [
     {
      "congress": 20,
-     "bills": 76
+     "bills": 77
     },
     {
      "congress": 18,
@@ -18982,15 +19173,15 @@
      "bills": 0
     }
    ],
-   "filedThisCongress": 76,
+   "filedThisCongress": 77,
    "becameLaw": 0,
    "laws": [],
-   "totalOnRecord": 370,
+   "totalOnRecord": 371,
    "congressesServed": 7,
    "topTopics": [
     {
      "label": "Agriculture and Fisheries",
-     "count": 12
+     "count": 13
     },
     {
      "label": "Government Administration",
@@ -19088,7 +19279,7 @@
      "count": 3
     },
     {
-     "name": "HIGHER AND TECHNICAL EDUCATION",
+     "name": "ENERGY",
      "count": 2
     }
    ]
@@ -19235,8 +19426,13 @@
     }
    ],
    "filedThisCongress": 71,
-   "becameLaw": 1,
+   "becameLaw": 2,
    "laws": [
+    {
+     "number": "HB10971",
+     "ra": "12326",
+     "title": "AN ACT FIXING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN TO FIVE (5) YEARS, AMENDING REPUBLIC ACT NO. 12232 OR “AN ACT SETTING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN, AND FOR OTHER PURPOSES”"
+    },
     {
      "number": "HB04745",
      "ra": "12321",
@@ -19359,7 +19555,7 @@
     },
     {
      "name": "LOCAL GOVERNMENT",
-     "count": 10
+     "count": 11
     },
     {
      "name": "APPROPRIATIONS",
@@ -19379,14 +19575,14 @@
    "congresses": [
     {
      "congress": 20,
-     "bills": 275
+     "bills": 279
     },
     {
      "congress": 19,
      "bills": 366
     }
    ],
-   "filedThisCongress": 275,
+   "filedThisCongress": 279,
    "becameLaw": 5,
    "laws": [
     {
@@ -19405,17 +19601,17 @@
      "title": "AN ACT ALLOWING THE DEPARTMENT OF EDUCATION THE FLEXIBILITY TO DETERMINE THE PEDAGOGICAL APPROACHES TO BE IMPLEMENTED IN THE BASIC EDUCATION CURRICULUM, AMENDING FOR THE PURPOSE SECTION 5 OF REPUBLIC ACT NO. 10533, OR THE \"ENHANCED BASIC EDUCATION ACT OF 2013\""
     },
     {
-     "number": "HB04745",
-     "ra": "12321",
-     "title": "AN ACT ESTABLISHING PUBLIC BASIC EDUCATION SCHOOLS IN GEOGRAPHICALLY ISOLATED AND DISADVANTAGED AND CONFLICT-AFFECTED AREAS, PROVIDING ACCESS ROADS LEADING TO LAST MILE SCHOOLS, AND APPROPRIATING FUNDS THEREFOR"
-    },
-    {
      "number": "HB04058",
      "ra": "12314",
      "title": "AN ACT APPROPRIATING FUNDS FOR THE OPERATION OF THE GOVERNMENT OF THE REPUBLIC OF THE PHILIPPINES FROM JANUARY ONE TO DECEMBER THIRTY ONE, TWO THOUSAND AND TWENTY SIX"
+    },
+    {
+     "number": "HB04745",
+     "ra": "12321",
+     "title": "AN ACT ESTABLISHING PUBLIC BASIC EDUCATION SCHOOLS IN GEOGRAPHICALLY ISOLATED AND DISADVANTAGED AND CONFLICT-AFFECTED AREAS, PROVIDING ACCESS ROADS LEADING TO LAST MILE SCHOOLS, AND APPROPRIATING FUNDS THEREFOR"
     }
    ],
-   "totalOnRecord": 641,
+   "totalOnRecord": 645,
    "congressesServed": 2,
    "topTopics": [
     {
@@ -19424,19 +19620,19 @@
     },
     {
      "label": "Education",
-     "count": 36
+     "count": 37
     },
     {
      "label": "Health",
-     "count": 29
+     "count": 30
     },
     {
      "label": "Social Welfare",
      "count": 20
     },
     {
-     "label": "Local Government",
-     "count": 16
+     "label": "Environment and Natural Resources",
+     "count": 17
     }
    ],
    "coAuthors": [
@@ -19452,12 +19648,12 @@
      "count": 67
     },
     {
-     "name": "BASIC EDUCATION AND CULTURE",
+     "name": "LOCAL GOVERNMENT",
      "count": 20
     },
     {
-     "name": "LOCAL GOVERNMENT",
-     "count": 19
+     "name": "BASIC EDUCATION AND CULTURE",
+     "count": 20
     }
    ]
   },
@@ -19554,11 +19750,11 @@
    ],
    "committees": [
     {
-     "name": "HEALTH",
+     "name": "BASIC EDUCATION AND CULTURE",
      "count": 15
     },
     {
-     "name": "BASIC EDUCATION AND CULTURE",
+     "name": "HEALTH",
      "count": 15
     },
     {
@@ -19637,8 +19833,8 @@
      "count": 22
     },
     {
-     "name": "RULES",
-     "count": 13
+     "name": "JUSTICE",
+     "count": 11
     },
     {
      "name": "BASIC EDUCATION AND CULTURE",
@@ -19938,14 +20134,14 @@
      "title": "AN ACT ALLOWING THE DEPARTMENT OF EDUCATION THE FLEXIBILITY TO DETERMINE THE PEDAGOGICAL APPROACHES TO BE IMPLEMENTED IN THE BASIC EDUCATION CURRICULUM, AMENDING FOR THE PURPOSE SECTION 5 OF REPUBLIC ACT NO. 10533, OR THE \"ENHANCED BASIC EDUCATION ACT OF 2013\""
     },
     {
-     "number": "HB04745",
-     "ra": "12321",
-     "title": "AN ACT ESTABLISHING PUBLIC BASIC EDUCATION SCHOOLS IN GEOGRAPHICALLY ISOLATED AND DISADVANTAGED AND CONFLICT-AFFECTED AREAS, PROVIDING ACCESS ROADS LEADING TO LAST MILE SCHOOLS, AND APPROPRIATING FUNDS THEREFOR"
-    },
-    {
      "number": "HB04058",
      "ra": "12314",
      "title": "AN ACT APPROPRIATING FUNDS FOR THE OPERATION OF THE GOVERNMENT OF THE REPUBLIC OF THE PHILIPPINES FROM JANUARY ONE TO DECEMBER THIRTY ONE, TWO THOUSAND AND TWENTY SIX"
+    },
+    {
+     "number": "HB04745",
+     "ra": "12321",
+     "title": "AN ACT ESTABLISHING PUBLIC BASIC EDUCATION SCHOOLS IN GEOGRAPHICALLY ISOLATED AND DISADVANTAGED AND CONFLICT-AFFECTED AREAS, PROVIDING ACCESS ROADS LEADING TO LAST MILE SCHOOLS, AND APPROPRIATING FUNDS THEREFOR"
     }
    ],
    "totalOnRecord": 88,
@@ -20022,14 +20218,14 @@
    "becameLaw": 2,
    "laws": [
     {
-     "number": "HB04745",
-     "ra": "12321",
-     "title": "AN ACT ESTABLISHING PUBLIC BASIC EDUCATION SCHOOLS IN GEOGRAPHICALLY ISOLATED AND DISADVANTAGED AND CONFLICT-AFFECTED AREAS, PROVIDING ACCESS ROADS LEADING TO LAST MILE SCHOOLS, AND APPROPRIATING FUNDS THEREFOR"
-    },
-    {
      "number": "HB04058",
      "ra": "12314",
      "title": "AN ACT APPROPRIATING FUNDS FOR THE OPERATION OF THE GOVERNMENT OF THE REPUBLIC OF THE PHILIPPINES FROM JANUARY ONE TO DECEMBER THIRTY ONE, TWO THOUSAND AND TWENTY SIX"
+    },
+    {
+     "number": "HB04745",
+     "ra": "12321",
+     "title": "AN ACT ESTABLISHING PUBLIC BASIC EDUCATION SCHOOLS IN GEOGRAPHICALLY ISOLATED AND DISADVANTAGED AND CONFLICT-AFFECTED AREAS, PROVIDING ACCESS ROADS LEADING TO LAST MILE SCHOOLS, AND APPROPRIATING FUNDS THEREFOR"
     }
    ],
    "totalOnRecord": 165,
@@ -20392,8 +20588,13 @@
     }
    ],
    "filedThisCongress": 150,
-   "becameLaw": 3,
+   "becameLaw": 4,
    "laws": [
+    {
+     "number": "HB10971",
+     "ra": "12326",
+     "title": "AN ACT FIXING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN TO FIVE (5) YEARS, AMENDING REPUBLIC ACT NO. 12232 OR “AN ACT SETTING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN, AND FOR OTHER PURPOSES”"
+    },
     {
      "number": "HB08476",
      "ra": "12325",
@@ -20535,11 +20736,11 @@
      "count": 7
     },
     {
-     "name": "RULES",
+     "name": "NATURAL RESOURCES",
      "count": 3
     },
     {
-     "name": "NATURAL RESOURCES",
+     "name": "ENERGY",
      "count": 3
     }
    ]
@@ -20609,7 +20810,7 @@
      "count": 3
     },
     {
-     "name": "BASIC EDUCATION AND CULTURE",
+     "name": "JUSTICE",
      "count": 2
     }
    ]
@@ -20694,7 +20895,7 @@
     },
     {
      "name": "LOCAL GOVERNMENT",
-     "count": 9
+     "count": 10
     }
    ]
   },
@@ -20726,8 +20927,13 @@
     }
    ],
    "filedThisCongress": 557,
-   "becameLaw": 1,
+   "becameLaw": 2,
    "laws": [
+    {
+     "number": "HB10971",
+     "ra": "12326",
+     "title": "AN ACT FIXING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN TO FIVE (5) YEARS, AMENDING REPUBLIC ACT NO. 12232 OR “AN ACT SETTING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN, AND FOR OTHER PURPOSES”"
+    },
     {
      "number": "HB04745",
      "ra": "12321",
@@ -20773,11 +20979,11 @@
    "committees": [
     {
      "name": "HEALTH",
-     "count": 46
+     "count": 47
     },
     {
      "name": "JUSTICE",
-     "count": 36
+     "count": 37
     },
     {
      "name": "HIGHER AND TECHNICAL EDUCATION",
@@ -20872,12 +21078,12 @@
    ],
    "committees": [
     {
-     "name": "HEALTH",
-     "count": 46
+     "name": "JUSTICE",
+     "count": 62
     },
     {
-     "name": "JUSTICE",
-     "count": 44
+     "name": "HEALTH",
+     "count": 47
     },
     {
      "name": "HIGHER AND TECHNICAL EDUCATION",
@@ -20913,8 +21119,13 @@
     }
    ],
    "filedThisCongress": 245,
-   "becameLaw": 4,
+   "becameLaw": 5,
    "laws": [
+    {
+     "number": "HB10971",
+     "ra": "12326",
+     "title": "AN ACT FIXING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN TO FIVE (5) YEARS, AMENDING REPUBLIC ACT NO. 12232 OR “AN ACT SETTING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN, AND FOR OTHER PURPOSES”"
+    },
     {
      "number": "HB08476",
      "ra": "12325",
@@ -20926,14 +21137,14 @@
      "title": "AN ACT ALLOWING THE DEPARTMENT OF EDUCATION THE FLEXIBILITY TO DETERMINE THE PEDAGOGICAL APPROACHES TO BE IMPLEMENTED IN THE BASIC EDUCATION CURRICULUM, AMENDING FOR THE PURPOSE SECTION 5 OF REPUBLIC ACT NO. 10533, OR THE \"ENHANCED BASIC EDUCATION ACT OF 2013\""
     },
     {
-     "number": "HB04745",
-     "ra": "12321",
-     "title": "AN ACT ESTABLISHING PUBLIC BASIC EDUCATION SCHOOLS IN GEOGRAPHICALLY ISOLATED AND DISADVANTAGED AND CONFLICT-AFFECTED AREAS, PROVIDING ACCESS ROADS LEADING TO LAST MILE SCHOOLS, AND APPROPRIATING FUNDS THEREFOR"
-    },
-    {
      "number": "HB04058",
      "ra": "12314",
      "title": "AN ACT APPROPRIATING FUNDS FOR THE OPERATION OF THE GOVERNMENT OF THE REPUBLIC OF THE PHILIPPINES FROM JANUARY ONE TO DECEMBER THIRTY ONE, TWO THOUSAND AND TWENTY SIX"
+    },
+    {
+     "number": "HB04745",
+     "ra": "12321",
+     "title": "AN ACT ESTABLISHING PUBLIC BASIC EDUCATION SCHOOLS IN GEOGRAPHICALLY ISOLATED AND DISADVANTAGED AND CONFLICT-AFFECTED AREAS, PROVIDING ACCESS ROADS LEADING TO LAST MILE SCHOOLS, AND APPROPRIATING FUNDS THEREFOR"
     }
    ],
    "totalOnRecord": 264,
@@ -20977,8 +21188,8 @@
      "count": 33
     },
     {
-     "name": "LEGISLATIVE FRANCHISES",
-     "count": 22
+     "name": "JUSTICE",
+     "count": 24
     }
    ]
   },
@@ -21126,14 +21337,14 @@
      "title": "AN ACT EXTENDING THE DURATION OF THE SECOND CONGRESSIONAL COMMISSION ON EDUCATION, AMENDING FOR THE PURPOSE REPUBLIC ACT NO. 11899, OTHERWISE KNOWN AS THE “SECOND CONGRESSIONAL COMMISSION ON EDUCATION (EDCOM II) ACT”"
     },
     {
-     "number": "HB04745",
-     "ra": "12321",
-     "title": "AN ACT ESTABLISHING PUBLIC BASIC EDUCATION SCHOOLS IN GEOGRAPHICALLY ISOLATED AND DISADVANTAGED AND CONFLICT-AFFECTED AREAS, PROVIDING ACCESS ROADS LEADING TO LAST MILE SCHOOLS, AND APPROPRIATING FUNDS THEREFOR"
-    },
-    {
      "number": "HB04058",
      "ra": "12314",
      "title": "AN ACT APPROPRIATING FUNDS FOR THE OPERATION OF THE GOVERNMENT OF THE REPUBLIC OF THE PHILIPPINES FROM JANUARY ONE TO DECEMBER THIRTY ONE, TWO THOUSAND AND TWENTY SIX"
+    },
+    {
+     "number": "HB04745",
+     "ra": "12321",
+     "title": "AN ACT ESTABLISHING PUBLIC BASIC EDUCATION SCHOOLS IN GEOGRAPHICALLY ISOLATED AND DISADVANTAGED AND CONFLICT-AFFECTED AREAS, PROVIDING ACCESS ROADS LEADING TO LAST MILE SCHOOLS, AND APPROPRIATING FUNDS THEREFOR"
     }
    ],
    "totalOnRecord": 597,
@@ -21392,8 +21603,8 @@
      "count": 27
     },
     {
-     "name": "RULES",
-     "count": 15
+     "name": "JUSTICE",
+     "count": 23
     }
    ]
   },
@@ -21435,14 +21646,14 @@
      "title": "AN ACT ALLOWING THE DEPARTMENT OF EDUCATION THE FLEXIBILITY TO DETERMINE THE PEDAGOGICAL APPROACHES TO BE IMPLEMENTED IN THE BASIC EDUCATION CURRICULUM, AMENDING FOR THE PURPOSE SECTION 5 OF REPUBLIC ACT NO. 10533, OR THE \"ENHANCED BASIC EDUCATION ACT OF 2013\""
     },
     {
-     "number": "HB04745",
-     "ra": "12321",
-     "title": "AN ACT ESTABLISHING PUBLIC BASIC EDUCATION SCHOOLS IN GEOGRAPHICALLY ISOLATED AND DISADVANTAGED AND CONFLICT-AFFECTED AREAS, PROVIDING ACCESS ROADS LEADING TO LAST MILE SCHOOLS, AND APPROPRIATING FUNDS THEREFOR"
-    },
-    {
      "number": "HB04058",
      "ra": "12314",
      "title": "AN ACT APPROPRIATING FUNDS FOR THE OPERATION OF THE GOVERNMENT OF THE REPUBLIC OF THE PHILIPPINES FROM JANUARY ONE TO DECEMBER THIRTY ONE, TWO THOUSAND AND TWENTY SIX"
+    },
+    {
+     "number": "HB04745",
+     "ra": "12321",
+     "title": "AN ACT ESTABLISHING PUBLIC BASIC EDUCATION SCHOOLS IN GEOGRAPHICALLY ISOLATED AND DISADVANTAGED AND CONFLICT-AFFECTED AREAS, PROVIDING ACCESS ROADS LEADING TO LAST MILE SCHOOLS, AND APPROPRIATING FUNDS THEREFOR"
     }
    ],
    "totalOnRecord": 389,
@@ -21502,7 +21713,7 @@
      "count": 67
     },
     {
-     "name": "RULES",
+     "name": "JUSTICE",
      "count": 23
     },
     {
@@ -21550,14 +21761,14 @@
      "title": "AN ACT ALLOWING THE DEPARTMENT OF EDUCATION THE FLEXIBILITY TO DETERMINE THE PEDAGOGICAL APPROACHES TO BE IMPLEMENTED IN THE BASIC EDUCATION CURRICULUM, AMENDING FOR THE PURPOSE SECTION 5 OF REPUBLIC ACT NO. 10533, OR THE \"ENHANCED BASIC EDUCATION ACT OF 2013\""
     },
     {
-     "number": "HB04745",
-     "ra": "12321",
-     "title": "AN ACT ESTABLISHING PUBLIC BASIC EDUCATION SCHOOLS IN GEOGRAPHICALLY ISOLATED AND DISADVANTAGED AND CONFLICT-AFFECTED AREAS, PROVIDING ACCESS ROADS LEADING TO LAST MILE SCHOOLS, AND APPROPRIATING FUNDS THEREFOR"
-    },
-    {
      "number": "HB04058",
      "ra": "12314",
      "title": "AN ACT APPROPRIATING FUNDS FOR THE OPERATION OF THE GOVERNMENT OF THE REPUBLIC OF THE PHILIPPINES FROM JANUARY ONE TO DECEMBER THIRTY ONE, TWO THOUSAND AND TWENTY SIX"
+    },
+    {
+     "number": "HB04745",
+     "ra": "12321",
+     "title": "AN ACT ESTABLISHING PUBLIC BASIC EDUCATION SCHOOLS IN GEOGRAPHICALLY ISOLATED AND DISADVANTAGED AND CONFLICT-AFFECTED AREAS, PROVIDING ACCESS ROADS LEADING TO LAST MILE SCHOOLS, AND APPROPRIATING FUNDS THEREFOR"
     }
    ],
    "totalOnRecord": 100,
@@ -21587,15 +21798,15 @@
    "coAuthors": [],
    "committees": [
     {
-     "name": "RULES",
-     "count": 32
+     "name": "JUSTICE",
+     "count": 39
     },
     {
      "name": "HIGHER AND TECHNICAL EDUCATION",
      "count": 11
     },
     {
-     "name": "JUSTICE",
+     "name": "ENERGY",
      "count": 9
     }
    ]
@@ -21875,8 +22086,13 @@
     }
    ],
    "filedThisCongress": 50,
-   "becameLaw": 1,
+   "becameLaw": 2,
    "laws": [
+    {
+     "number": "HB10971",
+     "ra": "12326",
+     "title": "AN ACT FIXING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN TO FIVE (5) YEARS, AMENDING REPUBLIC ACT NO. 12232 OR “AN ACT SETTING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN, AND FOR OTHER PURPOSES”"
+    },
     {
      "number": "HB08476",
      "ra": "12325",
@@ -22062,12 +22278,12 @@
      "count": 40
     },
     {
-     "name": "LABOR AND EMPLOYMENT",
-     "count": 20
+     "name": "JUSTICE",
+     "count": 23
     },
     {
-     "name": "RULES",
-     "count": 15
+     "name": "LABOR AND EMPLOYMENT",
+     "count": 20
     }
    ]
   },
@@ -22083,14 +22299,14 @@
    "congresses": [
     {
      "congress": 20,
-     "bills": 37
+     "bills": 38
     },
     {
      "congress": 19,
      "bills": 149
     }
    ],
-   "filedThisCongress": 37,
+   "filedThisCongress": 38,
    "becameLaw": 1,
    "laws": [
     {
@@ -22099,7 +22315,7 @@
      "title": "AN ACT EXPANDING THE COVERAGE OF THE TERTIARY EDUCATION SUBSIDY, AMENDING FOR THE PURPOSE REPUBLIC ACT NO. 10931, OTHERWISE KNOWN AS THE “UNIVERSAL ACCESS TO QUALITY TERTIARY EDUCATION ACT”, AND APPROPRIATING FUNDS THEREFOR"
     }
    ],
-   "totalOnRecord": 186,
+   "totalOnRecord": 187,
    "congressesServed": 2,
    "topTopics": [
     {
@@ -22115,11 +22331,11 @@
      "count": 4
     },
     {
-     "label": "Energy",
-     "count": 2
+     "label": "Public Order and Safety",
+     "count": 3
     },
     {
-     "label": "Government Administration",
+     "label": "Energy",
      "count": 2
     }
    ],
@@ -22162,10 +22378,10 @@
    "congresses": [
     {
      "congress": 20,
-     "bills": 46
+     "bills": 49
     }
    ],
-   "filedThisCongress": 46,
+   "filedThisCongress": 49,
    "becameLaw": 1,
    "laws": [
     {
@@ -22174,7 +22390,7 @@
      "title": "AN ACT APPROPRIATING FUNDS FOR THE OPERATION OF THE GOVERNMENT OF THE REPUBLIC OF THE PHILIPPINES FROM JANUARY ONE TO DECEMBER THIRTY ONE, TWO THOUSAND AND TWENTY SIX"
     }
    ],
-   "totalOnRecord": 46,
+   "totalOnRecord": 49,
    "congressesServed": 1,
    "topTopics": [
     {
@@ -22187,7 +22403,7 @@
     },
     {
      "label": "Housing and Urban Development",
-     "count": 4
+     "count": 5
     },
     {
      "label": "Social Welfare",
@@ -22318,14 +22534,14 @@
    "becameLaw": 2,
    "laws": [
     {
-     "number": "HB04745",
-     "ra": "12321",
-     "title": "AN ACT ESTABLISHING PUBLIC BASIC EDUCATION SCHOOLS IN GEOGRAPHICALLY ISOLATED AND DISADVANTAGED AND CONFLICT-AFFECTED AREAS, PROVIDING ACCESS ROADS LEADING TO LAST MILE SCHOOLS, AND APPROPRIATING FUNDS THEREFOR"
-    },
-    {
      "number": "HB04058",
      "ra": "12314",
      "title": "AN ACT APPROPRIATING FUNDS FOR THE OPERATION OF THE GOVERNMENT OF THE REPUBLIC OF THE PHILIPPINES FROM JANUARY ONE TO DECEMBER THIRTY ONE, TWO THOUSAND AND TWENTY SIX"
+    },
+    {
+     "number": "HB04745",
+     "ra": "12321",
+     "title": "AN ACT ESTABLISHING PUBLIC BASIC EDUCATION SCHOOLS IN GEOGRAPHICALLY ISOLATED AND DISADVANTAGED AND CONFLICT-AFFECTED AREAS, PROVIDING ACCESS ROADS LEADING TO LAST MILE SCHOOLS, AND APPROPRIATING FUNDS THEREFOR"
     }
    ],
    "totalOnRecord": 292,
@@ -22359,11 +22575,11 @@
      "count": 63
     },
     {
-     "name": "ECONOMIC AFFAIRS",
+     "name": "JUSTICE",
      "count": 2
     },
     {
-     "name": "BASIC EDUCATION AND CULTURE",
+     "name": "ECONOMIC AFFAIRS",
      "count": 2
     }
    ]
@@ -22503,7 +22719,7 @@
      "count": 2
     },
     {
-     "name": "RULES",
+     "name": "WELFARE OF CHILDREN",
      "count": 1
     }
    ]
@@ -22643,11 +22859,11 @@
    "committees": [
     {
      "name": "HEALTH",
-     "count": 25
+     "count": 26
     },
     {
      "name": "LABOR AND EMPLOYMENT",
-     "count": 7
+     "count": 8
     },
     {
      "name": "TRANSPORTATION",
@@ -22851,11 +23067,11 @@
     },
     {
      "name": "JUSTICE",
-     "count": 20
+     "count": 37
     },
     {
-     "name": "RULES",
-     "count": 18
+     "name": "HIGHER AND TECHNICAL EDUCATION",
+     "count": 9
     }
    ]
   },
@@ -22941,16 +23157,16 @@
    ],
    "committees": [
     {
-     "name": "RULES",
-     "count": 15
+     "name": "JUSTICE",
+     "count": 22
     },
     {
      "name": "HIGHER AND TECHNICAL EDUCATION",
      "count": 8
     },
     {
-     "name": "JUSTICE",
-     "count": 8
+     "name": "CIVIL SERVICE AND PROFESSIONAL REGULATION",
+     "count": 7
     }
    ]
   },
@@ -22987,14 +23203,14 @@
      "title": "AN ACT PROVIDING FOR THE DATE OF THE FIRST REGULAR PARLIAMENTARY ELECTIONS IN THE BANGSAMORO AUTONOMOUS REGION IN MUSLIM MINDANAO, FURTHER AMENDING FOR THE PURPOSE SECTION 13, ARTICLE XVI OF REPUBLIC ACT NO. 11054, AS AMENDED, OTHERWISE KNOWN AS THE “ORGANIC LAW FOR THE BANGSAMORO AUTONOMOUS REGION IN MUSLIM MINDANAO”"
     },
     {
-     "number": "HB04745",
-     "ra": "12321",
-     "title": "AN ACT ESTABLISHING PUBLIC BASIC EDUCATION SCHOOLS IN GEOGRAPHICALLY ISOLATED AND DISADVANTAGED AND CONFLICT-AFFECTED AREAS, PROVIDING ACCESS ROADS LEADING TO LAST MILE SCHOOLS, AND APPROPRIATING FUNDS THEREFOR"
-    },
-    {
      "number": "HB04058",
      "ra": "12314",
      "title": "AN ACT APPROPRIATING FUNDS FOR THE OPERATION OF THE GOVERNMENT OF THE REPUBLIC OF THE PHILIPPINES FROM JANUARY ONE TO DECEMBER THIRTY ONE, TWO THOUSAND AND TWENTY SIX"
+    },
+    {
+     "number": "HB04745",
+     "ra": "12321",
+     "title": "AN ACT ESTABLISHING PUBLIC BASIC EDUCATION SCHOOLS IN GEOGRAPHICALLY ISOLATED AND DISADVANTAGED AND CONFLICT-AFFECTED AREAS, PROVIDING ACCESS ROADS LEADING TO LAST MILE SCHOOLS, AND APPROPRIATING FUNDS THEREFOR"
     }
    ],
    "totalOnRecord": 478,
@@ -23058,8 +23274,8 @@
      "count": 47
     },
     {
-     "name": "RULES",
-     "count": 32
+     "name": "JUSTICE",
+     "count": 40
     }
    ]
   },
@@ -23087,8 +23303,13 @@
     }
    ],
    "filedThisCongress": 30,
-   "becameLaw": 1,
+   "becameLaw": 2,
    "laws": [
+    {
+     "number": "HB10971",
+     "ra": "12326",
+     "title": "AN ACT FIXING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN TO FIVE (5) YEARS, AMENDING REPUBLIC ACT NO. 12232 OR “AN ACT SETTING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN, AND FOR OTHER PURPOSES”"
+    },
     {
      "number": "HB08418",
      "ra": "12316",
@@ -23256,14 +23477,14 @@
    "becameLaw": 2,
    "laws": [
     {
-     "number": "HB04745",
-     "ra": "12321",
-     "title": "AN ACT ESTABLISHING PUBLIC BASIC EDUCATION SCHOOLS IN GEOGRAPHICALLY ISOLATED AND DISADVANTAGED AND CONFLICT-AFFECTED AREAS, PROVIDING ACCESS ROADS LEADING TO LAST MILE SCHOOLS, AND APPROPRIATING FUNDS THEREFOR"
-    },
-    {
      "number": "HB04058",
      "ra": "12314",
      "title": "AN ACT APPROPRIATING FUNDS FOR THE OPERATION OF THE GOVERNMENT OF THE REPUBLIC OF THE PHILIPPINES FROM JANUARY ONE TO DECEMBER THIRTY ONE, TWO THOUSAND AND TWENTY SIX"
+    },
+    {
+     "number": "HB04745",
+     "ra": "12321",
+     "title": "AN ACT ESTABLISHING PUBLIC BASIC EDUCATION SCHOOLS IN GEOGRAPHICALLY ISOLATED AND DISADVANTAGED AND CONFLICT-AFFECTED AREAS, PROVIDING ACCESS ROADS LEADING TO LAST MILE SCHOOLS, AND APPROPRIATING FUNDS THEREFOR"
     }
    ],
    "totalOnRecord": 177,
@@ -23301,7 +23522,7 @@
      "count": 3
     },
     {
-     "name": "APPROPRIATIONS",
+     "name": "JUSTICE",
      "count": 2
     }
    ]
@@ -23451,14 +23672,14 @@
      "title": "AN ACT PROVIDING FOR THE DATE OF THE FIRST REGULAR PARLIAMENTARY ELECTIONS IN THE BANGSAMORO AUTONOMOUS REGION IN MUSLIM MINDANAO, FURTHER AMENDING FOR THE PURPOSE SECTION 13, ARTICLE XVI OF REPUBLIC ACT NO. 11054, AS AMENDED, OTHERWISE KNOWN AS THE “ORGANIC LAW FOR THE BANGSAMORO AUTONOMOUS REGION IN MUSLIM MINDANAO”"
     },
     {
-     "number": "HB04745",
-     "ra": "12321",
-     "title": "AN ACT ESTABLISHING PUBLIC BASIC EDUCATION SCHOOLS IN GEOGRAPHICALLY ISOLATED AND DISADVANTAGED AND CONFLICT-AFFECTED AREAS, PROVIDING ACCESS ROADS LEADING TO LAST MILE SCHOOLS, AND APPROPRIATING FUNDS THEREFOR"
-    },
-    {
      "number": "HB04058",
      "ra": "12314",
      "title": "AN ACT APPROPRIATING FUNDS FOR THE OPERATION OF THE GOVERNMENT OF THE REPUBLIC OF THE PHILIPPINES FROM JANUARY ONE TO DECEMBER THIRTY ONE, TWO THOUSAND AND TWENTY SIX"
+    },
+    {
+     "number": "HB04745",
+     "ra": "12321",
+     "title": "AN ACT ESTABLISHING PUBLIC BASIC EDUCATION SCHOOLS IN GEOGRAPHICALLY ISOLATED AND DISADVANTAGED AND CONFLICT-AFFECTED AREAS, PROVIDING ACCESS ROADS LEADING TO LAST MILE SCHOOLS, AND APPROPRIATING FUNDS THEREFOR"
     }
    ],
    "totalOnRecord": 208,
@@ -23488,15 +23709,15 @@
    "coAuthors": [],
    "committees": [
     {
-     "name": "RULES",
-     "count": 30
-    },
-    {
      "name": "JUSTICE",
-     "count": 9
+     "count": 39
     },
     {
      "name": "SUFFRAGE AND ELECTORAL REFORMS",
+     "count": 3
+    },
+    {
+     "name": "BASIC EDUCATION AND CULTURE",
      "count": 3
     }
    ]
@@ -23529,14 +23750,14 @@
      "title": "AN ACT EXPANDING THE COVERAGE OF THE TERTIARY EDUCATION SUBSIDY, AMENDING FOR THE PURPOSE REPUBLIC ACT NO. 10931, OTHERWISE KNOWN AS THE “UNIVERSAL ACCESS TO QUALITY TERTIARY EDUCATION ACT”, AND APPROPRIATING FUNDS THEREFOR"
     },
     {
-     "number": "HB04745",
-     "ra": "12321",
-     "title": "AN ACT ESTABLISHING PUBLIC BASIC EDUCATION SCHOOLS IN GEOGRAPHICALLY ISOLATED AND DISADVANTAGED AND CONFLICT-AFFECTED AREAS, PROVIDING ACCESS ROADS LEADING TO LAST MILE SCHOOLS, AND APPROPRIATING FUNDS THEREFOR"
-    },
-    {
      "number": "HB04058",
      "ra": "12314",
      "title": "AN ACT APPROPRIATING FUNDS FOR THE OPERATION OF THE GOVERNMENT OF THE REPUBLIC OF THE PHILIPPINES FROM JANUARY ONE TO DECEMBER THIRTY ONE, TWO THOUSAND AND TWENTY SIX"
+    },
+    {
+     "number": "HB04745",
+     "ra": "12321",
+     "title": "AN ACT ESTABLISHING PUBLIC BASIC EDUCATION SCHOOLS IN GEOGRAPHICALLY ISOLATED AND DISADVANTAGED AND CONFLICT-AFFECTED AREAS, PROVIDING ACCESS ROADS LEADING TO LAST MILE SCHOOLS, AND APPROPRIATING FUNDS THEREFOR"
     }
    ],
    "totalOnRecord": 430,
@@ -23591,8 +23812,8 @@
      "count": 32
     },
     {
-     "name": "RULES",
-     "count": 16
+     "name": "JUSTICE",
+     "count": 25
     },
     {
      "name": "HIGHER AND TECHNICAL EDUCATION",
@@ -23999,8 +24220,8 @@
    ],
    "committees": [
     {
-     "name": "RULES",
-     "count": 13
+     "name": "JUSTICE",
+     "count": 15
     },
     {
      "name": "NATURAL RESOURCES",
@@ -24032,8 +24253,14 @@
     }
    ],
    "filedThisCongress": 40,
-   "becameLaw": 0,
-   "laws": [],
+   "becameLaw": 1,
+   "laws": [
+    {
+     "number": "HB10971",
+     "ra": "12326",
+     "title": "AN ACT FIXING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN TO FIVE (5) YEARS, AMENDING REPUBLIC ACT NO. 12232 OR “AN ACT SETTING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN, AND FOR OTHER PURPOSES”"
+    }
+   ],
    "totalOnRecord": 191,
    "congressesServed": 2,
    "topTopics": [
@@ -24102,8 +24329,13 @@
     }
    ],
    "filedThisCongress": 59,
-   "becameLaw": 2,
+   "becameLaw": 3,
    "laws": [
+    {
+     "number": "HB10971",
+     "ra": "12326",
+     "title": "AN ACT FIXING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN TO FIVE (5) YEARS, AMENDING REPUBLIC ACT NO. 12232 OR “AN ACT SETTING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN, AND FOR OTHER PURPOSES”"
+    },
     {
      "number": "HB08476",
      "ra": "12325",
@@ -24142,8 +24374,8 @@
    "coAuthors": [],
    "committees": [
     {
-     "name": "RULES",
-     "count": 7
+     "name": "JUSTICE",
+     "count": 11
     },
     {
      "name": "HIGHER AND TECHNICAL EDUCATION",
@@ -24267,14 +24499,14 @@
      "title": "AN ACT PROVIDING FOR THE DATE OF THE FIRST REGULAR PARLIAMENTARY ELECTIONS IN THE BANGSAMORO AUTONOMOUS REGION IN MUSLIM MINDANAO, FURTHER AMENDING FOR THE PURPOSE SECTION 13, ARTICLE XVI OF REPUBLIC ACT NO. 11054, AS AMENDED, OTHERWISE KNOWN AS THE “ORGANIC LAW FOR THE BANGSAMORO AUTONOMOUS REGION IN MUSLIM MINDANAO”"
     },
     {
-     "number": "HB04745",
-     "ra": "12321",
-     "title": "AN ACT ESTABLISHING PUBLIC BASIC EDUCATION SCHOOLS IN GEOGRAPHICALLY ISOLATED AND DISADVANTAGED AND CONFLICT-AFFECTED AREAS, PROVIDING ACCESS ROADS LEADING TO LAST MILE SCHOOLS, AND APPROPRIATING FUNDS THEREFOR"
-    },
-    {
      "number": "HB04058",
      "ra": "12314",
      "title": "AN ACT APPROPRIATING FUNDS FOR THE OPERATION OF THE GOVERNMENT OF THE REPUBLIC OF THE PHILIPPINES FROM JANUARY ONE TO DECEMBER THIRTY ONE, TWO THOUSAND AND TWENTY SIX"
+    },
+    {
+     "number": "HB04745",
+     "ra": "12321",
+     "title": "AN ACT ESTABLISHING PUBLIC BASIC EDUCATION SCHOOLS IN GEOGRAPHICALLY ISOLATED AND DISADVANTAGED AND CONFLICT-AFFECTED AREAS, PROVIDING ACCESS ROADS LEADING TO LAST MILE SCHOOLS, AND APPROPRIATING FUNDS THEREFOR"
     }
    ],
    "totalOnRecord": 173,
@@ -24304,15 +24536,15 @@
    "coAuthors": [],
    "committees": [
     {
-     "name": "RULES",
-     "count": 14
-    },
-    {
      "name": "JUSTICE",
-     "count": 9
+     "count": 23
     },
     {
      "name": "SUFFRAGE AND ELECTORAL REFORMS",
+     "count": 6
+    },
+    {
+     "name": "BASIC EDUCATION AND CULTURE",
      "count": 6
     }
    ]
@@ -24409,7 +24641,7 @@
    "congresses": [
     {
      "congress": 20,
-     "bills": 23
+     "bills": 24
     },
     {
      "congress": 19,
@@ -24428,7 +24660,7 @@
      "bills": 15
     }
    ],
-   "filedThisCongress": 23,
+   "filedThisCongress": 24,
    "becameLaw": 1,
    "laws": [
     {
@@ -24437,7 +24669,7 @@
      "title": "AN ACT EXPANDING THE COVERAGE OF THE TERTIARY EDUCATION SUBSIDY, AMENDING FOR THE PURPOSE REPUBLIC ACT NO. 10931, OTHERWISE KNOWN AS THE “UNIVERSAL ACCESS TO QUALITY TERTIARY EDUCATION ACT”, AND APPROPRIATING FUNDS THEREFOR"
     }
    ],
-   "totalOnRecord": 151,
+   "totalOnRecord": 152,
    "congressesServed": 5,
    "topTopics": [
     {
@@ -24453,11 +24685,11 @@
      "count": 2
     },
     {
-     "label": "Education",
+     "label": "Health",
      "count": 2
     },
     {
-     "label": "Public Works and Infrastructure",
+     "label": "Education",
      "count": 2
     }
    ],
@@ -24469,7 +24701,7 @@
     },
     {
      "name": "YOUTH AND SPORTS DEVELOPMENT",
-     "count": 2
+     "count": 3
     },
     {
      "name": "PUBLIC ORDER AND SAFETY",
@@ -24656,7 +24888,7 @@
    "committees": [
     {
      "name": "LOCAL GOVERNMENT",
-     "count": 13
+     "count": 15
     },
     {
      "name": "CLIMATE CHANGE",
@@ -24734,8 +24966,8 @@
      "count": 65
     },
     {
-     "name": "RULES",
-     "count": 15
+     "name": "JUSTICE",
+     "count": 23
     },
     {
      "name": "BASIC EDUCATION AND CULTURE",
@@ -24755,17 +24987,17 @@
    "congresses": [
     {
      "congress": 20,
-     "bills": 110
+     "bills": 115
     },
     {
      "congress": 19,
      "bills": 112
     }
    ],
-   "filedThisCongress": 110,
+   "filedThisCongress": 115,
    "becameLaw": 0,
    "laws": [],
-   "totalOnRecord": 222,
+   "totalOnRecord": 227,
    "congressesServed": 2,
    "topTopics": [
     {
@@ -24773,12 +25005,12 @@
      "count": 14
     },
     {
-     "label": "Health",
-     "count": 11
+     "label": "Public Works and Infrastructure",
+     "count": 12
     },
     {
-     "label": "Public Works and Infrastructure",
-     "count": 10
+     "label": "Health",
+     "count": 12
     },
     {
      "label": "Education",
@@ -24796,12 +25028,12 @@
      "count": 12
     },
     {
-     "name": "PUBLIC SERVICES",
-     "count": 9
+     "name": "CIVIL SERVICE, GOVERNMENT REORGANIZATION AND PROFESSIONAL REGULATION",
+     "count": 10
     },
     {
-     "name": "CIVIL SERVICE, GOVERNMENT REORGANIZATION AND PROFESSIONAL REGULATION",
-     "count": 9
+     "name": "PUBLIC SERVICES",
+     "count": 10
     }
    ]
   },
@@ -24817,25 +25049,29 @@
    "congresses": [
     {
      "congress": 20,
-     "bills": 126
+     "bills": 144
     },
     {
      "congress": 19,
      "bills": 198
     }
    ],
-   "filedThisCongress": 126,
+   "filedThisCongress": 144,
    "becameLaw": 0,
    "laws": [],
-   "totalOnRecord": 324,
+   "totalOnRecord": 342,
    "congressesServed": 2,
    "topTopics": [
     {
      "label": "Labor and Employment",
-     "count": 17
+     "count": 18
     },
     {
      "label": "Education",
+     "count": 17
+    },
+    {
+     "label": "Health",
      "count": 13
     },
     {
@@ -24844,26 +25080,22 @@
     },
     {
      "label": "Public Works and Infrastructure",
-     "count": 10
-    },
-    {
-     "label": "Health",
-     "count": 10
+     "count": 11
     }
    ],
    "coAuthors": [],
    "committees": [
     {
      "name": "ENVIRONMENT, NATURAL RESOURCES AND CLIMATE CHANGE",
-     "count": 16
+     "count": 18
     },
     {
-     "name": "LABOR, EMPLOYMENT AND HUMAN RESOURCES DEVELOPMENT",
-     "count": 12
+     "name": "BASIC EDUCATION",
+     "count": 15
     },
     {
-     "name": "HEALTH AND DEMOGRAPHY",
-     "count": 11
+     "name": "PUBLIC SERVICES",
+     "count": 14
     }
    ]
   },
@@ -25052,14 +25284,14 @@
    "becameLaw": 2,
    "laws": [
     {
-     "number": "HB04745",
-     "ra": "12321",
-     "title": "AN ACT ESTABLISHING PUBLIC BASIC EDUCATION SCHOOLS IN GEOGRAPHICALLY ISOLATED AND DISADVANTAGED AND CONFLICT-AFFECTED AREAS, PROVIDING ACCESS ROADS LEADING TO LAST MILE SCHOOLS, AND APPROPRIATING FUNDS THEREFOR"
-    },
-    {
      "number": "HB04058",
      "ra": "12314",
      "title": "AN ACT APPROPRIATING FUNDS FOR THE OPERATION OF THE GOVERNMENT OF THE REPUBLIC OF THE PHILIPPINES FROM JANUARY ONE TO DECEMBER THIRTY ONE, TWO THOUSAND AND TWENTY SIX"
+    },
+    {
+     "number": "HB04745",
+     "ra": "12321",
+     "title": "AN ACT ESTABLISHING PUBLIC BASIC EDUCATION SCHOOLS IN GEOGRAPHICALLY ISOLATED AND DISADVANTAGED AND CONFLICT-AFFECTED AREAS, PROVIDING ACCESS ROADS LEADING TO LAST MILE SCHOOLS, AND APPROPRIATING FUNDS THEREFOR"
     }
    ],
    "totalOnRecord": 95,
@@ -25459,8 +25691,13 @@
     }
    ],
    "filedThisCongress": 15,
-   "becameLaw": 2,
+   "becameLaw": 3,
    "laws": [
+    {
+     "number": "HB10971",
+     "ra": "12326",
+     "title": "AN ACT FIXING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN TO FIVE (5) YEARS, AMENDING REPUBLIC ACT NO. 12232 OR “AN ACT SETTING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN, AND FOR OTHER PURPOSES”"
+    },
     {
      "number": "HB08476",
      "ra": "12325",
@@ -25602,16 +25839,16 @@
    ],
    "committees": [
     {
-     "name": "RULES",
-     "count": 14
-    },
-    {
      "name": "JUSTICE",
-     "count": 8
+     "count": 22
     },
     {
      "name": "PUBLIC ORDER AND SAFETY",
      "count": 8
+    },
+    {
+     "name": "WAYS AND MEANS",
+     "count": 4
     }
    ]
   },
@@ -25627,28 +25864,33 @@
    "congresses": [
     {
      "congress": 20,
-     "bills": 358
+     "bills": 370
     },
     {
      "congress": 19,
      "bills": 514
     }
    ],
-   "filedThisCongress": 358,
-   "becameLaw": 1,
+   "filedThisCongress": 370,
+   "becameLaw": 2,
    "laws": [
+    {
+     "number": "HB10971",
+     "ra": "12326",
+     "title": "AN ACT FIXING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN TO FIVE (5) YEARS, AMENDING REPUBLIC ACT NO. 12232 OR “AN ACT SETTING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN, AND FOR OTHER PURPOSES”"
+    },
     {
      "number": "HB04745",
      "ra": "12321",
      "title": "AN ACT ESTABLISHING PUBLIC BASIC EDUCATION SCHOOLS IN GEOGRAPHICALLY ISOLATED AND DISADVANTAGED AND CONFLICT-AFFECTED AREAS, PROVIDING ACCESS ROADS LEADING TO LAST MILE SCHOOLS, AND APPROPRIATING FUNDS THEREFOR"
     }
    ],
-   "totalOnRecord": 872,
+   "totalOnRecord": 884,
    "congressesServed": 2,
    "topTopics": [
     {
      "label": "Health",
-     "count": 74
+     "count": 75
     },
     {
      "label": "Local Government",
@@ -25660,11 +25902,11 @@
     },
     {
      "label": "Transportation",
-     "count": 34
+     "count": 35
     },
     {
      "label": "Social Welfare",
-     "count": 29
+     "count": 31
     }
    ],
    "coAuthors": [],
@@ -25715,8 +25957,13 @@
     }
    ],
    "filedThisCongress": 15,
-   "becameLaw": 1,
+   "becameLaw": 2,
    "laws": [
+    {
+     "number": "HB10971",
+     "ra": "12326",
+     "title": "AN ACT FIXING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN TO FIVE (5) YEARS, AMENDING REPUBLIC ACT NO. 12232 OR “AN ACT SETTING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN, AND FOR OTHER PURPOSES”"
+    },
     {
      "number": "HB04058",
      "ra": "12314",
@@ -25952,8 +26199,13 @@
     }
    ],
    "filedThisCongress": 79,
-   "becameLaw": 3,
+   "becameLaw": 4,
    "laws": [
+    {
+     "number": "HB10971",
+     "ra": "12326",
+     "title": "AN ACT FIXING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN TO FIVE (5) YEARS, AMENDING REPUBLIC ACT NO. 12232 OR “AN ACT SETTING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN, AND FOR OTHER PURPOSES”"
+    },
     {
      "number": "HB08476",
      "ra": "12325",
@@ -26030,8 +26282,13 @@
     }
    ],
    "filedThisCongress": 35,
-   "becameLaw": 1,
+   "becameLaw": 2,
    "laws": [
+    {
+     "number": "HB10971",
+     "ra": "12326",
+     "title": "AN ACT FIXING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN TO FIVE (5) YEARS, AMENDING REPUBLIC ACT NO. 12232 OR “AN ACT SETTING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN, AND FOR OTHER PURPOSES”"
+    },
     {
      "number": "HB08418",
      "ra": "12316",
@@ -26090,14 +26347,14 @@
    "congresses": [
     {
      "congress": 20,
-     "bills": 172
+     "bills": 173
     },
     {
      "congress": 19,
      "bills": 414
     }
    ],
-   "filedThisCongress": 172,
+   "filedThisCongress": 173,
    "becameLaw": 1,
    "laws": [
     {
@@ -26106,12 +26363,12 @@
      "title": "AN ACT ESTABLISHING PUBLIC BASIC EDUCATION SCHOOLS IN GEOGRAPHICALLY ISOLATED AND DISADVANTAGED AND CONFLICT-AFFECTED AREAS, PROVIDING ACCESS ROADS LEADING TO LAST MILE SCHOOLS, AND APPROPRIATING FUNDS THEREFOR"
     }
    ],
-   "totalOnRecord": 586,
+   "totalOnRecord": 587,
    "congressesServed": 2,
    "topTopics": [
     {
      "label": "Education",
-     "count": 26
+     "count": 27
     },
     {
      "label": "Government Administration",
@@ -26254,7 +26511,7 @@
    "congresses": [
     {
      "congress": 20,
-     "bills": 115
+     "bills": 116
     },
     {
      "congress": 19,
@@ -26281,10 +26538,10 @@
      "bills": 7
     }
    ],
-   "filedThisCongress": 115,
+   "filedThisCongress": 116,
    "becameLaw": 0,
    "laws": [],
-   "totalOnRecord": 890,
+   "totalOnRecord": 891,
    "congressesServed": 7,
    "topTopics": [
     {
@@ -26293,7 +26550,7 @@
     },
     {
      "label": "Labor and Employment",
-     "count": 17
+     "count": 18
     },
     {
      "label": "Government Administration",
@@ -26311,11 +26568,11 @@
    "coAuthors": [],
    "committees": [
     {
-     "name": "LABOR, EMPLOYMENT AND HUMAN RESOURCES DEVELOPMENT",
-     "count": 11
+     "name": "CIVIL SERVICE, GOVERNMENT REORGANIZATION AND PROFESSIONAL REGULATION",
+     "count": 12
     },
     {
-     "name": "CIVIL SERVICE, GOVERNMENT REORGANIZATION AND PROFESSIONAL REGULATION",
+     "name": "LABOR, EMPLOYMENT AND HUMAN RESOURCES DEVELOPMENT",
      "count": 11
     },
     {
@@ -26396,8 +26653,8 @@
      "count": 14
     },
     {
-     "name": "CIVIL SERVICE AND PROFESSIONAL REGULATION",
-     "count": 9
+     "name": "HEALTH",
+     "count": 10
     }
    ]
   },
@@ -26413,7 +26670,7 @@
    "congresses": [
     {
      "congress": 20,
-     "bills": 161
+     "bills": 163
     },
     {
      "congress": 19,
@@ -26432,19 +26689,19 @@
      "bills": 33
     }
    ],
-   "filedThisCongress": 161,
+   "filedThisCongress": 163,
    "becameLaw": 0,
    "laws": [],
-   "totalOnRecord": 514,
+   "totalOnRecord": 516,
    "congressesServed": 5,
    "topTopics": [
     {
      "label": "Education",
-     "count": 29
+     "count": 30
     },
     {
      "label": "Health",
-     "count": 25
+     "count": 26
     },
     {
      "label": "Labor and Employment",
@@ -26487,7 +26744,7 @@
    "congresses": [
     {
      "congress": 20,
-     "bills": 145
+     "bills": 146
     },
     {
      "congress": 19,
@@ -26498,10 +26755,10 @@
      "bills": 26
     }
    ],
-   "filedThisCongress": 145,
+   "filedThisCongress": 146,
    "becameLaw": 0,
    "laws": [],
-   "totalOnRecord": 261,
+   "totalOnRecord": 262,
    "congressesServed": 3,
    "topTopics": [
     {
@@ -26606,16 +26863,16 @@
    "coAuthors": [],
    "committees": [
     {
-     "name": "RULES",
-     "count": 14
-    },
-    {
      "name": "JUSTICE",
-     "count": 10
+     "count": 24
     },
     {
      "name": "WOMEN AND GENDER EQUALITY",
      "count": 6
+    },
+    {
+     "name": "HEALTH",
+     "count": 5
     }
    ]
   },
@@ -26635,8 +26892,13 @@
     }
    ],
    "filedThisCongress": 30,
-   "becameLaw": 1,
+   "becameLaw": 2,
    "laws": [
+    {
+     "number": "HB10971",
+     "ra": "12326",
+     "title": "AN ACT FIXING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN TO FIVE (5) YEARS, AMENDING REPUBLIC ACT NO. 12232 OR “AN ACT SETTING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN, AND FOR OTHER PURPOSES”"
+    },
     {
      "number": "HB04058",
      "ra": "12314",
@@ -26738,12 +27000,12 @@
    "coAuthors": [],
    "committees": [
     {
-     "name": "BASIC EDUCATION AND CULTURE",
-     "count": 18
+     "name": "JUSTICE",
+     "count": 19
     },
     {
-     "name": "RULES",
-     "count": 17
+     "name": "BASIC EDUCATION AND CULTURE",
+     "count": 18
     },
     {
      "name": "HIGHER AND TECHNICAL EDUCATION",
@@ -26871,14 +27133,14 @@
      "title": "AN ACT ALLOWING THE DEPARTMENT OF EDUCATION THE FLEXIBILITY TO DETERMINE THE PEDAGOGICAL APPROACHES TO BE IMPLEMENTED IN THE BASIC EDUCATION CURRICULUM, AMENDING FOR THE PURPOSE SECTION 5 OF REPUBLIC ACT NO. 10533, OR THE \"ENHANCED BASIC EDUCATION ACT OF 2013\""
     },
     {
-     "number": "HB04745",
-     "ra": "12321",
-     "title": "AN ACT ESTABLISHING PUBLIC BASIC EDUCATION SCHOOLS IN GEOGRAPHICALLY ISOLATED AND DISADVANTAGED AND CONFLICT-AFFECTED AREAS, PROVIDING ACCESS ROADS LEADING TO LAST MILE SCHOOLS, AND APPROPRIATING FUNDS THEREFOR"
-    },
-    {
      "number": "HB04058",
      "ra": "12314",
      "title": "AN ACT APPROPRIATING FUNDS FOR THE OPERATION OF THE GOVERNMENT OF THE REPUBLIC OF THE PHILIPPINES FROM JANUARY ONE TO DECEMBER THIRTY ONE, TWO THOUSAND AND TWENTY SIX"
+    },
+    {
+     "number": "HB04745",
+     "ra": "12321",
+     "title": "AN ACT ESTABLISHING PUBLIC BASIC EDUCATION SCHOOLS IN GEOGRAPHICALLY ISOLATED AND DISADVANTAGED AND CONFLICT-AFFECTED AREAS, PROVIDING ACCESS ROADS LEADING TO LAST MILE SCHOOLS, AND APPROPRIATING FUNDS THEREFOR"
     }
    ],
    "totalOnRecord": 535,
@@ -26912,12 +27174,12 @@
      "count": 44
     },
     {
-     "name": "HEALTH",
+     "name": "JUSTICE",
      "count": 27
     },
     {
-     "name": "BASIC EDUCATION AND CULTURE",
-     "count": 19
+     "name": "HEALTH",
+     "count": 27
     }
    ]
   },
@@ -27129,10 +27391,10 @@
    "congresses": [
     {
      "congress": 20,
-     "bills": 105
+     "bills": 106
     }
    ],
-   "filedThisCongress": 105,
+   "filedThisCongress": 106,
    "becameLaw": 3,
    "laws": [
     {
@@ -27141,17 +27403,17 @@
      "title": "AN ACT EXTENDING THE DURATION OF THE SECOND CONGRESSIONAL COMMISSION ON EDUCATION, AMENDING FOR THE PURPOSE REPUBLIC ACT NO. 11899, OTHERWISE KNOWN AS THE “SECOND CONGRESSIONAL COMMISSION ON EDUCATION (EDCOM II) ACT”"
     },
     {
-     "number": "HB04745",
-     "ra": "12321",
-     "title": "AN ACT ESTABLISHING PUBLIC BASIC EDUCATION SCHOOLS IN GEOGRAPHICALLY ISOLATED AND DISADVANTAGED AND CONFLICT-AFFECTED AREAS, PROVIDING ACCESS ROADS LEADING TO LAST MILE SCHOOLS, AND APPROPRIATING FUNDS THEREFOR"
-    },
-    {
      "number": "HB04058",
      "ra": "12314",
      "title": "AN ACT APPROPRIATING FUNDS FOR THE OPERATION OF THE GOVERNMENT OF THE REPUBLIC OF THE PHILIPPINES FROM JANUARY ONE TO DECEMBER THIRTY ONE, TWO THOUSAND AND TWENTY SIX"
+    },
+    {
+     "number": "HB04745",
+     "ra": "12321",
+     "title": "AN ACT ESTABLISHING PUBLIC BASIC EDUCATION SCHOOLS IN GEOGRAPHICALLY ISOLATED AND DISADVANTAGED AND CONFLICT-AFFECTED AREAS, PROVIDING ACCESS ROADS LEADING TO LAST MILE SCHOOLS, AND APPROPRIATING FUNDS THEREFOR"
     }
    ],
-   "totalOnRecord": 105,
+   "totalOnRecord": 106,
    "congressesServed": 1,
    "topTopics": [
     {
@@ -27164,7 +27426,7 @@
     },
     {
      "label": "Health",
-     "count": 6
+     "count": 7
     },
     {
      "label": "Social Welfare",
@@ -27178,16 +27440,16 @@
    "coAuthors": [],
    "committees": [
     {
-     "name": "RULES",
-     "count": 31
+     "name": "JUSTICE",
+     "count": 39
     },
     {
      "name": "HIGHER AND TECHNICAL EDUCATION",
      "count": 24
     },
     {
-     "name": "JUSTICE",
-     "count": 9
+     "name": "BASIC EDUCATION AND CULTURE",
+     "count": 6
     }
    ]
   },
@@ -27203,10 +27465,10 @@
    "congresses": [
     {
      "congress": 20,
-     "bills": 104
+     "bills": 107
     }
    ],
-   "filedThisCongress": 104,
+   "filedThisCongress": 107,
    "becameLaw": 2,
    "laws": [
     {
@@ -27220,7 +27482,7 @@
      "title": "AN ACT APPROPRIATING FUNDS FOR THE OPERATION OF THE GOVERNMENT OF THE REPUBLIC OF THE PHILIPPINES FROM JANUARY ONE TO DECEMBER THIRTY ONE, TWO THOUSAND AND TWENTY SIX"
     }
    ],
-   "totalOnRecord": 104,
+   "totalOnRecord": 107,
    "congressesServed": 1,
    "topTopics": [
     {
@@ -27236,11 +27498,11 @@
      "count": 8
     },
     {
-     "label": "Local Government",
+     "label": "Transportation",
      "count": 3
     },
     {
-     "label": "Culture, Arts and Heritage",
+     "label": "Local Government",
      "count": 3
     }
    ],
@@ -27334,7 +27596,7 @@
      "count": 5
     },
     {
-     "name": "ENERGY",
+     "name": "JUSTICE",
      "count": 2
     }
    ]
@@ -27351,10 +27613,10 @@
    "congresses": [
     {
      "congress": 20,
-     "bills": 53
+     "bills": 54
     }
    ],
-   "filedThisCongress": 53,
+   "filedThisCongress": 54,
    "becameLaw": 3,
    "laws": [
     {
@@ -27363,17 +27625,17 @@
      "title": "AN ACT EXPANDING THE COVERAGE OF THE TERTIARY EDUCATION SUBSIDY, AMENDING FOR THE PURPOSE REPUBLIC ACT NO. 10931, OTHERWISE KNOWN AS THE “UNIVERSAL ACCESS TO QUALITY TERTIARY EDUCATION ACT”, AND APPROPRIATING FUNDS THEREFOR"
     },
     {
-     "number": "HB04745",
-     "ra": "12321",
-     "title": "AN ACT ESTABLISHING PUBLIC BASIC EDUCATION SCHOOLS IN GEOGRAPHICALLY ISOLATED AND DISADVANTAGED AND CONFLICT-AFFECTED AREAS, PROVIDING ACCESS ROADS LEADING TO LAST MILE SCHOOLS, AND APPROPRIATING FUNDS THEREFOR"
-    },
-    {
      "number": "HB04058",
      "ra": "12314",
      "title": "AN ACT APPROPRIATING FUNDS FOR THE OPERATION OF THE GOVERNMENT OF THE REPUBLIC OF THE PHILIPPINES FROM JANUARY ONE TO DECEMBER THIRTY ONE, TWO THOUSAND AND TWENTY SIX"
+    },
+    {
+     "number": "HB04745",
+     "ra": "12321",
+     "title": "AN ACT ESTABLISHING PUBLIC BASIC EDUCATION SCHOOLS IN GEOGRAPHICALLY ISOLATED AND DISADVANTAGED AND CONFLICT-AFFECTED AREAS, PROVIDING ACCESS ROADS LEADING TO LAST MILE SCHOOLS, AND APPROPRIATING FUNDS THEREFOR"
     }
    ],
-   "totalOnRecord": 53,
+   "totalOnRecord": 54,
    "congressesServed": 1,
    "topTopics": [
     {
@@ -27483,11 +27745,11 @@
      "count": 8
     },
     {
-     "name": "AGRICULTURE AND FOOD",
+     "name": "JUSTICE",
      "count": 4
     },
     {
-     "name": "INFORMATION AND COMMUNICATIONS TECHNOLOGY",
+     "name": "AGRICULTURE AND FOOD",
      "count": 4
     }
    ]
@@ -27599,8 +27861,14 @@
     }
    ],
    "filedThisCongress": 64,
-   "becameLaw": 0,
-   "laws": [],
+   "becameLaw": 1,
+   "laws": [
+    {
+     "number": "HB10971",
+     "ra": "12326",
+     "title": "AN ACT FIXING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN TO FIVE (5) YEARS, AMENDING REPUBLIC ACT NO. 12232 OR “AN ACT SETTING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN, AND FOR OTHER PURPOSES”"
+    }
+   ],
    "totalOnRecord": 143,
    "congressesServed": 2,
    "topTopics": [
@@ -27654,15 +27922,15 @@
    ],
    "committees": [
     {
+     "name": "JUSTICE",
+     "count": 13
+    },
+    {
      "name": "PERSONS WITH DISABILITIES",
      "count": 10
     },
     {
      "name": "WOMEN AND GENDER EQUALITY",
-     "count": 7
-    },
-    {
-     "name": "JUSTICE",
      "count": 7
     }
    ]
@@ -27751,14 +28019,14 @@
    "committees": [
     {
      "name": "HEALTH AND DEMOGRAPHY",
-     "count": 8
-    },
-    {
-     "name": "RULES",
-     "count": 5
+     "count": 9
     },
     {
      "name": "JUSTICE AND HUMAN RIGHTS",
+     "count": 5
+    },
+    {
+     "name": "PUBLIC SERVICES",
      "count": 5
     }
    ]
@@ -27845,16 +28113,16 @@
    ],
    "committees": [
     {
-     "name": "RULES",
-     "count": 19
-    },
-    {
      "name": "JUSTICE",
-     "count": 15
+     "count": 32
     },
     {
      "name": "BASIC EDUCATION AND CULTURE",
      "count": 15
+    },
+    {
+     "name": "HEALTH",
+     "count": 11
     }
    ]
   }
