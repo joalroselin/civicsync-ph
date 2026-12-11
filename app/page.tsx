@@ -12,7 +12,6 @@ import { WatchlistPreview } from "./components/WatchlistPreview";
 import { BillListSkeleton } from "./components/Skeleton";
 import { LiveDataUnavailable } from "./components/LiveDataUnavailable";
 import { Logo } from "./components/Logo";
-import { Dismissible } from "./components/Dismissible";
 import { RssLink } from "./components/RssLink";
 import { StartHere } from "./components/StartHere";
 
@@ -51,9 +50,7 @@ export default async function Home() {
         </div>
       </header>
 
-      <Dismissible storageKey="civicsync:start-dismissed" label="Start here">
-        <StartHere />
-      </Dismissible>
+      <StartHere />
 
       <section aria-labelledby="recent-heading" className="border-t border-gray-200 pt-8">
         <div className="mb-4 flex flex-wrap items-baseline justify-between gap-x-6 gap-y-2">

@@ -104,6 +104,40 @@ html.dark {
   }
 }
 
+.primer-slide {
+  animation: primer-arrive 180ms ease-out;
+}
+@keyframes primer-arrive {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .primer-slide { animation: none; }
+}
+@media (max-height: 740px) and (max-width: 639px) {
+  .civic-primer-page { padding: 12px 16px; }
+  .civic-primer-page > header { margin-bottom: 8px; }
+  .primer-progress { margin-bottom: 12px; }
+  .primer-mobile-outline { margin-bottom: 12px; }
+  .primer-mobile-outline > summary { min-height: 44px; padding-block: 10px; }
+  .primer-slide { padding: 16px; }
+  .primer-slide h2 { font-size: 24px; line-height: 1.2; }
+  .primer-copy { margin-top: 12px; font-size: 15px; line-height: 1.5; }
+  .primer-scene { margin-top: 16px; padding: 16px; }
+  .primer-scene blockquote { font-size: 18px; line-height: 1.5; }
+  .primer-scene svg { height: 64px; }
+  .primer-questions { margin-top: 16px; }
+  .primer-questions button { min-height: 48px; padding: 10px 12px; font-size: 14px; }
+  .primer-questions [role="status"] p { font-size: 14px; line-height: 1.5; }
+  .site-infographic { margin-top: 16px; }
+  .site-infographic > ol { gap: 12px; }
+  .site-infographic li { padding: 10px; }
+  .site-infographic li > span:last-child { bottom: -12px; height: 12px; }
+  .primer-controls { margin-top: 12px; gap: 8px; }
+  .primer-controls > * { padding-inline: 12px; }
+  .primer-hint { min-height: 40px; padding-block: 8px; }
+}
+
 /* Printing (e.g. a bill page as a class handout): plain, ink-friendly. */
 @media print {
   @page { margin: 16mm; }

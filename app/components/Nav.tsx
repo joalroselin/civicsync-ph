@@ -26,10 +26,11 @@ const tabs = [
 
 /** Secondary pages: a quieter group in the sidebar; inside "More" on phones. */
 const secondary = [
+  { href: "/start-here", label: "Start here", icon: BookIcon },
   { href: "/about", label: "About", icon: InfoIcon },
   { href: "/get-involved", label: "Get involved", icon: HeartIcon },
 ];
-const SECONDARY_PATHS = ["/about", "/get-involved", "/press"];
+const SECONDARY_PATHS = [...secondary.map(({ href }) => href), "/press"];
 
 /** One compact line: privacy promise + credit (the AI note lives only here). */
 function FooterLine({ className = "" }: { className?: string }) {
@@ -243,6 +244,15 @@ export function SideNav({ socialLinks = [] }: { socialLinks?: SocialLink[] }) {
         <FooterLine />
       </div>
     </aside>
+  );
+}
+
+function BookIcon({ active, small }: { active: boolean; small?: boolean }) {
+  const s = small ? 18 : 24;
+  return (
+    <svg width={s} height={s} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={active ? 2.2 : 1.8} strokeLinecap="round" strokeLinejoin="round" aria-hidden>
+      <path d="M12 6c-3-2-6-2-9-1v14c3-1 6-1 9 1 3-2 6-2 9-1V5c-3-1-6-1-9 1Zm0 0v14" />
+    </svg>
   );
 }
 

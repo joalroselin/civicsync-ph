@@ -2,8 +2,7 @@ import type { Metadata, Viewport } from "next";
 import { Inter, Space_Grotesk } from "next/font/google";
 import "./globals.css";
 import { WatchlistProvider } from "./components/WatchlistProvider";
-import { BottomNav, SideNav } from "./components/Nav";
-import { PwaSupport } from "./components/PwaSupport";
+import { SiteFrame } from "./components/SiteFrame";
 import { SearchNavigationProvider } from "./components/SearchNavigation";
 import { AnnouncementBanner } from "./components/AnnouncementBanner";
 import { getSiteSettings } from "@/lib/content";
@@ -64,19 +63,10 @@ export default async function RootLayout({ children }: { children: React.ReactNo
         </a>
         <WatchlistProvider>
           <SearchNavigationProvider>
-            <div className="md:flex">
-              <SideNav socialLinks={socialLinks} />
-              <div className="min-w-0 flex-1">
-                <AnnouncementBanner />
-                {/* Phone: narrow column above the tab bar. Tablet/desktop: wider, no tab bar. */}
-                <div id="content" tabIndex={-1} className="mx-auto min-h-screen max-w-md outline-none pb-[calc(80px+env(safe-area-inset-bottom))] md:max-w-3xl md:px-4 md:pb-12 lg:max-w-6xl lg:px-8">
-                  {children}
-                </div>
-              </div>
-            </div>
-            <BottomNav socialLinks={socialLinks} />
+            <SiteFrame socialLinks={socialLinks} announcement={<AnnouncementBanner />}>
+              {children}
+            </SiteFrame>
           </SearchNavigationProvider>
-          <PwaSupport />
           <KeyboardShortcuts />
         </WatchlistProvider>
         {/* Cookieless, aggregate page-view counts; no personal data or cross-site tracking. */}

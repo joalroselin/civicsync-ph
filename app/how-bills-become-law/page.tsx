@@ -59,6 +59,9 @@ export default function HowBillsBecomeLawPage() {
         </section>
 
         <div className="mt-8 flex flex-wrap gap-3">
+          <Link href="/start-here" className="rounded-xl bg-surface px-4 py-3 text-sm font-semibold text-navy-ink ring-1 ring-gray-200 hover:ring-navy-ink/40">
+            More government basics
+          </Link>
           <Link href="/receipts" className="rounded-lg bg-crimson px-4 py-3 text-sm font-semibold text-white hover:bg-red-900">
             Look up a bill
           </Link>
