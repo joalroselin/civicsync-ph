@@ -8,7 +8,7 @@ const temporary: string[] = [];
 afterEach(() => temporary.splice(0).forEach((dir) => rmSync(dir, { recursive: true, force: true })));
 
 /** Run the real standalone job in an isolated checkout, with HTTP failures at the source boundary. */
-function runNightly(mode: "outage" | "count-failure" | "incomplete" | "empty-authors") {
+function runNightly(mode: "outage" | "count-failure" | "incomplete" | "empty-authors" | "recoverable-page") {
   const dir = mkdtempSync(join(tmpdir(), "civicsync-nightly-"));
   temporary.push(dir);
   for (const folder of ["scripts", "lib", "data/status", "data/search"]) mkdirSync(join(dir, folder), { recursive: true });
@@ -28,6 +28,7 @@ function runNightly(mode: "outage" | "count-failure" | "incomplete" | "empty-aut
     import { appendFileSync } from 'node:fs';
     const mode = ${JSON.stringify(mode)};
     const timer = globalThis.setTimeout;
+    let pageTwoAttempts = 0;
     globalThis.setTimeout = (fn, ms, ...args) => timer(fn, 0, ...args);
     globalThis.fetch = async (input) => {
       const url = new URL(input);
@@ -47,6 +48,7 @@ function runNightly(mode: "outage" | "count-failure" | "incomplete" | "empty-aut
       ] });
       if (url.pathname.endsWith('/measures')) {
         const page = Number(url.searchParams.get('page'));
+        if (page === 2 && mode === 'recoverable-page' && ++pageTwoAttempts <= 4) return json({}, 503);
         if (page === 2 && mode === 'incomplete') return json({}, 503);
         return json({ meta: { total: mode === 'incomplete' ? 100 : 2, perPage: 1 }, items: [{
           number: 'HB' + String(page).padStart(5, '0'), chamber: 'house', title: 'Test proposal',
@@ -87,6 +89,15 @@ describe("nightly data during upstream failures", () => {
     expect(result.status, result.stderr).toBe(0);
     expect(read("data/lawmakers.json").members.find((m: any) => m.id === "brian-id").congresses)
       .toEqual([{ congress: 20, bills: 7 }, { congress: 19, bills: 42 }]);
+  });
+
+  it("recovers a page that stays down through the initial retries, then returns after the scan", () => {
+    const { result, read } = runNightly("recoverable-page");
+    expect(result.status, result.stderr).toBe(0);
+    expect(result.stdout).toContain("Retrying 1 failed bill pages one at a time");
+    expect(result.stdout).toContain("Recovered bill page 2");
+    expect(read("data/status/latest.json").count).toBe(2);
+    expect(read("data/search/bills-20.json").bills).toHaveLength(2);
   });
 
   it.each(["incomplete", "empty-authors"] as const)("leaves every saved file untouched for %s source data", (mode) => {

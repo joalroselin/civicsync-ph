@@ -8,6 +8,8 @@ If Open Congress is unavailable, the job still refreshes current bills from
 BatasWatch and keeps saved lawmaker IDs and earlier-congress counts. New
 members may have no Open Congress ID until that source recovers. An empty
 author list or an incomplete bill scan fails before replacing saved files.
+Failed bill pages get a second, slower pass after the main scan; a transient
+outage can recover without discarding all the pages that were already read.
 
 | File | What it is |
 |---|---|

@@ -114,17 +114,36 @@ const first = await get(`${BW}/measures?sort=latest&page=1`);
 const pages = Math.ceil(first.meta.total / first.meta.perPage);
 const measures: any[] = [...first.items];
 const failedPages: number[] = [];
+async function billPage(page: number, tries = 4): Promise<any[]> {
+  const j = await get(`${BW}/measures?sort=latest&page=${page}`, tries);
+  if (!Array.isArray(j.items) || !j.items.length) throw new Error(`Empty bill page ${page}`);
+  return j.items;
+}
 const rest = await pool(
   Array.from({ length: pages - 1 }, (_, i) => i + 2),
-  (p) => get(`${BW}/measures?sort=latest&page=${p}`).then((j) => {
-    if (!Array.isArray(j.items) || !j.items.length) throw new Error(`Empty bill page ${p}`);
-    return j.items as any[];
-  }).catch(() => {
+  (p) => billPage(p).catch((err) => {
     failedPages.push(p);
+    log(`WARNING: Bill page ${p} failed; will retry after the scan. ${err}`);
     return [] as any[];
   })
 );
 for (const r of rest) measures.push(...r);
+// Brief source outages can outlast the normal retries. Revisit only those
+// pages, one at a time, after the main scan has given the source time to recover.
+if (failedPages.length) {
+  const retryPages = failedPages.splice(0).sort((a, b) => a - b);
+  log(`Retrying ${retryPages.length} failed bill pages one at a time…`);
+  for (const page of retryPages) {
+    await new Promise((resolve) => setTimeout(resolve, 1000));
+    try {
+      measures.push(...await billPage(page, 2));
+      log(`Recovered bill page ${page}`);
+    } catch (err) {
+      failedPages.push(page);
+      log(`WARNING: Bill page ${page} still unavailable. ${err}`);
+    }
+  }
+}
 log(`${measures.length} bills read of ${first.meta.total}`);
 // A failed page must not replace saved totals, even if it is under 3% of the scan.
 // Allow a small count difference for bills added/removed while pagination runs.
