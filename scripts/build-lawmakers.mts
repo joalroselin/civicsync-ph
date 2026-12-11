@@ -9,7 +9,7 @@
  * so a nightly GitHub Action runs it and commits the file. Polite to the
  * sources: a few requests at a time, with retries.
  */
-import { mkdirSync, writeFileSync } from "node:fs";
+import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { matchByName } from "../lib/authorMatch.ts";
 
 const BW = "https://bills.juris.ph/api";
@@ -53,18 +53,40 @@ const displayName = (c: string) => {
 };
 const norm = (s: string) => s.toUpperCase().replace(/\s+/g, " ").trim();
 const log = (...a: unknown[]) => console.log(new Date().toISOString().slice(11, 19), ...a);
+const savedFile = new URL("../data/lawmakers.json", import.meta.url);
+const savedMembers: any[] = existsSync(savedFile) ? JSON.parse(readFileSync(savedFile, "utf8")).members : [];
+
+/** Official profile URLs survive differences between source names (e.g. Poe/Llamanzares). */
+function savedMember(a: any): any | null {
+  const candidates = savedMembers.filter((m) => m.chamber === a.chamber);
+  const byProfile = a.officialProfileUrl && candidates.find((m) => m.officialProfileUrl === a.officialProfileUrl);
+  if (byProfile) return byProfile;
+  return matchByName(a.canonicalName, candidates.map((m) => ({
+    ...m,
+    first_name: m.name.endsWith(` ${m.lastName}`) ? m.name.slice(0, -m.lastName.length).trim() : m.name,
+    last_name: m.lastName,
+  })));
+}
 
 // 1. Current members from BatasWatch (codes, counts, portraits)
 log("BatasWatch authors…");
 const authors: any[] = (await get(`${BW}/authors?congress=20&limit=500`)).items;
+if (!Array.isArray(authors) || !authors.length) throw new Error("No BatasWatch authors; keeping the previous data.");
 
 // 2. Open Congress people in the 20th Congress (IDs + House member codes)
 log("Open Congress people…");
 const ocPeople: any[] = [];
-for (let offset = 0; ; offset += 100) {
-  const j = await get(`${OC}/people?congress=20&limit=100&offset=${offset}`);
-  ocPeople.push(...j.data);
-  if (!j.pagination?.has_more) break;
+let ocAvailable = true;
+try {
+  for (let offset = 0; ; offset += 100) {
+    const j = await get(`${OC}/people?congress=20&limit=100&offset=${offset}`);
+    if (!Array.isArray(j.data) || !j.data.length) throw new Error("Empty Open Congress people response");
+    ocPeople.push(...j.data);
+    if (!j.pagination?.has_more) break;
+  }
+} catch (err) {
+  ocAvailable = false;
+  log(`WARNING: Open Congress unavailable; preserving saved IDs and earlier-congress counts. ${err}`);
 }
 const byHouseKey = new Map<string, any>();
 for (const p of ocPeople) for (const k of p.congress_website_author_keys ?? []) byHouseKey.set(k, p);
@@ -73,6 +95,7 @@ for (const p of ocPeople) for (const k of p.congress_website_author_keys ?? []) 
  * some members aren't tagged with the 20th Congress there yet.
  */
 async function findPerson(a: any): Promise<any | null> {
+  if (!ocAvailable) return null;
   if (a.chamber === "house" && a.officialMemberId && byHouseKey.has(a.officialMemberId)) return byHouseKey.get(a.officialMemberId);
   const local = matchByName(a.canonicalName, ocPeople);
   if (local) return local;
@@ -90,12 +113,24 @@ log("Scanning 20th Congress bills…");
 const first = await get(`${BW}/measures?sort=latest&page=1`);
 const pages = Math.ceil(first.meta.total / first.meta.perPage);
 const measures: any[] = [...first.items];
+const failedPages: number[] = [];
 const rest = await pool(
   Array.from({ length: pages - 1 }, (_, i) => i + 2),
-  (p) => get(`${BW}/measures?sort=latest&page=${p}`).then((j) => j.items as any[]).catch(() => [] as any[])
+  (p) => get(`${BW}/measures?sort=latest&page=${p}`).then((j) => {
+    if (!Array.isArray(j.items) || !j.items.length) throw new Error(`Empty bill page ${p}`);
+    return j.items as any[];
+  }).catch(() => {
+    failedPages.push(p);
+    return [] as any[];
+  })
 );
 for (const r of rest) measures.push(...r);
 log(`${measures.length} bills read of ${first.meta.total}`);
+// A failed page must not replace saved totals, even if it is under 3% of the scan.
+// Allow a small count difference for bills added/removed while pagination runs.
+if (failedPages.length || !Number.isFinite(first.meta.total) || first.meta.total <= 0 || measures.length < first.meta.total * 0.97) {
+  throw new Error(`Bill scan incomplete${failedPages.length ? ` (failed pages: ${failedPages.join(", ")})` : ""}; keeping all previous data.`);
+}
 
 const lawsByName = new Map<string, { number: string; ra: string | null; title: string }[]>();
 // Co-authors (bills with up to 10 authors, so big group bills don't drown out
@@ -133,19 +168,20 @@ for (const m of measures) {
 log("Per-congress counts…");
 const rows = await pool(authors, async (a) => {
   const oc = await findPerson(a);
+  const saved = (oc && savedMembers.find((m) => m.id === oc.id)) || savedMember(a);
   // Not in Open Congress yet (newer members): keep them, current Congress only.
   const person = oc ? (await get(`${OC}/people/${oc.id}?include_congresses=true`).catch(() => null))?.data : null;
   // Always include the 20th Congress: they're a current member even if the record lags.
-  const served: number[] = [...new Set<number>([20, ...(person?.congresses_served ?? []).map((c: any) => c.congress_number)])].sort((x, y) => y - x);
+  const served: number[] = [...new Set<number>([20, ...(person?.congresses_served ?? []).map((c: any) => c.congress_number), ...(saved?.congresses ?? []).map((c: any) => c.congress)])].sort((x, y) => y - x);
   const congresses = await Promise.all(
     served.map(async (c) => ({
       congress: c,
       bills:
         c === 20
           ? (a.billCount as number)
-          : oc
-            ? ((await get(`${OC}/people/${oc.id}/documents?congress=${c}&limit=1`).catch(() => null))?.pagination?.total ?? null)
-            : null,
+          : (oc
+            ? (await get(`${OC}/people/${oc.id}/documents?congress=${c}&limit=1`).catch(() => null))?.pagination?.total
+            : null) ?? saved?.congresses.find((entry: any) => entry.congress === c)?.bills ?? null,
     }))
   );
   const key = norm(a.canonicalName);
@@ -154,9 +190,9 @@ const rows = await pool(authors, async (a) => {
   const totalOnRecord = congresses.reduce((s, c) => s + (c.bills ?? 0), 0);
   const top = (m: Map<string, number> | undefined, n: number) => [...(m ?? new Map()).entries()].sort((x, y) => y[1] - x[1]).slice(0, n);
   return {
-    id: oc?.id ?? null,
-    name: oc ? [oc.first_name, oc.last_name].filter(Boolean).join(" ") : displayName(a.canonicalName),
-    lastName: oc?.last_name ?? a.canonicalName.split(",")[0].trim(),
+    id: oc?.id ?? saved?.id ?? null,
+    name: oc ? [oc.first_name, oc.last_name].filter(Boolean).join(" ") : saved?.name ?? displayName(a.canonicalName),
+    lastName: oc?.last_name ?? saved?.lastName ?? a.canonicalName.split(",")[0].trim(),
     chamber: a.chamber as "senate" | "house",
     position: a.position ?? (a.chamber === "senate" ? "Senator" : "Representative"),
     representation: a.representation ?? null,
