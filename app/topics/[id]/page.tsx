@@ -9,9 +9,11 @@ import { PageHeader } from "../../components/PageHeader";
 import { LiveDataUnavailable } from "../../components/LiveDataUnavailable";
 import { RssLink } from "../../components/RssLink";
 
-async function loadTopic(id: string): Promise<PolicyArea | null> {
-  const topics = await listPolicyAreas().catch(() => []);
-  return topics.find((t) => t.id === id) ?? null;
+/** null means the source is down; undefined means a confirmed unknown topic. */
+async function loadTopic(id: string): Promise<PolicyArea | null | undefined> {
+  const topics = await listPolicyAreas().catch(() => null);
+  if (!topics) return null;
+  return topics.find((t) => t.id === id);
 }
 
 export async function generateMetadata(props: { params: Promise<{ id: string }> }): Promise<Metadata> {
@@ -27,6 +29,12 @@ export async function generateMetadata(props: { params: Promise<{ id: string }> 
 export default async function TopicPage(props: { params: Promise<{ id: string }>; searchParams: Promise<{ chamber?: string }> }) {
   const [{ id }, sp] = await Promise.all([props.params, props.searchParams]);
   const topic = await loadTopic(id);
+  if (topic === null) return (
+    <main className="px-5 pb-12 md:pt-4">
+      <PageHeader title="Topics" back="/topics" />
+      <LiveDataUnavailable what="This topic" />
+    </main>
+  );
   if (!topic) notFound();
   const chamber = sp.chamber === "senate" || sp.chamber === "house" ? sp.chamber : undefined;
 
