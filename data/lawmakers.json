@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T10:00:53.590Z",
+ "generatedAt": "2026-12-13T07:49:44.840Z",
  "congress": 20,
  "billsScanned": 14146,
  "members": [
@@ -123,11 +123,11 @@
      "count": 7
     },
     {
-     "label": "Public Order and Safety",
+     "label": "Education",
      "count": 6
     },
     {
-     "label": "Education",
+     "label": "Public Order and Safety",
      "count": 6
     },
     {
@@ -200,6 +200,11 @@
    "becameLaw": 5,
    "laws": [
     {
+     "number": "HB10971",
+     "ra": "12326",
+     "title": "AN ACT FIXING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN TO FIVE (5) YEARS, AMENDING REPUBLIC ACT NO. 12232 OR “AN ACT SETTING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN, AND FOR OTHER PURPOSES”"
+    },
+    {
      "number": "HB08476",
      "ra": "12325",
      "title": "AN ACT EXPANDING THE COVERAGE OF THE TERTIARY EDUCATION SUBSIDY, AMENDING FOR THE PURPOSE REPUBLIC ACT NO. 10931, OTHERWISE KNOWN AS THE “UNIVERSAL ACCESS TO QUALITY TERTIARY EDUCATION ACT”, AND APPROPRIATING FUNDS THEREFOR"
@@ -218,11 +223,6 @@
      "number": "HB04745",
      "ra": "12321",
      "title": "AN ACT ESTABLISHING PUBLIC BASIC EDUCATION SCHOOLS IN GEOGRAPHICALLY ISOLATED AND DISADVANTAGED AND CONFLICT-AFFECTED AREAS, PROVIDING ACCESS ROADS LEADING TO LAST MILE SCHOOLS, AND APPROPRIATING FUNDS THEREFOR"
-    },
-    {
-     "number": "HB10971",
-     "ra": "12326",
-     "title": "AN ACT FIXING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN TO FIVE (5) YEARS, AMENDING REPUBLIC ACT NO. 12232 OR “AN ACT SETTING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN, AND FOR OTHER PURPOSES”"
     }
    ],
    "totalOnRecord": 789,
@@ -341,11 +341,11 @@
      "count": 1
     },
     {
-     "label": "Health",
+     "label": "Human Rights",
      "count": 1
     },
     {
-     "label": "Human Rights",
+     "label": "Health",
      "count": 1
     }
    ],
@@ -667,11 +667,11 @@
      "count": 2
     },
     {
-     "label": "Public Works and Infrastructure",
+     "label": "Health",
      "count": 2
     },
     {
-     "label": "Health",
+     "label": "Public Works and Infrastructure",
      "count": 2
     },
     {
@@ -734,14 +734,14 @@
    "becameLaw": 2,
    "laws": [
     {
-     "number": "HB08476",
-     "ra": "12325",
-     "title": "AN ACT EXPANDING THE COVERAGE OF THE TERTIARY EDUCATION SUBSIDY, AMENDING FOR THE PURPOSE REPUBLIC ACT NO. 10931, OTHERWISE KNOWN AS THE “UNIVERSAL ACCESS TO QUALITY TERTIARY EDUCATION ACT”, AND APPROPRIATING FUNDS THEREFOR"
-    },
-    {
      "number": "HB10971",
      "ra": "12326",
      "title": "AN ACT FIXING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN TO FIVE (5) YEARS, AMENDING REPUBLIC ACT NO. 12232 OR “AN ACT SETTING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN, AND FOR OTHER PURPOSES”"
+    },
+    {
+     "number": "HB08476",
+     "ra": "12325",
+     "title": "AN ACT EXPANDING THE COVERAGE OF THE TERTIARY EDUCATION SUBSIDY, AMENDING FOR THE PURPOSE REPUBLIC ACT NO. 10931, OTHERWISE KNOWN AS THE “UNIVERSAL ACCESS TO QUALITY TERTIARY EDUCATION ACT”, AND APPROPRIATING FUNDS THEREFOR"
     }
    ],
    "totalOnRecord": 73,
@@ -803,14 +803,14 @@
    "becameLaw": 2,
    "laws": [
     {
-     "number": "HB08476",
-     "ra": "12325",
-     "title": "AN ACT EXPANDING THE COVERAGE OF THE TERTIARY EDUCATION SUBSIDY, AMENDING FOR THE PURPOSE REPUBLIC ACT NO. 10931, OTHERWISE KNOWN AS THE “UNIVERSAL ACCESS TO QUALITY TERTIARY EDUCATION ACT”, AND APPROPRIATING FUNDS THEREFOR"
-    },
-    {
      "number": "HB10971",
      "ra": "12326",
      "title": "AN ACT FIXING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN TO FIVE (5) YEARS, AMENDING REPUBLIC ACT NO. 12232 OR “AN ACT SETTING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN, AND FOR OTHER PURPOSES”"
+    },
+    {
+     "number": "HB08476",
+     "ra": "12325",
+     "title": "AN ACT EXPANDING THE COVERAGE OF THE TERTIARY EDUCATION SUBSIDY, AMENDING FOR THE PURPOSE REPUBLIC ACT NO. 10931, OTHERWISE KNOWN AS THE “UNIVERSAL ACCESS TO QUALITY TERTIARY EDUCATION ACT”, AND APPROPRIATING FUNDS THEREFOR"
     }
    ],
    "totalOnRecord": 112,
@@ -883,6 +883,11 @@
    "becameLaw": 5,
    "laws": [
     {
+     "number": "HB10971",
+     "ra": "12326",
+     "title": "AN ACT FIXING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN TO FIVE (5) YEARS, AMENDING REPUBLIC ACT NO. 12232 OR “AN ACT SETTING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN, AND FOR OTHER PURPOSES”"
+    },
+    {
      "number": "HB08476",
      "ra": "12325",
      "title": "AN ACT EXPANDING THE COVERAGE OF THE TERTIARY EDUCATION SUBSIDY, AMENDING FOR THE PURPOSE REPUBLIC ACT NO. 10931, OTHERWISE KNOWN AS THE “UNIVERSAL ACCESS TO QUALITY TERTIARY EDUCATION ACT”, AND APPROPRIATING FUNDS THEREFOR"
@@ -901,11 +906,6 @@
      "number": "HB04745",
      "ra": "12321",
      "title": "AN ACT ESTABLISHING PUBLIC BASIC EDUCATION SCHOOLS IN GEOGRAPHICALLY ISOLATED AND DISADVANTAGED AND CONFLICT-AFFECTED AREAS, PROVIDING ACCESS ROADS LEADING TO LAST MILE SCHOOLS, AND APPROPRIATING FUNDS THEREFOR"
-    },
-    {
-     "number": "HB10971",
-     "ra": "12326",
-     "title": "AN ACT FIXING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN TO FIVE (5) YEARS, AMENDING REPUBLIC ACT NO. 12232 OR “AN ACT SETTING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN, AND FOR OTHER PURPOSES”"
     }
    ],
    "totalOnRecord": 132,
@@ -1074,14 +1074,14 @@
    "becameLaw": 2,
    "laws": [
     {
-     "number": "HB04058",
-     "ra": "12314",
-     "title": "AN ACT APPROPRIATING FUNDS FOR THE OPERATION OF THE GOVERNMENT OF THE REPUBLIC OF THE PHILIPPINES FROM JANUARY ONE TO DECEMBER THIRTY ONE, TWO THOUSAND AND TWENTY SIX"
-    },
-    {
      "number": "HB10971",
      "ra": "12326",
      "title": "AN ACT FIXING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN TO FIVE (5) YEARS, AMENDING REPUBLIC ACT NO. 12232 OR “AN ACT SETTING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN, AND FOR OTHER PURPOSES”"
+    },
+    {
+     "number": "HB04058",
+     "ra": "12314",
+     "title": "AN ACT APPROPRIATING FUNDS FOR THE OPERATION OF THE GOVERNMENT OF THE REPUBLIC OF THE PHILIPPINES FROM JANUARY ONE TO DECEMBER THIRTY ONE, TWO THOUSAND AND TWENTY SIX"
     }
    ],
    "totalOnRecord": 286,
@@ -1096,15 +1096,15 @@
      "count": 5
     },
     {
+     "label": "Tourism",
+     "count": 4
+    },
+    {
      "label": "Environment and Natural Resources",
      "count": 4
     },
     {
      "label": "Health",
-     "count": 4
-    },
-    {
-     "label": "Tourism",
      "count": 4
     }
    ],
@@ -1236,6 +1236,10 @@
    "congressesServed": 1,
    "topTopics": [
     {
+     "label": "Appropriations and Public Finance",
+     "count": 1
+    },
+    {
      "label": "Energy",
      "count": 1
     },
@@ -1245,10 +1249,6 @@
     },
     {
      "label": "Local Government",
-     "count": 1
-    },
-    {
-     "label": "Appropriations and Public Finance",
      "count": 1
     }
    ],
@@ -1549,6 +1549,11 @@
    "becameLaw": 4,
    "laws": [
     {
+     "number": "HB10971",
+     "ra": "12326",
+     "title": "AN ACT FIXING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN TO FIVE (5) YEARS, AMENDING REPUBLIC ACT NO. 12232 OR “AN ACT SETTING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN, AND FOR OTHER PURPOSES”"
+    },
+    {
      "number": "HB08476",
      "ra": "12325",
      "title": "AN ACT EXPANDING THE COVERAGE OF THE TERTIARY EDUCATION SUBSIDY, AMENDING FOR THE PURPOSE REPUBLIC ACT NO. 10931, OTHERWISE KNOWN AS THE “UNIVERSAL ACCESS TO QUALITY TERTIARY EDUCATION ACT”, AND APPROPRIATING FUNDS THEREFOR"
@@ -1562,11 +1567,6 @@
      "number": "HB04058",
      "ra": "12314",
      "title": "AN ACT APPROPRIATING FUNDS FOR THE OPERATION OF THE GOVERNMENT OF THE REPUBLIC OF THE PHILIPPINES FROM JANUARY ONE TO DECEMBER THIRTY ONE, TWO THOUSAND AND TWENTY SIX"
-    },
-    {
-     "number": "HB10971",
-     "ra": "12326",
-     "title": "AN ACT FIXING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN TO FIVE (5) YEARS, AMENDING REPUBLIC ACT NO. 12232 OR “AN ACT SETTING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN, AND FOR OTHER PURPOSES”"
     }
    ],
    "totalOnRecord": 203,
@@ -1750,11 +1750,11 @@
    "congressesServed": 2,
    "topTopics": [
     {
-     "label": "Public Works and Infrastructure",
+     "label": "Environment and Natural Resources",
      "count": 3
     },
     {
-     "label": "Environment and Natural Resources",
+     "label": "Public Works and Infrastructure",
      "count": 3
     },
     {
@@ -1882,14 +1882,14 @@
    "becameLaw": 2,
    "laws": [
     {
-     "number": "HB08418",
-     "ra": "12316",
-     "title": "AN ACT AUTHORIZING THE PRESIDENT OF THE PHILIPPINES TO SUSPEND OR REDUCE THE EXCISE TAXES ON PETROLEUM PRODUCTS DURING NATIONAL OR GLOBAL ECONOMIC EMERGENCIES, AMENDING FOR THE PURPOSE THE NATIONAL INTERNAL REVENUE CODE OF 1997, AS AMENDED"
-    },
-    {
      "number": "HB10971",
      "ra": "12326",
      "title": "AN ACT FIXING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN TO FIVE (5) YEARS, AMENDING REPUBLIC ACT NO. 12232 OR “AN ACT SETTING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN, AND FOR OTHER PURPOSES”"
+    },
+    {
+     "number": "HB08418",
+     "ra": "12316",
+     "title": "AN ACT AUTHORIZING THE PRESIDENT OF THE PHILIPPINES TO SUSPEND OR REDUCE THE EXCISE TAXES ON PETROLEUM PRODUCTS DURING NATIONAL OR GLOBAL ECONOMIC EMERGENCIES, AMENDING FOR THE PURPOSE THE NATIONAL INTERNAL REVENUE CODE OF 1997, AS AMENDED"
     }
    ],
    "totalOnRecord": 54,
@@ -1980,15 +1980,15 @@
      "count": 3
     },
     {
-     "label": "Health",
-     "count": 2
-    },
-    {
      "label": "Energy",
      "count": 2
     },
     {
-     "label": "Social Welfare",
+     "label": "Health",
+     "count": 2
+    },
+    {
+     "label": "Appropriations and Public Finance",
      "count": 1
     }
    ],
@@ -2003,7 +2003,7 @@
      "count": 2
     },
     {
-     "name": "OVERSEAS WORKERS AFFAIRS",
+     "name": "APPROPRIATIONS",
      "count": 2
     }
    ]
@@ -2197,7 +2197,7 @@
      "count": 2
     },
     {
-     "label": "Public Works and Infrastructure",
+     "label": "Appropriations and Public Finance",
      "count": 1
     },
     {
@@ -2220,11 +2220,11 @@
      "count": 2
     },
     {
-     "name": "CIVIL SERVICE AND PROFESSIONAL REGULATION",
+     "name": "TOURISM",
      "count": 1
     },
     {
-     "name": "TOURISM",
+     "name": "SUFFRAGE AND ELECTORAL REFORMS",
      "count": 1
     }
    ]
@@ -2278,11 +2278,11 @@
      "count": 8
     },
     {
-     "label": "Public Works and Infrastructure",
+     "label": "Energy",
      "count": 4
     },
     {
-     "label": "Energy",
+     "label": "Public Works and Infrastructure",
      "count": 4
     },
     {
@@ -2384,7 +2384,7 @@
      "count": 6
     },
     {
-     "label": "Energy",
+     "label": "Local Government",
      "count": 4
     }
    ],
@@ -2411,11 +2411,11 @@
      "count": 39
     },
     {
-     "name": "BASIC EDUCATION AND CULTURE",
+     "name": "LOCAL GOVERNMENT",
      "count": 7
     },
     {
-     "name": "LOCAL GOVERNMENT",
+     "name": "BASIC EDUCATION AND CULTURE",
      "count": 7
     }
    ]
@@ -2620,11 +2620,11 @@
      "count": 6
     },
     {
-     "name": "PUBLIC WORKS AND HIGHWAYS",
+     "name": "APPROPRIATIONS",
      "count": 6
     },
     {
-     "name": "APPROPRIATIONS",
+     "name": "PUBLIC WORKS AND HIGHWAYS",
      "count": 6
     }
    ]
@@ -2853,15 +2853,15 @@
      "count": 1
     },
     {
+     "label": "Government Administration",
+     "count": 1
+    },
+    {
      "label": "Taxation",
      "count": 1
     },
     {
      "label": "Public Order and Safety",
-     "count": 1
-    },
-    {
-     "label": "Labor and Employment",
      "count": 1
     }
    ],
@@ -2882,7 +2882,7 @@
      "count": 1
     },
     {
-     "name": "TOURISM",
+     "name": "LOCAL GOVERNMENT",
      "count": 1
     }
    ]
@@ -2917,19 +2917,19 @@
      "count": 6
     },
     {
-     "label": "Local Government",
-     "count": 6
-    },
-    {
      "label": "Education",
      "count": 6
     },
     {
-     "label": "Health",
-     "count": 3
+     "label": "Local Government",
+     "count": 6
     },
     {
      "label": "Energy",
+     "count": 3
+    },
+    {
+     "label": "Taxation",
      "count": 3
     }
    ],
@@ -3262,15 +3262,15 @@
      "count": 2
     },
     {
+     "label": "Government Administration",
+     "count": 1
+    },
+    {
      "label": "Social Welfare",
      "count": 1
     },
     {
      "label": "Local Government",
-     "count": 1
-    },
-    {
-     "label": "Government Administration",
      "count": 1
     }
    ],
@@ -3281,11 +3281,11 @@
      "count": 2
     },
     {
-     "name": "POPULATION AND FAMILY RELATIONS",
+     "name": "RULES",
      "count": 1
     },
     {
-     "name": "LOCAL GOVERNMENT",
+     "name": "POPULATION AND FAMILY RELATIONS",
      "count": 1
     }
    ]
@@ -3342,7 +3342,7 @@
      "count": 4
     },
     {
-     "label": "Environment and Natural Resources",
+     "label": "Health",
      "count": 3
     }
    ],
@@ -3735,14 +3735,14 @@
    "becameLaw": 2,
    "laws": [
     {
-     "number": "HB04745",
-     "ra": "12321",
-     "title": "AN ACT ESTABLISHING PUBLIC BASIC EDUCATION SCHOOLS IN GEOGRAPHICALLY ISOLATED AND DISADVANTAGED AND CONFLICT-AFFECTED AREAS, PROVIDING ACCESS ROADS LEADING TO LAST MILE SCHOOLS, AND APPROPRIATING FUNDS THEREFOR"
-    },
-    {
      "number": "HB10971",
      "ra": "12326",
      "title": "AN ACT FIXING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN TO FIVE (5) YEARS, AMENDING REPUBLIC ACT NO. 12232 OR “AN ACT SETTING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN, AND FOR OTHER PURPOSES”"
+    },
+    {
+     "number": "HB04745",
+     "ra": "12321",
+     "title": "AN ACT ESTABLISHING PUBLIC BASIC EDUCATION SCHOOLS IN GEOGRAPHICALLY ISOLATED AND DISADVANTAGED AND CONFLICT-AFFECTED AREAS, PROVIDING ACCESS ROADS LEADING TO LAST MILE SCHOOLS, AND APPROPRIATING FUNDS THEREFOR"
     }
    ],
    "totalOnRecord": 98,
@@ -3804,6 +3804,11 @@
    "becameLaw": 5,
    "laws": [
     {
+     "number": "HB10971",
+     "ra": "12326",
+     "title": "AN ACT FIXING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN TO FIVE (5) YEARS, AMENDING REPUBLIC ACT NO. 12232 OR “AN ACT SETTING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN, AND FOR OTHER PURPOSES”"
+    },
+    {
      "number": "HB08476",
      "ra": "12325",
      "title": "AN ACT EXPANDING THE COVERAGE OF THE TERTIARY EDUCATION SUBSIDY, AMENDING FOR THE PURPOSE REPUBLIC ACT NO. 10931, OTHERWISE KNOWN AS THE “UNIVERSAL ACCESS TO QUALITY TERTIARY EDUCATION ACT”, AND APPROPRIATING FUNDS THEREFOR"
@@ -3822,11 +3827,6 @@
      "number": "HB04058",
      "ra": "12314",
      "title": "AN ACT APPROPRIATING FUNDS FOR THE OPERATION OF THE GOVERNMENT OF THE REPUBLIC OF THE PHILIPPINES FROM JANUARY ONE TO DECEMBER THIRTY ONE, TWO THOUSAND AND TWENTY SIX"
-    },
-    {
-     "number": "HB10971",
-     "ra": "12326",
-     "title": "AN ACT FIXING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN TO FIVE (5) YEARS, AMENDING REPUBLIC ACT NO. 12232 OR “AN ACT SETTING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN, AND FOR OTHER PURPOSES”"
     }
    ],
    "totalOnRecord": 163,
@@ -3837,11 +3837,11 @@
      "count": 17
     },
     {
-     "label": "Health",
+     "label": "Environment and Natural Resources",
      "count": 13
     },
     {
-     "label": "Environment and Natural Resources",
+     "label": "Health",
      "count": 13
     },
     {
@@ -4390,7 +4390,7 @@
      "count": 3
     },
     {
-     "label": "Public Works and Infrastructure",
+     "label": "Environment and Natural Resources",
      "count": 2
     }
    ],
@@ -4405,7 +4405,7 @@
      "count": 8
     },
     {
-     "name": "CIVIL SERVICE AND PROFESSIONAL REGULATION",
+     "name": "POVERTY ALLEVIATION",
      "count": 3
     }
    ]
@@ -4480,7 +4480,7 @@
      "count": 2
     },
     {
-     "label": "Social Welfare",
+     "label": "Constitutional and Electoral Matters",
      "count": 2
     }
    ],
@@ -4495,7 +4495,7 @@
      "count": 4
     },
     {
-     "name": "COOPERATIVES DEVELOPMENT",
+     "name": "APPROPRIATIONS",
      "count": 2
     }
    ]
@@ -4940,11 +4940,11 @@
      "count": 4
     },
     {
-     "label": "Public Order and Safety",
+     "label": "Energy",
      "count": 3
     },
     {
-     "label": "Energy",
+     "label": "Public Order and Safety",
      "count": 3
     }
    ],
@@ -5112,11 +5112,11 @@
      "count": 2
     },
     {
-     "label": "Public Works and Infrastructure",
+     "label": "Taxation",
      "count": 1
     },
     {
-     "label": "Defense and National Security",
+     "label": "Government Administration",
      "count": 1
     }
    ],
@@ -5217,7 +5217,7 @@
      "count": 5
     },
     {
-     "name": "HEALTH AND DEMOGRAPHY",
+     "name": "HIGHER, TECHNICAL AND VOCATIONAL EDUCATION",
      "count": 5
     }
    ]
@@ -5340,11 +5340,11 @@
    "congressesServed": 5,
    "topTopics": [
     {
-     "label": "Health",
+     "label": "Education",
      "count": 3
     },
     {
-     "label": "Education",
+     "label": "Health",
      "count": 3
     },
     {
@@ -5384,11 +5384,11 @@
    ],
    "committees": [
     {
-     "name": "HEALTH",
+     "name": "TOURISM",
      "count": 3
     },
     {
-     "name": "TOURISM",
+     "name": "HEALTH",
      "count": 3
     },
     {
@@ -5550,7 +5550,7 @@
      "count": 2
     },
     {
-     "label": "Labor and Employment",
+     "label": "Local Government",
      "count": 2
     }
    ],
@@ -5687,14 +5687,14 @@
    "becameLaw": 2,
    "laws": [
     {
-     "number": "HB08418",
-     "ra": "12316",
-     "title": "AN ACT AUTHORIZING THE PRESIDENT OF THE PHILIPPINES TO SUSPEND OR REDUCE THE EXCISE TAXES ON PETROLEUM PRODUCTS DURING NATIONAL OR GLOBAL ECONOMIC EMERGENCIES, AMENDING FOR THE PURPOSE THE NATIONAL INTERNAL REVENUE CODE OF 1997, AS AMENDED"
-    },
-    {
      "number": "HB10971",
      "ra": "12326",
      "title": "AN ACT FIXING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN TO FIVE (5) YEARS, AMENDING REPUBLIC ACT NO. 12232 OR “AN ACT SETTING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN, AND FOR OTHER PURPOSES”"
+    },
+    {
+     "number": "HB08418",
+     "ra": "12316",
+     "title": "AN ACT AUTHORIZING THE PRESIDENT OF THE PHILIPPINES TO SUSPEND OR REDUCE THE EXCISE TAXES ON PETROLEUM PRODUCTS DURING NATIONAL OR GLOBAL ECONOMIC EMERGENCIES, AMENDING FOR THE PURPOSE THE NATIONAL INTERNAL REVENUE CODE OF 1997, AS AMENDED"
     }
    ],
    "totalOnRecord": 121,
@@ -5767,6 +5767,11 @@
    "becameLaw": 3,
    "laws": [
     {
+     "number": "HB10971",
+     "ra": "12326",
+     "title": "AN ACT FIXING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN TO FIVE (5) YEARS, AMENDING REPUBLIC ACT NO. 12232 OR “AN ACT SETTING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN, AND FOR OTHER PURPOSES”"
+    },
+    {
      "number": "HB08220",
      "ra": "12317",
      "title": "AN ACT PROVIDING FOR THE DATE OF THE FIRST REGULAR PARLIAMENTARY ELECTIONS IN THE BANGSAMORO AUTONOMOUS REGION IN MUSLIM MINDANAO, FURTHER AMENDING FOR THE PURPOSE SECTION 13, ARTICLE XVI OF REPUBLIC ACT NO. 11054, AS AMENDED, OTHERWISE KNOWN AS THE “ORGANIC LAW FOR THE BANGSAMORO AUTONOMOUS REGION IN MUSLIM MINDANAO”"
@@ -5775,11 +5780,6 @@
      "number": "HB04058",
      "ra": "12314",
      "title": "AN ACT APPROPRIATING FUNDS FOR THE OPERATION OF THE GOVERNMENT OF THE REPUBLIC OF THE PHILIPPINES FROM JANUARY ONE TO DECEMBER THIRTY ONE, TWO THOUSAND AND TWENTY SIX"
-    },
-    {
-     "number": "HB10971",
-     "ra": "12326",
-     "title": "AN ACT FIXING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN TO FIVE (5) YEARS, AMENDING REPUBLIC ACT NO. 12232 OR “AN ACT SETTING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN, AND FOR OTHER PURPOSES”"
     }
    ],
    "totalOnRecord": 141,
@@ -6020,6 +6020,11 @@
    "becameLaw": 4,
    "laws": [
     {
+     "number": "HB10971",
+     "ra": "12326",
+     "title": "AN ACT FIXING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN TO FIVE (5) YEARS, AMENDING REPUBLIC ACT NO. 12232 OR “AN ACT SETTING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN, AND FOR OTHER PURPOSES”"
+    },
+    {
      "number": "HB08220",
      "ra": "12317",
      "title": "AN ACT PROVIDING FOR THE DATE OF THE FIRST REGULAR PARLIAMENTARY ELECTIONS IN THE BANGSAMORO AUTONOMOUS REGION IN MUSLIM MINDANAO, FURTHER AMENDING FOR THE PURPOSE SECTION 13, ARTICLE XVI OF REPUBLIC ACT NO. 11054, AS AMENDED, OTHERWISE KNOWN AS THE “ORGANIC LAW FOR THE BANGSAMORO AUTONOMOUS REGION IN MUSLIM MINDANAO”"
@@ -6033,11 +6038,6 @@
      "number": "HB04058",
      "ra": "12314",
      "title": "AN ACT APPROPRIATING FUNDS FOR THE OPERATION OF THE GOVERNMENT OF THE REPUBLIC OF THE PHILIPPINES FROM JANUARY ONE TO DECEMBER THIRTY ONE, TWO THOUSAND AND TWENTY SIX"
-    },
-    {
-     "number": "HB10971",
-     "ra": "12326",
-     "title": "AN ACT FIXING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN TO FIVE (5) YEARS, AMENDING REPUBLIC ACT NO. 12232 OR “AN ACT SETTING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN, AND FOR OTHER PURPOSES”"
     }
    ],
    "totalOnRecord": 408,
@@ -6052,11 +6052,11 @@
      "count": 13
     },
     {
-     "label": "Health",
+     "label": "Energy",
      "count": 10
     },
     {
-     "label": "Energy",
+     "label": "Health",
      "count": 10
     },
     {
@@ -6323,6 +6323,11 @@
    "becameLaw": 6,
    "laws": [
     {
+     "number": "HB10971",
+     "ra": "12326",
+     "title": "AN ACT FIXING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN TO FIVE (5) YEARS, AMENDING REPUBLIC ACT NO. 12232 OR “AN ACT SETTING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN, AND FOR OTHER PURPOSES”"
+    },
+    {
      "number": "HB08476",
      "ra": "12325",
      "title": "AN ACT EXPANDING THE COVERAGE OF THE TERTIARY EDUCATION SUBSIDY, AMENDING FOR THE PURPOSE REPUBLIC ACT NO. 10931, OTHERWISE KNOWN AS THE “UNIVERSAL ACCESS TO QUALITY TERTIARY EDUCATION ACT”, AND APPROPRIATING FUNDS THEREFOR"
@@ -6346,11 +6351,6 @@
      "number": "HB04058",
      "ra": "12314",
      "title": "AN ACT APPROPRIATING FUNDS FOR THE OPERATION OF THE GOVERNMENT OF THE REPUBLIC OF THE PHILIPPINES FROM JANUARY ONE TO DECEMBER THIRTY ONE, TWO THOUSAND AND TWENTY SIX"
-    },
-    {
-     "number": "HB10971",
-     "ra": "12326",
-     "title": "AN ACT FIXING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN TO FIVE (5) YEARS, AMENDING REPUBLIC ACT NO. 12232 OR “AN ACT SETTING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN, AND FOR OTHER PURPOSES”"
     }
    ],
    "totalOnRecord": 304,
@@ -6540,14 +6540,14 @@
    "becameLaw": 2,
    "laws": [
     {
-     "number": "HB06429",
-     "ra": "12315",
-     "title": "AN ACT EXTENDING THE DURATION OF THE SECOND CONGRESSIONAL COMMISSION ON EDUCATION, AMENDING FOR THE PURPOSE REPUBLIC ACT NO. 11899, OTHERWISE KNOWN AS THE “SECOND CONGRESSIONAL COMMISSION ON EDUCATION (EDCOM II) ACT”"
-    },
-    {
      "number": "HB10971",
      "ra": "12326",
      "title": "AN ACT FIXING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN TO FIVE (5) YEARS, AMENDING REPUBLIC ACT NO. 12232 OR “AN ACT SETTING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN, AND FOR OTHER PURPOSES”"
+    },
+    {
+     "number": "HB06429",
+     "ra": "12315",
+     "title": "AN ACT EXTENDING THE DURATION OF THE SECOND CONGRESSIONAL COMMISSION ON EDUCATION, AMENDING FOR THE PURPOSE REPUBLIC ACT NO. 11899, OTHERWISE KNOWN AS THE “SECOND CONGRESSIONAL COMMISSION ON EDUCATION (EDCOM II) ACT”"
     }
    ],
    "totalOnRecord": 74,
@@ -6570,19 +6570,19 @@
      "count": 4
     },
     {
-     "label": "Labor and Employment",
+     "label": "Local Government",
      "count": 3
     }
    ],
    "coAuthors": [
     {
-     "id": "01K5ST4A0X6GB62G2QZNJYXR84",
-     "name": "Raymond Democrito Mendoza",
+     "id": "01K5ST4DY2Q2G3VYZKAWZQRMEW",
+     "name": "Ma. Alana Samantha Santos",
      "count": 2
     },
     {
-     "id": "01K5ST4DY2Q2G3VYZKAWZQRMEW",
-     "name": "Ma. Alana Samantha Santos",
+     "id": "01K5ST4A0X6GB62G2QZNJYXR84",
+     "name": "Raymond Democrito Mendoza",
      "count": 2
     }
    ],
@@ -7035,8 +7035,8 @@
    ],
    "coAuthors": [
     {
-     "id": "01K5ST4DV8BGTVBPFX5R4F85TE",
-     "name": "Elijah San Fernando",
+     "id": "01K5ST4F1DC6GDFMQYDW92TH9C",
+     "name": "Reynolds Michael Tan",
      "count": 2
     },
     {
@@ -7045,13 +7045,13 @@
      "count": 2
     },
     {
-     "id": "01K5ST4F1DC6GDFMQYDW92TH9C",
-     "name": "Reynolds Michael Tan",
+     "id": "01K5ST4AVJMS7XJKANJCEP032P",
+     "name": "Edwin Marino Ongchuan",
      "count": 2
     },
     {
-     "id": "01K5ST4AVJMS7XJKANJCEP032P",
-     "name": "Edwin Marino Ongchuan",
+     "id": "01K5ST4DV8BGTVBPFX5R4F85TE",
+     "name": "Elijah San Fernando",
      "count": 2
     }
    ],
@@ -7584,7 +7584,7 @@
      "count": 7
     },
     {
-     "name": "JUSTICE AND HUMAN RIGHTS",
+     "name": "NATIONAL DEFENSE AND SECURITY, PEACE, UNIFICATION AND RECONCILIATION",
      "count": 4
     }
    ]
@@ -7681,11 +7681,11 @@
      "count": 8
     },
     {
-     "label": "Social Welfare",
+     "label": "Culture, Arts and Heritage",
      "count": 4
     },
     {
-     "label": "Culture, Arts and Heritage",
+     "label": "Social Welfare",
      "count": 4
     },
     {
@@ -7693,7 +7693,7 @@
      "count": 2
     },
     {
-     "label": "Public Order and Safety",
+     "label": "Energy",
      "count": 2
     }
    ],
@@ -7738,6 +7738,11 @@
    "becameLaw": 3,
    "laws": [
     {
+     "number": "HB10971",
+     "ra": "12326",
+     "title": "AN ACT FIXING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN TO FIVE (5) YEARS, AMENDING REPUBLIC ACT NO. 12232 OR “AN ACT SETTING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN, AND FOR OTHER PURPOSES”"
+    },
+    {
      "number": "HB08476",
      "ra": "12325",
      "title": "AN ACT EXPANDING THE COVERAGE OF THE TERTIARY EDUCATION SUBSIDY, AMENDING FOR THE PURPOSE REPUBLIC ACT NO. 10931, OTHERWISE KNOWN AS THE “UNIVERSAL ACCESS TO QUALITY TERTIARY EDUCATION ACT”, AND APPROPRIATING FUNDS THEREFOR"
@@ -7746,11 +7751,6 @@
      "number": "HB06429",
      "ra": "12315",
      "title": "AN ACT EXTENDING THE DURATION OF THE SECOND CONGRESSIONAL COMMISSION ON EDUCATION, AMENDING FOR THE PURPOSE REPUBLIC ACT NO. 11899, OTHERWISE KNOWN AS THE “SECOND CONGRESSIONAL COMMISSION ON EDUCATION (EDCOM II) ACT”"
-    },
-    {
-     "number": "HB10971",
-     "ra": "12326",
-     "title": "AN ACT FIXING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN TO FIVE (5) YEARS, AMENDING REPUBLIC ACT NO. 12232 OR “AN ACT SETTING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN, AND FOR OTHER PURPOSES”"
     }
    ],
    "totalOnRecord": 65,
@@ -7820,14 +7820,14 @@
    "becameLaw": 2,
    "laws": [
     {
-     "number": "HB04058",
-     "ra": "12314",
-     "title": "AN ACT APPROPRIATING FUNDS FOR THE OPERATION OF THE GOVERNMENT OF THE REPUBLIC OF THE PHILIPPINES FROM JANUARY ONE TO DECEMBER THIRTY ONE, TWO THOUSAND AND TWENTY SIX"
-    },
-    {
      "number": "HB10971",
      "ra": "12326",
      "title": "AN ACT FIXING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN TO FIVE (5) YEARS, AMENDING REPUBLIC ACT NO. 12232 OR “AN ACT SETTING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN, AND FOR OTHER PURPOSES”"
+    },
+    {
+     "number": "HB04058",
+     "ra": "12314",
+     "title": "AN ACT APPROPRIATING FUNDS FOR THE OPERATION OF THE GOVERNMENT OF THE REPUBLIC OF THE PHILIPPINES FROM JANUARY ONE TO DECEMBER THIRTY ONE, TWO THOUSAND AND TWENTY SIX"
     }
    ],
    "totalOnRecord": 67,
@@ -8109,11 +8109,11 @@
      "count": 4
     },
     {
-     "label": "Taxation",
+     "label": "Energy",
      "count": 3
     },
     {
-     "label": "Energy",
+     "label": "Taxation",
      "count": 3
     }
    ],
@@ -8277,7 +8277,7 @@
      "count": 3
     },
     {
-     "label": "Education",
+     "label": "Energy",
      "count": 3
     }
    ],
@@ -8349,11 +8349,11 @@
    ],
    "committees": [
     {
-     "name": "AQUACULTURE AND FISHERIES RESOURCES",
+     "name": "REVISION OF LAWS",
      "count": 2
     },
     {
-     "name": "REVISION OF LAWS",
+     "name": "AQUACULTURE AND FISHERIES RESOURCES",
      "count": 2
     },
     {
@@ -8564,7 +8564,7 @@
      "count": 3
     },
     {
-     "label": "Environment and Natural Resources",
+     "label": "Health",
      "count": 3
     }
    ],
@@ -8586,11 +8586,11 @@
      "count": 5
     },
     {
-     "name": "WAYS AND MEANS",
+     "name": "SUFFRAGE AND ELECTORAL REFORMS",
      "count": 4
     },
     {
-     "name": "SUFFRAGE AND ELECTORAL REFORMS",
+     "name": "BASIC EDUCATION AND CULTURE",
      "count": 4
     }
    ]
@@ -8752,30 +8752,30 @@
      "count": 2
     },
     {
+     "label": "Appropriations and Public Finance",
+     "count": 1
+    },
+    {
      "label": "Environment and Natural Resources",
      "count": 1
     },
     {
      "label": "Taxation",
      "count": 1
-    },
-    {
-     "label": "Health",
-     "count": 1
     }
    ],
    "coAuthors": [],
    "committees": [
+    {
+     "name": "APPROPRIATIONS",
+     "count": 2
+    },
     {
      "name": "HIGHER AND TECHNICAL EDUCATION",
      "count": 2
     },
     {
      "name": "LEGISLATIVE FRANCHISES",
-     "count": 2
-    },
-    {
-     "name": "APPROPRIATIONS",
      "count": 2
     }
    ]
@@ -9218,7 +9218,7 @@
      "count": 2
     },
     {
-     "name": "HEALTH",
+     "name": "APPROPRIATIONS",
      "count": 2
     }
    ]
@@ -9348,6 +9348,11 @@
    "becameLaw": 5,
    "laws": [
     {
+     "number": "HB10971",
+     "ra": "12326",
+     "title": "AN ACT FIXING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN TO FIVE (5) YEARS, AMENDING REPUBLIC ACT NO. 12232 OR “AN ACT SETTING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN, AND FOR OTHER PURPOSES”"
+    },
+    {
      "number": "HB08476",
      "ra": "12325",
      "title": "AN ACT EXPANDING THE COVERAGE OF THE TERTIARY EDUCATION SUBSIDY, AMENDING FOR THE PURPOSE REPUBLIC ACT NO. 10931, OTHERWISE KNOWN AS THE “UNIVERSAL ACCESS TO QUALITY TERTIARY EDUCATION ACT”, AND APPROPRIATING FUNDS THEREFOR"
@@ -9366,11 +9371,6 @@
      "number": "HB04058",
      "ra": "12314",
      "title": "AN ACT APPROPRIATING FUNDS FOR THE OPERATION OF THE GOVERNMENT OF THE REPUBLIC OF THE PHILIPPINES FROM JANUARY ONE TO DECEMBER THIRTY ONE, TWO THOUSAND AND TWENTY SIX"
-    },
-    {
-     "number": "HB10971",
-     "ra": "12326",
-     "title": "AN ACT FIXING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN TO FIVE (5) YEARS, AMENDING REPUBLIC ACT NO. 12232 OR “AN ACT SETTING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN, AND FOR OTHER PURPOSES”"
     }
    ],
    "totalOnRecord": 372,
@@ -9556,7 +9556,7 @@
      "count": 4
     },
     {
-     "label": "Public Works and Infrastructure",
+     "label": "Constitutional and Electoral Matters",
      "count": 4
     }
    ],
@@ -9639,11 +9639,11 @@
      "count": 7
     },
     {
-     "label": "Transportation",
+     "label": "Energy",
      "count": 4
     },
     {
-     "label": "Energy",
+     "label": "Transportation",
      "count": 4
     },
     {
@@ -9717,7 +9717,7 @@
      "count": 1
     },
     {
-     "label": "Constitutional and Electoral Matters",
+     "label": "Taxation",
      "count": 1
     }
    ],
@@ -9869,7 +9869,7 @@
      "count": 1
     },
     {
-     "label": "Environment and Natural Resources",
+     "label": "Education",
      "count": 1
     }
    ],
@@ -10592,6 +10592,11 @@
    "becameLaw": 3,
    "laws": [
     {
+     "number": "HB10971",
+     "ra": "12326",
+     "title": "AN ACT FIXING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN TO FIVE (5) YEARS, AMENDING REPUBLIC ACT NO. 12232 OR “AN ACT SETTING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN, AND FOR OTHER PURPOSES”"
+    },
+    {
      "number": "HB04745",
      "ra": "12321",
      "title": "AN ACT ESTABLISHING PUBLIC BASIC EDUCATION SCHOOLS IN GEOGRAPHICALLY ISOLATED AND DISADVANTAGED AND CONFLICT-AFFECTED AREAS, PROVIDING ACCESS ROADS LEADING TO LAST MILE SCHOOLS, AND APPROPRIATING FUNDS THEREFOR"
@@ -10600,11 +10605,6 @@
      "number": "HB04058",
      "ra": "12314",
      "title": "AN ACT APPROPRIATING FUNDS FOR THE OPERATION OF THE GOVERNMENT OF THE REPUBLIC OF THE PHILIPPINES FROM JANUARY ONE TO DECEMBER THIRTY ONE, TWO THOUSAND AND TWENTY SIX"
-    },
-    {
-     "number": "HB10971",
-     "ra": "12326",
-     "title": "AN ACT FIXING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN TO FIVE (5) YEARS, AMENDING REPUBLIC ACT NO. 12232 OR “AN ACT SETTING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN, AND FOR OTHER PURPOSES”"
     }
    ],
    "totalOnRecord": 190,
@@ -10875,7 +10875,7 @@
      "count": 11
     },
     {
-     "name": "LOCAL GOVERNMENT",
+     "name": "CIVIL SERVICE AND PROFESSIONAL REGULATION",
      "count": 3
     }
    ]
@@ -10903,14 +10903,14 @@
    "becameLaw": 2,
    "laws": [
     {
-     "number": "HB04058",
-     "ra": "12314",
-     "title": "AN ACT APPROPRIATING FUNDS FOR THE OPERATION OF THE GOVERNMENT OF THE REPUBLIC OF THE PHILIPPINES FROM JANUARY ONE TO DECEMBER THIRTY ONE, TWO THOUSAND AND TWENTY SIX"
-    },
-    {
      "number": "HB10971",
      "ra": "12326",
      "title": "AN ACT FIXING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN TO FIVE (5) YEARS, AMENDING REPUBLIC ACT NO. 12232 OR “AN ACT SETTING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN, AND FOR OTHER PURPOSES”"
+    },
+    {
+     "number": "HB04058",
+     "ra": "12314",
+     "title": "AN ACT APPROPRIATING FUNDS FOR THE OPERATION OF THE GOVERNMENT OF THE REPUBLIC OF THE PHILIPPINES FROM JANUARY ONE TO DECEMBER THIRTY ONE, TWO THOUSAND AND TWENTY SIX"
     }
    ],
    "totalOnRecord": 294,
@@ -11061,6 +11061,11 @@
    "becameLaw": 3,
    "laws": [
     {
+     "number": "HB10971",
+     "ra": "12326",
+     "title": "AN ACT FIXING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN TO FIVE (5) YEARS, AMENDING REPUBLIC ACT NO. 12232 OR “AN ACT SETTING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN, AND FOR OTHER PURPOSES”"
+    },
+    {
      "number": "HB08476",
      "ra": "12325",
      "title": "AN ACT EXPANDING THE COVERAGE OF THE TERTIARY EDUCATION SUBSIDY, AMENDING FOR THE PURPOSE REPUBLIC ACT NO. 10931, OTHERWISE KNOWN AS THE “UNIVERSAL ACCESS TO QUALITY TERTIARY EDUCATION ACT”, AND APPROPRIATING FUNDS THEREFOR"
@@ -11069,11 +11074,6 @@
      "number": "HB08418",
      "ra": "12316",
      "title": "AN ACT AUTHORIZING THE PRESIDENT OF THE PHILIPPINES TO SUSPEND OR REDUCE THE EXCISE TAXES ON PETROLEUM PRODUCTS DURING NATIONAL OR GLOBAL ECONOMIC EMERGENCIES, AMENDING FOR THE PURPOSE THE NATIONAL INTERNAL REVENUE CODE OF 1997, AS AMENDED"
-    },
-    {
-     "number": "HB10971",
-     "ra": "12326",
-     "title": "AN ACT FIXING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN TO FIVE (5) YEARS, AMENDING REPUBLIC ACT NO. 12232 OR “AN ACT SETTING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN, AND FOR OTHER PURPOSES”"
     }
    ],
    "totalOnRecord": 185,
@@ -11096,7 +11096,7 @@
      "count": 2
     },
     {
-     "label": "Health",
+     "label": "Information and Communications Technology",
      "count": 2
     }
    ],
@@ -11457,11 +11457,11 @@
      "count": 2
     },
     {
-     "label": "Government Administration",
+     "label": "Information and Communications Technology",
      "count": 1
     },
     {
-     "label": "Energy",
+     "label": "Government Administration",
      "count": 1
     }
    ],
@@ -11479,15 +11479,15 @@
    ],
    "committees": [
     {
+     "name": "COOPERATIVES DEVELOPMENT",
+     "count": 2
+    },
+    {
      "name": "ENERGY",
      "count": 2
     },
     {
      "name": "ECONOMIC AFFAIRS",
-     "count": 2
-    },
-    {
-     "name": "BASIC EDUCATION AND CULTURE",
      "count": 2
     }
    ]
@@ -11585,14 +11585,14 @@
    "becameLaw": 2,
    "laws": [
     {
-     "number": "HB04058",
-     "ra": "12314",
-     "title": "AN ACT APPROPRIATING FUNDS FOR THE OPERATION OF THE GOVERNMENT OF THE REPUBLIC OF THE PHILIPPINES FROM JANUARY ONE TO DECEMBER THIRTY ONE, TWO THOUSAND AND TWENTY SIX"
-    },
-    {
      "number": "HB10971",
      "ra": "12326",
      "title": "AN ACT FIXING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN TO FIVE (5) YEARS, AMENDING REPUBLIC ACT NO. 12232 OR “AN ACT SETTING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN, AND FOR OTHER PURPOSES”"
+    },
+    {
+     "number": "HB04058",
+     "ra": "12314",
+     "title": "AN ACT APPROPRIATING FUNDS FOR THE OPERATION OF THE GOVERNMENT OF THE REPUBLIC OF THE PHILIPPINES FROM JANUARY ONE TO DECEMBER THIRTY ONE, TWO THOUSAND AND TWENTY SIX"
     }
    ],
    "totalOnRecord": 163,
@@ -11611,11 +11611,11 @@
      "count": 2
     },
     {
-     "label": "Education",
+     "label": "Appropriations and Public Finance",
      "count": 1
     },
     {
-     "label": "Taxation",
+     "label": "Education",
      "count": 1
     }
    ],
@@ -11674,6 +11674,11 @@
    "becameLaw": 3,
    "laws": [
     {
+     "number": "HB10971",
+     "ra": "12326",
+     "title": "AN ACT FIXING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN TO FIVE (5) YEARS, AMENDING REPUBLIC ACT NO. 12232 OR “AN ACT SETTING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN, AND FOR OTHER PURPOSES”"
+    },
+    {
      "number": "HB08476",
      "ra": "12325",
      "title": "AN ACT EXPANDING THE COVERAGE OF THE TERTIARY EDUCATION SUBSIDY, AMENDING FOR THE PURPOSE REPUBLIC ACT NO. 10931, OTHERWISE KNOWN AS THE “UNIVERSAL ACCESS TO QUALITY TERTIARY EDUCATION ACT”, AND APPROPRIATING FUNDS THEREFOR"
@@ -11682,11 +11687,6 @@
      "number": "HB04058",
      "ra": "12314",
      "title": "AN ACT APPROPRIATING FUNDS FOR THE OPERATION OF THE GOVERNMENT OF THE REPUBLIC OF THE PHILIPPINES FROM JANUARY ONE TO DECEMBER THIRTY ONE, TWO THOUSAND AND TWENTY SIX"
-    },
-    {
-     "number": "HB10971",
-     "ra": "12326",
-     "title": "AN ACT FIXING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN TO FIVE (5) YEARS, AMENDING REPUBLIC ACT NO. 12232 OR “AN ACT SETTING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN, AND FOR OTHER PURPOSES”"
     }
    ],
    "totalOnRecord": 306,
@@ -11832,6 +11832,11 @@
    "becameLaw": 5,
    "laws": [
     {
+     "number": "HB10971",
+     "ra": "12326",
+     "title": "AN ACT FIXING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN TO FIVE (5) YEARS, AMENDING REPUBLIC ACT NO. 12232 OR “AN ACT SETTING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN, AND FOR OTHER PURPOSES”"
+    },
+    {
      "number": "HB08476",
      "ra": "12325",
      "title": "AN ACT EXPANDING THE COVERAGE OF THE TERTIARY EDUCATION SUBSIDY, AMENDING FOR THE PURPOSE REPUBLIC ACT NO. 10931, OTHERWISE KNOWN AS THE “UNIVERSAL ACCESS TO QUALITY TERTIARY EDUCATION ACT”, AND APPROPRIATING FUNDS THEREFOR"
@@ -11850,11 +11855,6 @@
      "number": "HB04745",
      "ra": "12321",
      "title": "AN ACT ESTABLISHING PUBLIC BASIC EDUCATION SCHOOLS IN GEOGRAPHICALLY ISOLATED AND DISADVANTAGED AND CONFLICT-AFFECTED AREAS, PROVIDING ACCESS ROADS LEADING TO LAST MILE SCHOOLS, AND APPROPRIATING FUNDS THEREFOR"
-    },
-    {
-     "number": "HB10971",
-     "ra": "12326",
-     "title": "AN ACT FIXING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN TO FIVE (5) YEARS, AMENDING REPUBLIC ACT NO. 12232 OR “AN ACT SETTING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN, AND FOR OTHER PURPOSES”"
     }
    ],
    "totalOnRecord": 109,
@@ -11916,6 +11916,11 @@
    "becameLaw": 3,
    "laws": [
     {
+     "number": "HB10971",
+     "ra": "12326",
+     "title": "AN ACT FIXING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN TO FIVE (5) YEARS, AMENDING REPUBLIC ACT NO. 12232 OR “AN ACT SETTING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN, AND FOR OTHER PURPOSES”"
+    },
+    {
      "number": "HB05939",
      "ra": "12322",
      "title": "AN ACT ALLOWING THE DEPARTMENT OF EDUCATION THE FLEXIBILITY TO DETERMINE THE PEDAGOGICAL APPROACHES TO BE IMPLEMENTED IN THE BASIC EDUCATION CURRICULUM, AMENDING FOR THE PURPOSE SECTION 5 OF REPUBLIC ACT NO. 10533, OR THE \"ENHANCED BASIC EDUCATION ACT OF 2013\""
@@ -11924,11 +11929,6 @@
      "number": "HB04745",
      "ra": "12321",
      "title": "AN ACT ESTABLISHING PUBLIC BASIC EDUCATION SCHOOLS IN GEOGRAPHICALLY ISOLATED AND DISADVANTAGED AND CONFLICT-AFFECTED AREAS, PROVIDING ACCESS ROADS LEADING TO LAST MILE SCHOOLS, AND APPROPRIATING FUNDS THEREFOR"
-    },
-    {
-     "number": "HB10971",
-     "ra": "12326",
-     "title": "AN ACT FIXING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN TO FIVE (5) YEARS, AMENDING REPUBLIC ACT NO. 12232 OR “AN ACT SETTING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN, AND FOR OTHER PURPOSES”"
     }
    ],
    "totalOnRecord": 45,
@@ -11951,7 +11951,7 @@
      "count": 2
     },
     {
-     "label": "Public Order and Safety",
+     "label": "Energy",
      "count": 2
     }
    ],
@@ -12006,14 +12006,14 @@
    "becameLaw": 2,
    "laws": [
     {
-     "number": "HB04058",
-     "ra": "12314",
-     "title": "AN ACT APPROPRIATING FUNDS FOR THE OPERATION OF THE GOVERNMENT OF THE REPUBLIC OF THE PHILIPPINES FROM JANUARY ONE TO DECEMBER THIRTY ONE, TWO THOUSAND AND TWENTY SIX"
-    },
-    {
      "number": "HB10971",
      "ra": "12326",
      "title": "AN ACT FIXING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN TO FIVE (5) YEARS, AMENDING REPUBLIC ACT NO. 12232 OR “AN ACT SETTING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN, AND FOR OTHER PURPOSES”"
+    },
+    {
+     "number": "HB04058",
+     "ra": "12314",
+     "title": "AN ACT APPROPRIATING FUNDS FOR THE OPERATION OF THE GOVERNMENT OF THE REPUBLIC OF THE PHILIPPINES FROM JANUARY ONE TO DECEMBER THIRTY ONE, TWO THOUSAND AND TWENTY SIX"
     }
    ],
    "totalOnRecord": 47,
@@ -12173,11 +12173,11 @@
      "count": 4
     },
     {
-     "label": "Health",
+     "label": "Taxation",
      "count": 2
     },
     {
-     "label": "Taxation",
+     "label": "Health",
      "count": 2
     }
    ],
@@ -12474,8 +12474,8 @@
      "count": 3
     },
     {
-     "id": "01K5ST49E895TK8P4NZ8JP454X",
-     "name": "Oscar Malapitan",
+     "id": "01K5ST492NW635D360BN2G8XG4",
+     "name": "Gerville Luistro",
      "count": 2
     }
    ],
@@ -12517,6 +12517,11 @@
    "becameLaw": 5,
    "laws": [
     {
+     "number": "HB10971",
+     "ra": "12326",
+     "title": "AN ACT FIXING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN TO FIVE (5) YEARS, AMENDING REPUBLIC ACT NO. 12232 OR “AN ACT SETTING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN, AND FOR OTHER PURPOSES”"
+    },
+    {
      "number": "HB08476",
      "ra": "12325",
      "title": "AN ACT EXPANDING THE COVERAGE OF THE TERTIARY EDUCATION SUBSIDY, AMENDING FOR THE PURPOSE REPUBLIC ACT NO. 10931, OTHERWISE KNOWN AS THE “UNIVERSAL ACCESS TO QUALITY TERTIARY EDUCATION ACT”, AND APPROPRIATING FUNDS THEREFOR"
@@ -12535,11 +12540,6 @@
      "number": "HB04058",
      "ra": "12314",
      "title": "AN ACT APPROPRIATING FUNDS FOR THE OPERATION OF THE GOVERNMENT OF THE REPUBLIC OF THE PHILIPPINES FROM JANUARY ONE TO DECEMBER THIRTY ONE, TWO THOUSAND AND TWENTY SIX"
-    },
-    {
-     "number": "HB10971",
-     "ra": "12326",
-     "title": "AN ACT FIXING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN TO FIVE (5) YEARS, AMENDING REPUBLIC ACT NO. 12232 OR “AN ACT SETTING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN, AND FOR OTHER PURPOSES”"
     }
    ],
    "totalOnRecord": 438,
@@ -12641,7 +12641,7 @@
      "count": 2
     },
     {
-     "name": "CIVIL SERVICE AND PROFESSIONAL REGULATION",
+     "name": "SUFFRAGE AND ELECTORAL REFORMS",
      "count": 2
     }
    ]
@@ -12872,11 +12872,11 @@
      "count": 12
     },
     {
-     "label": "Social Welfare",
+     "label": "Labor and Employment",
      "count": 9
     },
     {
-     "label": "Labor and Employment",
+     "label": "Social Welfare",
      "count": 9
     },
     {
@@ -13117,26 +13117,26 @@
      "count": 2
     },
     {
-     "label": "Energy",
+     "label": "Appropriations and Public Finance",
      "count": 1
     },
     {
-     "label": "Appropriations and Public Finance",
+     "label": "Information and Communications Technology",
      "count": 1
     }
    ],
    "coAuthors": [],
    "committees": [
     {
+     "name": "APPROPRIATIONS",
+     "count": 2
+    },
+    {
      "name": "HEALTH",
      "count": 2
     },
     {
      "name": "GOVERNMENT ENTERPRISES AND PRIVATIZATION",
-     "count": 2
-    },
-    {
-     "name": "LEGISLATIVE FRANCHISES",
      "count": 2
     }
    ]
@@ -13183,11 +13183,11 @@
      "count": 1
     },
     {
-     "label": "Information and Communications Technology",
+     "label": "Energy",
      "count": 1
     },
     {
-     "label": "Public Works and Infrastructure",
+     "label": "Appropriations and Public Finance",
      "count": 1
     }
    ],
@@ -13263,7 +13263,7 @@
      "count": 3
     },
     {
-     "label": "Agriculture and Fisheries",
+     "label": "Health",
      "count": 3
     }
    ],
@@ -13487,14 +13487,14 @@
    "becameLaw": 2,
    "laws": [
     {
-     "number": "HB08418",
-     "ra": "12316",
-     "title": "AN ACT AUTHORIZING THE PRESIDENT OF THE PHILIPPINES TO SUSPEND OR REDUCE THE EXCISE TAXES ON PETROLEUM PRODUCTS DURING NATIONAL OR GLOBAL ECONOMIC EMERGENCIES, AMENDING FOR THE PURPOSE THE NATIONAL INTERNAL REVENUE CODE OF 1997, AS AMENDED"
-    },
-    {
      "number": "HB10971",
      "ra": "12326",
      "title": "AN ACT FIXING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN TO FIVE (5) YEARS, AMENDING REPUBLIC ACT NO. 12232 OR “AN ACT SETTING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN, AND FOR OTHER PURPOSES”"
+    },
+    {
+     "number": "HB08418",
+     "ra": "12316",
+     "title": "AN ACT AUTHORIZING THE PRESIDENT OF THE PHILIPPINES TO SUSPEND OR REDUCE THE EXCISE TAXES ON PETROLEUM PRODUCTS DURING NATIONAL OR GLOBAL ECONOMIC EMERGENCIES, AMENDING FOR THE PURPOSE THE NATIONAL INTERNAL REVENUE CODE OF 1997, AS AMENDED"
     }
    ],
    "totalOnRecord": 218,
@@ -13703,22 +13703,22 @@
      "count": 2
     },
     {
-     "label": "Taxation",
+     "label": "Social Welfare",
      "count": 2
     }
    ],
    "coAuthors": [],
    "committees": [
     {
-     "name": "HEALTH",
-     "count": 3
-    },
-    {
      "name": "BASIC EDUCATION AND CULTURE",
      "count": 3
     },
     {
-     "name": "LABOR AND EMPLOYMENT",
+     "name": "HEALTH",
+     "count": 3
+    },
+    {
+     "name": "COOPERATIVES DEVELOPMENT",
      "count": 2
     }
    ]
@@ -14176,6 +14176,11 @@
    "becameLaw": 4,
    "laws": [
     {
+     "number": "HB10971",
+     "ra": "12326",
+     "title": "AN ACT FIXING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN TO FIVE (5) YEARS, AMENDING REPUBLIC ACT NO. 12232 OR “AN ACT SETTING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN, AND FOR OTHER PURPOSES”"
+    },
+    {
      "number": "HB08476",
      "ra": "12325",
      "title": "AN ACT EXPANDING THE COVERAGE OF THE TERTIARY EDUCATION SUBSIDY, AMENDING FOR THE PURPOSE REPUBLIC ACT NO. 10931, OTHERWISE KNOWN AS THE “UNIVERSAL ACCESS TO QUALITY TERTIARY EDUCATION ACT”, AND APPROPRIATING FUNDS THEREFOR"
@@ -14189,11 +14194,6 @@
      "number": "HB04058",
      "ra": "12314",
      "title": "AN ACT APPROPRIATING FUNDS FOR THE OPERATION OF THE GOVERNMENT OF THE REPUBLIC OF THE PHILIPPINES FROM JANUARY ONE TO DECEMBER THIRTY ONE, TWO THOUSAND AND TWENTY SIX"
-    },
-    {
-     "number": "HB10971",
-     "ra": "12326",
-     "title": "AN ACT FIXING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN TO FIVE (5) YEARS, AMENDING REPUBLIC ACT NO. 12232 OR “AN ACT SETTING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN, AND FOR OTHER PURPOSES”"
     }
    ],
    "totalOnRecord": 82,
@@ -14376,7 +14376,7 @@
      "count": 2
     },
     {
-     "label": "Taxation",
+     "label": "Appropriations and Public Finance",
      "count": 1
     }
    ],
@@ -14598,11 +14598,11 @@
      "count": 6
     },
     {
-     "label": "Public Works and Infrastructure",
+     "label": "Energy",
      "count": 5
     },
     {
-     "label": "Energy",
+     "label": "Public Works and Infrastructure",
      "count": 5
     }
    ],
@@ -14647,6 +14647,11 @@
    "becameLaw": 4,
    "laws": [
     {
+     "number": "HB10971",
+     "ra": "12326",
+     "title": "AN ACT FIXING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN TO FIVE (5) YEARS, AMENDING REPUBLIC ACT NO. 12232 OR “AN ACT SETTING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN, AND FOR OTHER PURPOSES”"
+    },
+    {
      "number": "HB06429",
      "ra": "12315",
      "title": "AN ACT EXTENDING THE DURATION OF THE SECOND CONGRESSIONAL COMMISSION ON EDUCATION, AMENDING FOR THE PURPOSE REPUBLIC ACT NO. 11899, OTHERWISE KNOWN AS THE “SECOND CONGRESSIONAL COMMISSION ON EDUCATION (EDCOM II) ACT”"
@@ -14660,11 +14665,6 @@
      "number": "HB04745",
      "ra": "12321",
      "title": "AN ACT ESTABLISHING PUBLIC BASIC EDUCATION SCHOOLS IN GEOGRAPHICALLY ISOLATED AND DISADVANTAGED AND CONFLICT-AFFECTED AREAS, PROVIDING ACCESS ROADS LEADING TO LAST MILE SCHOOLS, AND APPROPRIATING FUNDS THEREFOR"
-    },
-    {
-     "number": "HB10971",
-     "ra": "12326",
-     "title": "AN ACT FIXING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN TO FIVE (5) YEARS, AMENDING REPUBLIC ACT NO. 12232 OR “AN ACT SETTING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN, AND FOR OTHER PURPOSES”"
     }
    ],
    "totalOnRecord": 78,
@@ -14769,7 +14769,7 @@
      "count": 1
     },
     {
-     "label": "Education",
+     "label": "Government Administration",
      "count": 1
     }
    ],
@@ -14784,7 +14784,7 @@
      "count": 1
     },
     {
-     "name": "SUFFRAGE AND ELECTORAL REFORMS",
+     "name": "AD HOC COMMITTEE ON LEGISLATIVE ENERGY ACTION AND DEVELOPMENT (LEAD)",
      "count": 1
     }
    ]
@@ -15272,14 +15272,14 @@
    "becameLaw": 2,
    "laws": [
     {
-     "number": "HB08476",
-     "ra": "12325",
-     "title": "AN ACT EXPANDING THE COVERAGE OF THE TERTIARY EDUCATION SUBSIDY, AMENDING FOR THE PURPOSE REPUBLIC ACT NO. 10931, OTHERWISE KNOWN AS THE “UNIVERSAL ACCESS TO QUALITY TERTIARY EDUCATION ACT”, AND APPROPRIATING FUNDS THEREFOR"
-    },
-    {
      "number": "HB10971",
      "ra": "12326",
      "title": "AN ACT FIXING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN TO FIVE (5) YEARS, AMENDING REPUBLIC ACT NO. 12232 OR “AN ACT SETTING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN, AND FOR OTHER PURPOSES”"
+    },
+    {
+     "number": "HB08476",
+     "ra": "12325",
+     "title": "AN ACT EXPANDING THE COVERAGE OF THE TERTIARY EDUCATION SUBSIDY, AMENDING FOR THE PURPOSE REPUBLIC ACT NO. 10931, OTHERWISE KNOWN AS THE “UNIVERSAL ACCESS TO QUALITY TERTIARY EDUCATION ACT”, AND APPROPRIATING FUNDS THEREFOR"
     }
    ],
    "totalOnRecord": 389,
@@ -15666,11 +15666,11 @@
      "count": 6
     },
     {
-     "name": "LOCAL GOVERNMENT",
+     "name": "HIGHER AND TECHNICAL EDUCATION",
      "count": 4
     },
     {
-     "name": "HIGHER AND TECHNICAL EDUCATION",
+     "name": "LOCAL GOVERNMENT",
      "count": 4
     }
    ]
@@ -15698,6 +15698,11 @@
    "becameLaw": 6,
    "laws": [
     {
+     "number": "HB10971",
+     "ra": "12326",
+     "title": "AN ACT FIXING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN TO FIVE (5) YEARS, AMENDING REPUBLIC ACT NO. 12232 OR “AN ACT SETTING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN, AND FOR OTHER PURPOSES”"
+    },
+    {
      "number": "HB06644",
      "ra": "12324",
      "title": "AN ACT GRANTING PHILIPPINE CITIZENSHIP TO MATTHEW JAMES RAMOS"
@@ -15721,11 +15726,6 @@
      "number": "HB04745",
      "ra": "12321",
      "title": "AN ACT ESTABLISHING PUBLIC BASIC EDUCATION SCHOOLS IN GEOGRAPHICALLY ISOLATED AND DISADVANTAGED AND CONFLICT-AFFECTED AREAS, PROVIDING ACCESS ROADS LEADING TO LAST MILE SCHOOLS, AND APPROPRIATING FUNDS THEREFOR"
-    },
-    {
-     "number": "HB10971",
-     "ra": "12326",
-     "title": "AN ACT FIXING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN TO FIVE (5) YEARS, AMENDING REPUBLIC ACT NO. 12232 OR “AN ACT SETTING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN, AND FOR OTHER PURPOSES”"
     }
    ],
    "totalOnRecord": 461,
@@ -15817,6 +15817,11 @@
    "becameLaw": 3,
    "laws": [
     {
+     "number": "HB10971",
+     "ra": "12326",
+     "title": "AN ACT FIXING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN TO FIVE (5) YEARS, AMENDING REPUBLIC ACT NO. 12232 OR “AN ACT SETTING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN, AND FOR OTHER PURPOSES”"
+    },
+    {
      "number": "HB08476",
      "ra": "12325",
      "title": "AN ACT EXPANDING THE COVERAGE OF THE TERTIARY EDUCATION SUBSIDY, AMENDING FOR THE PURPOSE REPUBLIC ACT NO. 10931, OTHERWISE KNOWN AS THE “UNIVERSAL ACCESS TO QUALITY TERTIARY EDUCATION ACT”, AND APPROPRIATING FUNDS THEREFOR"
@@ -15825,11 +15830,6 @@
      "number": "HB04058",
      "ra": "12314",
      "title": "AN ACT APPROPRIATING FUNDS FOR THE OPERATION OF THE GOVERNMENT OF THE REPUBLIC OF THE PHILIPPINES FROM JANUARY ONE TO DECEMBER THIRTY ONE, TWO THOUSAND AND TWENTY SIX"
-    },
-    {
-     "number": "HB10971",
-     "ra": "12326",
-     "title": "AN ACT FIXING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN TO FIVE (5) YEARS, AMENDING REPUBLIC ACT NO. 12232 OR “AN ACT SETTING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN, AND FOR OTHER PURPOSES”"
     }
    ],
    "totalOnRecord": 92,
@@ -15852,7 +15852,7 @@
      "count": 5
     },
     {
-     "label": "Taxation",
+     "label": "Appropriations and Public Finance",
      "count": 1
     }
    ],
@@ -16015,11 +16015,11 @@
      "count": 2
     },
     {
-     "label": "Government Administration",
+     "label": "Environment and Natural Resources",
      "count": 2
     },
     {
-     "label": "Public Works and Infrastructure",
+     "label": "Government Administration",
      "count": 2
     }
    ],
@@ -16426,14 +16426,14 @@
    "becameLaw": 2,
    "laws": [
     {
-     "number": "HB08220",
-     "ra": "12317",
-     "title": "AN ACT PROVIDING FOR THE DATE OF THE FIRST REGULAR PARLIAMENTARY ELECTIONS IN THE BANGSAMORO AUTONOMOUS REGION IN MUSLIM MINDANAO, FURTHER AMENDING FOR THE PURPOSE SECTION 13, ARTICLE XVI OF REPUBLIC ACT NO. 11054, AS AMENDED, OTHERWISE KNOWN AS THE “ORGANIC LAW FOR THE BANGSAMORO AUTONOMOUS REGION IN MUSLIM MINDANAO”"
-    },
-    {
      "number": "HB10971",
      "ra": "12326",
      "title": "AN ACT FIXING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN TO FIVE (5) YEARS, AMENDING REPUBLIC ACT NO. 12232 OR “AN ACT SETTING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN, AND FOR OTHER PURPOSES”"
+    },
+    {
+     "number": "HB08220",
+     "ra": "12317",
+     "title": "AN ACT PROVIDING FOR THE DATE OF THE FIRST REGULAR PARLIAMENTARY ELECTIONS IN THE BANGSAMORO AUTONOMOUS REGION IN MUSLIM MINDANAO, FURTHER AMENDING FOR THE PURPOSE SECTION 13, ARTICLE XVI OF REPUBLIC ACT NO. 11054, AS AMENDED, OTHERWISE KNOWN AS THE “ORGANIC LAW FOR THE BANGSAMORO AUTONOMOUS REGION IN MUSLIM MINDANAO”"
     }
    ],
    "totalOnRecord": 39,
@@ -16518,7 +16518,7 @@
      "count": 1
     },
     {
-     "label": "Public Works and Infrastructure",
+     "label": "Taxation",
      "count": 1
     }
    ],
@@ -16664,11 +16664,11 @@
      "count": 5
     },
     {
-     "label": "Agriculture and Fisheries",
+     "label": "Environment and Natural Resources",
      "count": 3
     },
     {
-     "label": "Environment and Natural Resources",
+     "label": "Agriculture and Fisheries",
      "count": 3
     }
    ],
@@ -16685,11 +16685,11 @@
      "count": 10
     },
     {
-     "name": "AGRICULTURE AND FOOD",
+     "name": "HIGHER AND TECHNICAL EDUCATION",
      "count": 3
     },
     {
-     "name": "WAYS AND MEANS",
+     "name": "BASIC EDUCATION AND CULTURE",
      "count": 3
     }
    ]
@@ -16972,6 +16972,11 @@
    "becameLaw": 4,
    "laws": [
     {
+     "number": "HB10971",
+     "ra": "12326",
+     "title": "AN ACT FIXING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN TO FIVE (5) YEARS, AMENDING REPUBLIC ACT NO. 12232 OR “AN ACT SETTING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN, AND FOR OTHER PURPOSES”"
+    },
+    {
      "number": "HB06429",
      "ra": "12315",
      "title": "AN ACT EXTENDING THE DURATION OF THE SECOND CONGRESSIONAL COMMISSION ON EDUCATION, AMENDING FOR THE PURPOSE REPUBLIC ACT NO. 11899, OTHERWISE KNOWN AS THE “SECOND CONGRESSIONAL COMMISSION ON EDUCATION (EDCOM II) ACT”"
@@ -16985,11 +16990,6 @@
      "number": "HB04745",
      "ra": "12321",
      "title": "AN ACT ESTABLISHING PUBLIC BASIC EDUCATION SCHOOLS IN GEOGRAPHICALLY ISOLATED AND DISADVANTAGED AND CONFLICT-AFFECTED AREAS, PROVIDING ACCESS ROADS LEADING TO LAST MILE SCHOOLS, AND APPROPRIATING FUNDS THEREFOR"
-    },
-    {
-     "number": "HB10971",
-     "ra": "12326",
-     "title": "AN ACT FIXING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN TO FIVE (5) YEARS, AMENDING REPUBLIC ACT NO. 12232 OR “AN ACT SETTING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN, AND FOR OTHER PURPOSES”"
     }
    ],
    "totalOnRecord": 103,
@@ -17138,14 +17138,14 @@
    "becameLaw": 2,
    "laws": [
     {
-     "number": "HB08220",
-     "ra": "12317",
-     "title": "AN ACT PROVIDING FOR THE DATE OF THE FIRST REGULAR PARLIAMENTARY ELECTIONS IN THE BANGSAMORO AUTONOMOUS REGION IN MUSLIM MINDANAO, FURTHER AMENDING FOR THE PURPOSE SECTION 13, ARTICLE XVI OF REPUBLIC ACT NO. 11054, AS AMENDED, OTHERWISE KNOWN AS THE “ORGANIC LAW FOR THE BANGSAMORO AUTONOMOUS REGION IN MUSLIM MINDANAO”"
-    },
-    {
      "number": "HB10971",
      "ra": "12326",
      "title": "AN ACT FIXING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN TO FIVE (5) YEARS, AMENDING REPUBLIC ACT NO. 12232 OR “AN ACT SETTING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN, AND FOR OTHER PURPOSES”"
+    },
+    {
+     "number": "HB08220",
+     "ra": "12317",
+     "title": "AN ACT PROVIDING FOR THE DATE OF THE FIRST REGULAR PARLIAMENTARY ELECTIONS IN THE BANGSAMORO AUTONOMOUS REGION IN MUSLIM MINDANAO, FURTHER AMENDING FOR THE PURPOSE SECTION 13, ARTICLE XVI OF REPUBLIC ACT NO. 11054, AS AMENDED, OTHERWISE KNOWN AS THE “ORGANIC LAW FOR THE BANGSAMORO AUTONOMOUS REGION IN MUSLIM MINDANAO”"
     }
    ],
    "totalOnRecord": 316,
@@ -17219,6 +17219,11 @@
    "becameLaw": 4,
    "laws": [
     {
+     "number": "HB10971",
+     "ra": "12326",
+     "title": "AN ACT FIXING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN TO FIVE (5) YEARS, AMENDING REPUBLIC ACT NO. 12232 OR “AN ACT SETTING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN, AND FOR OTHER PURPOSES”"
+    },
+    {
      "number": "HB08220",
      "ra": "12317",
      "title": "AN ACT PROVIDING FOR THE DATE OF THE FIRST REGULAR PARLIAMENTARY ELECTIONS IN THE BANGSAMORO AUTONOMOUS REGION IN MUSLIM MINDANAO, FURTHER AMENDING FOR THE PURPOSE SECTION 13, ARTICLE XVI OF REPUBLIC ACT NO. 11054, AS AMENDED, OTHERWISE KNOWN AS THE “ORGANIC LAW FOR THE BANGSAMORO AUTONOMOUS REGION IN MUSLIM MINDANAO”"
@@ -17232,11 +17237,6 @@
      "number": "HB04058",
      "ra": "12314",
      "title": "AN ACT APPROPRIATING FUNDS FOR THE OPERATION OF THE GOVERNMENT OF THE REPUBLIC OF THE PHILIPPINES FROM JANUARY ONE TO DECEMBER THIRTY ONE, TWO THOUSAND AND TWENTY SIX"
-    },
-    {
-     "number": "HB10971",
-     "ra": "12326",
-     "title": "AN ACT FIXING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN TO FIVE (5) YEARS, AMENDING REPUBLIC ACT NO. 12232 OR “AN ACT SETTING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN, AND FOR OTHER PURPOSES”"
     }
    ],
    "totalOnRecord": 165,
@@ -17322,6 +17322,11 @@
    "becameLaw": 3,
    "laws": [
     {
+     "number": "HB10971",
+     "ra": "12326",
+     "title": "AN ACT FIXING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN TO FIVE (5) YEARS, AMENDING REPUBLIC ACT NO. 12232 OR “AN ACT SETTING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN, AND FOR OTHER PURPOSES”"
+    },
+    {
      "number": "HB08476",
      "ra": "12325",
      "title": "AN ACT EXPANDING THE COVERAGE OF THE TERTIARY EDUCATION SUBSIDY, AMENDING FOR THE PURPOSE REPUBLIC ACT NO. 10931, OTHERWISE KNOWN AS THE “UNIVERSAL ACCESS TO QUALITY TERTIARY EDUCATION ACT”, AND APPROPRIATING FUNDS THEREFOR"
@@ -17330,11 +17335,6 @@
      "number": "HB07301",
      "ra": "12320",
      "title": "AN ACT DECLARING THE MONTH OF APRIL EVERY YEAR AS THE \" PHILIPPINE VETERANS' MONTH \""
-    },
-    {
-     "number": "HB10971",
-     "ra": "12326",
-     "title": "AN ACT FIXING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN TO FIVE (5) YEARS, AMENDING REPUBLIC ACT NO. 12232 OR “AN ACT SETTING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN, AND FOR OTHER PURPOSES”"
     }
    ],
    "totalOnRecord": 307,
@@ -17439,14 +17439,14 @@
    "becameLaw": 2,
    "laws": [
     {
-     "number": "HB04058",
-     "ra": "12314",
-     "title": "AN ACT APPROPRIATING FUNDS FOR THE OPERATION OF THE GOVERNMENT OF THE REPUBLIC OF THE PHILIPPINES FROM JANUARY ONE TO DECEMBER THIRTY ONE, TWO THOUSAND AND TWENTY SIX"
-    },
-    {
      "number": "HB10971",
      "ra": "12326",
      "title": "AN ACT FIXING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN TO FIVE (5) YEARS, AMENDING REPUBLIC ACT NO. 12232 OR “AN ACT SETTING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN, AND FOR OTHER PURPOSES”"
+    },
+    {
+     "number": "HB04058",
+     "ra": "12314",
+     "title": "AN ACT APPROPRIATING FUNDS FOR THE OPERATION OF THE GOVERNMENT OF THE REPUBLIC OF THE PHILIPPINES FROM JANUARY ONE TO DECEMBER THIRTY ONE, TWO THOUSAND AND TWENTY SIX"
     }
    ],
    "totalOnRecord": 524,
@@ -17841,11 +17841,11 @@
      "count": 3
     },
     {
-     "label": "Public Order and Safety",
+     "label": "Appropriations and Public Finance",
      "count": 1
     },
     {
-     "label": "Government Administration",
+     "label": "Public Order and Safety",
      "count": 1
     }
    ],
@@ -17860,7 +17860,7 @@
      "count": 6
     },
     {
-     "name": "SUFFRAGE AND ELECTORAL REFORMS",
+     "name": "APPROPRIATIONS",
      "count": 2
     }
    ]
@@ -18306,11 +18306,11 @@
    ],
    "committees": [
     {
-     "name": "HEALTH",
+     "name": "WAYS AND MEANS",
      "count": 11
     },
     {
-     "name": "WAYS AND MEANS",
+     "name": "HEALTH",
      "count": 11
     },
     {
@@ -18418,6 +18418,11 @@
    "becameLaw": 4,
    "laws": [
     {
+     "number": "HB10971",
+     "ra": "12326",
+     "title": "AN ACT FIXING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN TO FIVE (5) YEARS, AMENDING REPUBLIC ACT NO. 12232 OR “AN ACT SETTING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN, AND FOR OTHER PURPOSES”"
+    },
+    {
      "number": "HB08476",
      "ra": "12325",
      "title": "AN ACT EXPANDING THE COVERAGE OF THE TERTIARY EDUCATION SUBSIDY, AMENDING FOR THE PURPOSE REPUBLIC ACT NO. 10931, OTHERWISE KNOWN AS THE “UNIVERSAL ACCESS TO QUALITY TERTIARY EDUCATION ACT”, AND APPROPRIATING FUNDS THEREFOR"
@@ -18431,11 +18436,6 @@
      "number": "HB04058",
      "ra": "12314",
      "title": "AN ACT APPROPRIATING FUNDS FOR THE OPERATION OF THE GOVERNMENT OF THE REPUBLIC OF THE PHILIPPINES FROM JANUARY ONE TO DECEMBER THIRTY ONE, TWO THOUSAND AND TWENTY SIX"
-    },
-    {
-     "number": "HB10971",
-     "ra": "12326",
-     "title": "AN ACT FIXING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN TO FIVE (5) YEARS, AMENDING REPUBLIC ACT NO. 12232 OR “AN ACT SETTING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN, AND FOR OTHER PURPOSES”"
     }
    ],
    "totalOnRecord": 80,
@@ -18464,13 +18464,8 @@
    ],
    "coAuthors": [
     {
-     "id": "01K5ST48V23Z03RH92P07508BQ",
-     "name": "Marcelino Libanan",
-     "count": 2
-    },
-    {
-     "id": "01K5ST4F1YJ9GQB6FM4M3RNGMZ",
-     "name": "Stephen James Tan",
+     "id": "01K5ST44MXKET71MSHY245P1EW",
+     "name": "Niko Raul Daza",
      "count": 2
     },
     {
@@ -18479,8 +18474,13 @@
      "count": 2
     },
     {
-     "id": "01K5ST44MXKET71MSHY245P1EW",
-     "name": "Niko Raul Daza",
+     "id": "01K5ST4F1YJ9GQB6FM4M3RNGMZ",
+     "name": "Stephen James Tan",
+     "count": 2
+    },
+    {
+     "id": "01K5ST48V23Z03RH92P07508BQ",
+     "name": "Marcelino Libanan",
      "count": 2
     }
    ],
@@ -18725,11 +18725,11 @@
      "count": 5
     },
     {
-     "label": "Public Works and Infrastructure",
+     "label": "Local Government",
      "count": 3
     },
     {
-     "label": "Public Order and Safety",
+     "label": "Public Works and Infrastructure",
      "count": 3
     }
    ],
@@ -18893,11 +18893,11 @@
      "count": 9
     },
     {
-     "label": "Social Welfare",
+     "label": "Public Works and Infrastructure",
      "count": 7
     },
     {
-     "label": "Public Works and Infrastructure",
+     "label": "Social Welfare",
      "count": 7
     },
     {
@@ -18916,7 +18916,7 @@
      "count": 7
     },
     {
-     "name": "LOCAL GOVERNMENT",
+     "name": "HEALTH",
      "count": 5
     }
    ]
@@ -18963,7 +18963,7 @@
      "count": 7
     },
     {
-     "label": "Human Rights",
+     "label": "Health",
      "count": 5
     }
    ],
@@ -19110,11 +19110,11 @@
      "count": 3
     },
     {
-     "label": "Energy",
+     "label": "Constitutional and Electoral Matters",
      "count": 2
     },
     {
-     "label": "Constitutional and Electoral Matters",
+     "label": "Energy",
      "count": 2
     }
    ],
@@ -19129,7 +19129,7 @@
      "count": 2
     },
     {
-     "name": "HIGHER AND TECHNICAL EDUCATION",
+     "name": "APPROPRIATIONS",
      "count": 2
     }
    ]
@@ -19429,14 +19429,14 @@
    "becameLaw": 2,
    "laws": [
     {
-     "number": "HB04745",
-     "ra": "12321",
-     "title": "AN ACT ESTABLISHING PUBLIC BASIC EDUCATION SCHOOLS IN GEOGRAPHICALLY ISOLATED AND DISADVANTAGED AND CONFLICT-AFFECTED AREAS, PROVIDING ACCESS ROADS LEADING TO LAST MILE SCHOOLS, AND APPROPRIATING FUNDS THEREFOR"
-    },
-    {
      "number": "HB10971",
      "ra": "12326",
      "title": "AN ACT FIXING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN TO FIVE (5) YEARS, AMENDING REPUBLIC ACT NO. 12232 OR “AN ACT SETTING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN, AND FOR OTHER PURPOSES”"
+    },
+    {
+     "number": "HB04745",
+     "ra": "12321",
+     "title": "AN ACT ESTABLISHING PUBLIC BASIC EDUCATION SCHOOLS IN GEOGRAPHICALLY ISOLATED AND DISADVANTAGED AND CONFLICT-AFFECTED AREAS, PROVIDING ACCESS ROADS LEADING TO LAST MILE SCHOOLS, AND APPROPRIATING FUNDS THEREFOR"
     }
    ],
    "totalOnRecord": 71,
@@ -19529,11 +19529,11 @@
      "count": 9
     },
     {
-     "label": "Environment and Natural Resources",
+     "label": "Culture, Arts and Heritage",
      "count": 3
     },
     {
-     "label": "Culture, Arts and Heritage",
+     "label": "Environment and Natural Resources",
      "count": 3
     },
     {
@@ -19558,7 +19558,7 @@
      "count": 11
     },
     {
-     "name": "HIGHER AND TECHNICAL EDUCATION",
+     "name": "APPROPRIATIONS",
      "count": 2
     }
    ]
@@ -19750,11 +19750,11 @@
    ],
    "committees": [
     {
-     "name": "HEALTH",
+     "name": "BASIC EDUCATION AND CULTURE",
      "count": 15
     },
     {
-     "name": "BASIC EDUCATION AND CULTURE",
+     "name": "HEALTH",
      "count": 15
     },
     {
@@ -19811,7 +19811,7 @@
      "count": 4
     },
     {
-     "label": "Public Works and Infrastructure",
+     "label": "Taxation",
      "count": 3
     }
    ],
@@ -20591,6 +20591,11 @@
    "becameLaw": 4,
    "laws": [
     {
+     "number": "HB10971",
+     "ra": "12326",
+     "title": "AN ACT FIXING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN TO FIVE (5) YEARS, AMENDING REPUBLIC ACT NO. 12232 OR “AN ACT SETTING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN, AND FOR OTHER PURPOSES”"
+    },
+    {
      "number": "HB08476",
      "ra": "12325",
      "title": "AN ACT EXPANDING THE COVERAGE OF THE TERTIARY EDUCATION SUBSIDY, AMENDING FOR THE PURPOSE REPUBLIC ACT NO. 10931, OTHERWISE KNOWN AS THE “UNIVERSAL ACCESS TO QUALITY TERTIARY EDUCATION ACT”, AND APPROPRIATING FUNDS THEREFOR"
@@ -20604,11 +20609,6 @@
      "number": "HB04745",
      "ra": "12321",
      "title": "AN ACT ESTABLISHING PUBLIC BASIC EDUCATION SCHOOLS IN GEOGRAPHICALLY ISOLATED AND DISADVANTAGED AND CONFLICT-AFFECTED AREAS, PROVIDING ACCESS ROADS LEADING TO LAST MILE SCHOOLS, AND APPROPRIATING FUNDS THEREFOR"
-    },
-    {
-     "number": "HB10971",
-     "ra": "12326",
-     "title": "AN ACT FIXING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN TO FIVE (5) YEARS, AMENDING REPUBLIC ACT NO. 12232 OR “AN ACT SETTING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN, AND FOR OTHER PURPOSES”"
     }
    ],
    "totalOnRecord": 180,
@@ -20627,11 +20627,11 @@
      "count": 11
     },
     {
-     "label": "Agriculture and Fisheries",
+     "label": "Environment and Natural Resources",
      "count": 11
     },
     {
-     "label": "Environment and Natural Resources",
+     "label": "Agriculture and Fisheries",
      "count": 11
     }
    ],
@@ -20930,14 +20930,14 @@
    "becameLaw": 2,
    "laws": [
     {
-     "number": "HB04745",
-     "ra": "12321",
-     "title": "AN ACT ESTABLISHING PUBLIC BASIC EDUCATION SCHOOLS IN GEOGRAPHICALLY ISOLATED AND DISADVANTAGED AND CONFLICT-AFFECTED AREAS, PROVIDING ACCESS ROADS LEADING TO LAST MILE SCHOOLS, AND APPROPRIATING FUNDS THEREFOR"
-    },
-    {
      "number": "HB10971",
      "ra": "12326",
      "title": "AN ACT FIXING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN TO FIVE (5) YEARS, AMENDING REPUBLIC ACT NO. 12232 OR “AN ACT SETTING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN, AND FOR OTHER PURPOSES”"
+    },
+    {
+     "number": "HB04745",
+     "ra": "12321",
+     "title": "AN ACT ESTABLISHING PUBLIC BASIC EDUCATION SCHOOLS IN GEOGRAPHICALLY ISOLATED AND DISADVANTAGED AND CONFLICT-AFFECTED AREAS, PROVIDING ACCESS ROADS LEADING TO LAST MILE SCHOOLS, AND APPROPRIATING FUNDS THEREFOR"
     }
    ],
    "totalOnRecord": 1040,
@@ -21122,6 +21122,11 @@
    "becameLaw": 5,
    "laws": [
     {
+     "number": "HB10971",
+     "ra": "12326",
+     "title": "AN ACT FIXING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN TO FIVE (5) YEARS, AMENDING REPUBLIC ACT NO. 12232 OR “AN ACT SETTING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN, AND FOR OTHER PURPOSES”"
+    },
+    {
      "number": "HB08476",
      "ra": "12325",
      "title": "AN ACT EXPANDING THE COVERAGE OF THE TERTIARY EDUCATION SUBSIDY, AMENDING FOR THE PURPOSE REPUBLIC ACT NO. 10931, OTHERWISE KNOWN AS THE “UNIVERSAL ACCESS TO QUALITY TERTIARY EDUCATION ACT”, AND APPROPRIATING FUNDS THEREFOR"
@@ -21140,11 +21145,6 @@
      "number": "HB04058",
      "ra": "12314",
      "title": "AN ACT APPROPRIATING FUNDS FOR THE OPERATION OF THE GOVERNMENT OF THE REPUBLIC OF THE PHILIPPINES FROM JANUARY ONE TO DECEMBER THIRTY ONE, TWO THOUSAND AND TWENTY SIX"
-    },
-    {
-     "number": "HB10971",
-     "ra": "12326",
-     "title": "AN ACT FIXING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN TO FIVE (5) YEARS, AMENDING REPUBLIC ACT NO. 12232 OR “AN ACT SETTING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN, AND FOR OTHER PURPOSES”"
     }
    ],
    "totalOnRecord": 264,
@@ -21870,7 +21870,7 @@
      "count": 2
     },
     {
-     "name": "PUBLIC INFORMATION",
+     "name": "INFORMATION AND COMMUNICATIONS TECHNOLOGY",
      "count": 2
     }
    ]
@@ -21980,6 +21980,10 @@
      "count": 13
     },
     {
+     "label": "Energy",
+     "count": 1
+    },
+    {
      "label": "Public Order and Safety",
      "count": 1
     },
@@ -21989,10 +21993,6 @@
     },
     {
      "label": "Environment and Natural Resources",
-     "count": 1
-    },
-    {
-     "label": "Constitutional and Electoral Matters",
      "count": 1
     }
    ],
@@ -22007,7 +22007,7 @@
      "count": 1
     },
     {
-     "name": "REVISION OF LAWS",
+     "name": "AD HOC COMMITTEE ON LEGISLATIVE ENERGY ACTION AND DEVELOPMENT (LEAD)",
      "count": 1
     }
    ]
@@ -22034,11 +22034,11 @@
    "congressesServed": 1,
    "topTopics": [
     {
-     "label": "Public Works and Infrastructure",
+     "label": "Energy",
      "count": 5
     },
     {
-     "label": "Energy",
+     "label": "Public Works and Infrastructure",
      "count": 5
     },
     {
@@ -22089,14 +22089,14 @@
    "becameLaw": 2,
    "laws": [
     {
-     "number": "HB08476",
-     "ra": "12325",
-     "title": "AN ACT EXPANDING THE COVERAGE OF THE TERTIARY EDUCATION SUBSIDY, AMENDING FOR THE PURPOSE REPUBLIC ACT NO. 10931, OTHERWISE KNOWN AS THE “UNIVERSAL ACCESS TO QUALITY TERTIARY EDUCATION ACT”, AND APPROPRIATING FUNDS THEREFOR"
-    },
-    {
      "number": "HB10971",
      "ra": "12326",
      "title": "AN ACT FIXING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN TO FIVE (5) YEARS, AMENDING REPUBLIC ACT NO. 12232 OR “AN ACT SETTING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN, AND FOR OTHER PURPOSES”"
+    },
+    {
+     "number": "HB08476",
+     "ra": "12325",
+     "title": "AN ACT EXPANDING THE COVERAGE OF THE TERTIARY EDUCATION SUBSIDY, AMENDING FOR THE PURPOSE REPUBLIC ACT NO. 10931, OTHERWISE KNOWN AS THE “UNIVERSAL ACCESS TO QUALITY TERTIARY EDUCATION ACT”, AND APPROPRIATING FUNDS THEREFOR"
     }
    ],
    "totalOnRecord": 50,
@@ -22692,19 +22692,19 @@
      "count": 3
     },
     {
+     "label": "Appropriations and Public Finance",
+     "count": 1
+    },
+    {
      "label": "Education",
      "count": 1
     },
     {
-     "label": "Public Works and Infrastructure",
+     "label": "Information and Communications Technology",
      "count": 1
     },
     {
      "label": "Environment and Natural Resources",
-     "count": 1
-    },
-    {
-     "label": "Appropriations and Public Finance",
      "count": 1
     }
    ],
@@ -22941,7 +22941,7 @@
      "count": 3
     },
     {
-     "label": "Health",
+     "label": "Government Administration",
      "count": 3
     }
    ],
@@ -23306,14 +23306,14 @@
    "becameLaw": 2,
    "laws": [
     {
-     "number": "HB08418",
-     "ra": "12316",
-     "title": "AN ACT AUTHORIZING THE PRESIDENT OF THE PHILIPPINES TO SUSPEND OR REDUCE THE EXCISE TAXES ON PETROLEUM PRODUCTS DURING NATIONAL OR GLOBAL ECONOMIC EMERGENCIES, AMENDING FOR THE PURPOSE THE NATIONAL INTERNAL REVENUE CODE OF 1997, AS AMENDED"
-    },
-    {
      "number": "HB10971",
      "ra": "12326",
      "title": "AN ACT FIXING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN TO FIVE (5) YEARS, AMENDING REPUBLIC ACT NO. 12232 OR “AN ACT SETTING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN, AND FOR OTHER PURPOSES”"
+    },
+    {
+     "number": "HB08418",
+     "ra": "12316",
+     "title": "AN ACT AUTHORIZING THE PRESIDENT OF THE PHILIPPINES TO SUSPEND OR REDUCE THE EXCISE TAXES ON PETROLEUM PRODUCTS DURING NATIONAL OR GLOBAL ECONOMIC EMERGENCIES, AMENDING FOR THE PURPOSE THE NATIONAL INTERNAL REVENUE CODE OF 1997, AS AMENDED"
     }
    ],
    "totalOnRecord": 162,
@@ -23553,6 +23553,10 @@
      "count": 7
     },
     {
+     "label": "Local Government",
+     "count": 2
+    },
+    {
      "label": "Public Works and Infrastructure",
      "count": 2
     },
@@ -23562,10 +23566,6 @@
     },
     {
      "label": "Social Welfare",
-     "count": 2
-    },
-    {
-     "label": "Local Government",
      "count": 2
     }
    ],
@@ -23874,16 +23874,6 @@
      "count": 9
     },
     {
-     "id": "01K5ST48V23Z03RH92P07508BQ",
-     "name": "Marcelino Libanan",
-     "count": 2
-    },
-    {
-     "id": "01K5ST47H2GA70DPYFRAM1RAPZ",
-     "name": "Christopher Sheen Gonzales",
-     "count": 2
-    },
-    {
      "id": "01K5ST44MXKET71MSHY245P1EW",
      "name": "Niko Raul Daza",
      "count": 2
@@ -23891,6 +23881,16 @@
     {
      "id": "01K5ST4AVJMS7XJKANJCEP032P",
      "name": "Edwin Marino Ongchuan",
+     "count": 2
+    },
+    {
+     "id": "01K5ST48V23Z03RH92P07508BQ",
+     "name": "Marcelino Libanan",
+     "count": 2
+    },
+    {
+     "id": "01K5ST47H2GA70DPYFRAM1RAPZ",
+     "name": "Christopher Sheen Gonzales",
      "count": 2
     }
    ],
@@ -24026,16 +24026,6 @@
      "count": 9
     },
     {
-     "id": "01K5ST48V23Z03RH92P07508BQ",
-     "name": "Marcelino Libanan",
-     "count": 2
-    },
-    {
-     "id": "01K5ST47H2GA70DPYFRAM1RAPZ",
-     "name": "Christopher Sheen Gonzales",
-     "count": 2
-    },
-    {
      "id": "01K5ST44MXKET71MSHY245P1EW",
      "name": "Niko Raul Daza",
      "count": 2
@@ -24043,6 +24033,16 @@
     {
      "id": "01K5ST4AVJMS7XJKANJCEP032P",
      "name": "Edwin Marino Ongchuan",
+     "count": 2
+    },
+    {
+     "id": "01K5ST48V23Z03RH92P07508BQ",
+     "name": "Marcelino Libanan",
+     "count": 2
+    },
+    {
+     "id": "01K5ST47H2GA70DPYFRAM1RAPZ",
+     "name": "Christopher Sheen Gonzales",
      "count": 2
     }
    ],
@@ -24056,7 +24056,7 @@
      "count": 6
     },
     {
-     "name": "PUBLIC WORKS AND HIGHWAYS",
+     "name": "ENERGY",
      "count": 2
     }
    ]
@@ -24097,19 +24097,19 @@
      "count": 3
     },
     {
-     "label": "Taxation",
-     "count": 2
-    },
-    {
      "label": "Energy",
      "count": 2
     },
     {
-     "label": "Health",
+     "label": "Taxation",
+     "count": 2
+    },
+    {
+     "label": "Appropriations and Public Finance",
      "count": 1
     },
     {
-     "label": "Public Order and Safety",
+     "label": "Health",
      "count": 1
     }
    ],
@@ -24332,6 +24332,11 @@
    "becameLaw": 3,
    "laws": [
     {
+     "number": "HB10971",
+     "ra": "12326",
+     "title": "AN ACT FIXING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN TO FIVE (5) YEARS, AMENDING REPUBLIC ACT NO. 12232 OR “AN ACT SETTING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN, AND FOR OTHER PURPOSES”"
+    },
+    {
      "number": "HB08476",
      "ra": "12325",
      "title": "AN ACT EXPANDING THE COVERAGE OF THE TERTIARY EDUCATION SUBSIDY, AMENDING FOR THE PURPOSE REPUBLIC ACT NO. 10931, OTHERWISE KNOWN AS THE “UNIVERSAL ACCESS TO QUALITY TERTIARY EDUCATION ACT”, AND APPROPRIATING FUNDS THEREFOR"
@@ -24340,11 +24345,6 @@
      "number": "HB04058",
      "ra": "12314",
      "title": "AN ACT APPROPRIATING FUNDS FOR THE OPERATION OF THE GOVERNMENT OF THE REPUBLIC OF THE PHILIPPINES FROM JANUARY ONE TO DECEMBER THIRTY ONE, TWO THOUSAND AND TWENTY SIX"
-    },
-    {
-     "number": "HB10971",
-     "ra": "12326",
-     "title": "AN ACT FIXING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN TO FIVE (5) YEARS, AMENDING REPUBLIC ACT NO. 12232 OR “AN ACT SETTING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN, AND FOR OTHER PURPOSES”"
     }
    ],
    "totalOnRecord": 455,
@@ -24367,7 +24367,7 @@
      "count": 3
     },
     {
-     "label": "Public Works and Infrastructure",
+     "label": "Public Order and Safety",
      "count": 3
     }
    ],
@@ -25017,7 +25017,7 @@
      "count": 10
     },
     {
-     "label": "Public Order and Safety",
+     "label": "Government Administration",
      "count": 7
     }
    ],
@@ -25378,11 +25378,11 @@
      "count": 3
     },
     {
-     "label": "Public Works and Infrastructure",
+     "label": "Social Welfare",
      "count": 1
     },
     {
-     "label": "Social Welfare",
+     "label": "Public Works and Infrastructure",
      "count": 1
     }
    ],
@@ -25413,7 +25413,7 @@
      "count": 3
     },
     {
-     "name": "CIVIL SERVICE AND PROFESSIONAL REGULATION",
+     "name": "AD HOC COMMITTEE ON LEGISLATIVE ENERGY ACTION AND DEVELOPMENT (LEAD)",
      "count": 1
     }
    ]
@@ -25694,6 +25694,11 @@
    "becameLaw": 3,
    "laws": [
     {
+     "number": "HB10971",
+     "ra": "12326",
+     "title": "AN ACT FIXING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN TO FIVE (5) YEARS, AMENDING REPUBLIC ACT NO. 12232 OR “AN ACT SETTING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN, AND FOR OTHER PURPOSES”"
+    },
+    {
      "number": "HB08476",
      "ra": "12325",
      "title": "AN ACT EXPANDING THE COVERAGE OF THE TERTIARY EDUCATION SUBSIDY, AMENDING FOR THE PURPOSE REPUBLIC ACT NO. 10931, OTHERWISE KNOWN AS THE “UNIVERSAL ACCESS TO QUALITY TERTIARY EDUCATION ACT”, AND APPROPRIATING FUNDS THEREFOR"
@@ -25702,11 +25707,6 @@
      "number": "HB04058",
      "ra": "12314",
      "title": "AN ACT APPROPRIATING FUNDS FOR THE OPERATION OF THE GOVERNMENT OF THE REPUBLIC OF THE PHILIPPINES FROM JANUARY ONE TO DECEMBER THIRTY ONE, TWO THOUSAND AND TWENTY SIX"
-    },
-    {
-     "number": "HB10971",
-     "ra": "12326",
-     "title": "AN ACT FIXING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN TO FIVE (5) YEARS, AMENDING REPUBLIC ACT NO. 12232 OR “AN ACT SETTING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN, AND FOR OTHER PURPOSES”"
     }
    ],
    "totalOnRecord": 17,
@@ -25740,11 +25740,11 @@
      "count": 2
     },
     {
-     "name": "SUFFRAGE AND ELECTORAL REFORMS",
+     "name": "APPROPRIATIONS",
      "count": 2
     },
     {
-     "name": "HIGHER AND TECHNICAL EDUCATION",
+     "name": "SUFFRAGE AND ELECTORAL REFORMS",
      "count": 2
     }
    ]
@@ -25875,14 +25875,14 @@
    "becameLaw": 2,
    "laws": [
     {
-     "number": "HB04745",
-     "ra": "12321",
-     "title": "AN ACT ESTABLISHING PUBLIC BASIC EDUCATION SCHOOLS IN GEOGRAPHICALLY ISOLATED AND DISADVANTAGED AND CONFLICT-AFFECTED AREAS, PROVIDING ACCESS ROADS LEADING TO LAST MILE SCHOOLS, AND APPROPRIATING FUNDS THEREFOR"
-    },
-    {
      "number": "HB10971",
      "ra": "12326",
      "title": "AN ACT FIXING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN TO FIVE (5) YEARS, AMENDING REPUBLIC ACT NO. 12232 OR “AN ACT SETTING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN, AND FOR OTHER PURPOSES”"
+    },
+    {
+     "number": "HB04745",
+     "ra": "12321",
+     "title": "AN ACT ESTABLISHING PUBLIC BASIC EDUCATION SCHOOLS IN GEOGRAPHICALLY ISOLATED AND DISADVANTAGED AND CONFLICT-AFFECTED AREAS, PROVIDING ACCESS ROADS LEADING TO LAST MILE SCHOOLS, AND APPROPRIATING FUNDS THEREFOR"
     }
    ],
    "totalOnRecord": 884,
@@ -25960,14 +25960,14 @@
    "becameLaw": 2,
    "laws": [
     {
-     "number": "HB04058",
-     "ra": "12314",
-     "title": "AN ACT APPROPRIATING FUNDS FOR THE OPERATION OF THE GOVERNMENT OF THE REPUBLIC OF THE PHILIPPINES FROM JANUARY ONE TO DECEMBER THIRTY ONE, TWO THOUSAND AND TWENTY SIX"
-    },
-    {
      "number": "HB10971",
      "ra": "12326",
      "title": "AN ACT FIXING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN TO FIVE (5) YEARS, AMENDING REPUBLIC ACT NO. 12232 OR “AN ACT SETTING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN, AND FOR OTHER PURPOSES”"
+    },
+    {
+     "number": "HB04058",
+     "ra": "12314",
+     "title": "AN ACT APPROPRIATING FUNDS FOR THE OPERATION OF THE GOVERNMENT OF THE REPUBLIC OF THE PHILIPPINES FROM JANUARY ONE TO DECEMBER THIRTY ONE, TWO THOUSAND AND TWENTY SIX"
     }
    ],
    "totalOnRecord": 206,
@@ -25990,7 +25990,7 @@
      "count": 2
     },
     {
-     "label": "Public Order and Safety",
+     "label": "Appropriations and Public Finance",
      "count": 1
     }
    ],
@@ -26129,11 +26129,11 @@
      "count": 6
     },
     {
-     "label": "Public Order and Safety",
+     "label": "Energy",
      "count": 5
     },
     {
-     "label": "Energy",
+     "label": "Public Order and Safety",
      "count": 5
     },
     {
@@ -26153,6 +26153,11 @@
      "count": 4
     },
     {
+     "id": "01K5ST433EAJKVHNG8GRWA0TKT",
+     "name": "Carl Nicolas Cari",
+     "count": 2
+    },
+    {
      "id": "01K5ST43KRYJ7VW795V7SZCC9Z",
      "name": "Percival Cendaña",
      "count": 2
@@ -26160,11 +26165,6 @@
     {
      "id": "01K5ST41CD3MBD3DVHRR59MQNP",
      "name": "Arlene Bag-Ao",
-     "count": 2
-    },
-    {
-     "id": "01K5ST4HC2ZN42AV18RRAYW8ZS",
-     "name": "Audrey Kay Zubiri",
      "count": 2
     }
    ],
@@ -26202,6 +26202,11 @@
    "becameLaw": 4,
    "laws": [
     {
+     "number": "HB10971",
+     "ra": "12326",
+     "title": "AN ACT FIXING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN TO FIVE (5) YEARS, AMENDING REPUBLIC ACT NO. 12232 OR “AN ACT SETTING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN, AND FOR OTHER PURPOSES”"
+    },
+    {
      "number": "HB08476",
      "ra": "12325",
      "title": "AN ACT EXPANDING THE COVERAGE OF THE TERTIARY EDUCATION SUBSIDY, AMENDING FOR THE PURPOSE REPUBLIC ACT NO. 10931, OTHERWISE KNOWN AS THE “UNIVERSAL ACCESS TO QUALITY TERTIARY EDUCATION ACT”, AND APPROPRIATING FUNDS THEREFOR"
@@ -26215,11 +26220,6 @@
      "number": "HB04745",
      "ra": "12321",
      "title": "AN ACT ESTABLISHING PUBLIC BASIC EDUCATION SCHOOLS IN GEOGRAPHICALLY ISOLATED AND DISADVANTAGED AND CONFLICT-AFFECTED AREAS, PROVIDING ACCESS ROADS LEADING TO LAST MILE SCHOOLS, AND APPROPRIATING FUNDS THEREFOR"
-    },
-    {
-     "number": "HB10971",
-     "ra": "12326",
-     "title": "AN ACT FIXING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN TO FIVE (5) YEARS, AMENDING REPUBLIC ACT NO. 12232 OR “AN ACT SETTING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN, AND FOR OTHER PURPOSES”"
     }
    ],
    "totalOnRecord": 79,
@@ -26285,14 +26285,14 @@
    "becameLaw": 2,
    "laws": [
     {
-     "number": "HB08418",
-     "ra": "12316",
-     "title": "AN ACT AUTHORIZING THE PRESIDENT OF THE PHILIPPINES TO SUSPEND OR REDUCE THE EXCISE TAXES ON PETROLEUM PRODUCTS DURING NATIONAL OR GLOBAL ECONOMIC EMERGENCIES, AMENDING FOR THE PURPOSE THE NATIONAL INTERNAL REVENUE CODE OF 1997, AS AMENDED"
-    },
-    {
      "number": "HB10971",
      "ra": "12326",
      "title": "AN ACT FIXING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN TO FIVE (5) YEARS, AMENDING REPUBLIC ACT NO. 12232 OR “AN ACT SETTING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN, AND FOR OTHER PURPOSES”"
+    },
+    {
+     "number": "HB08418",
+     "ra": "12316",
+     "title": "AN ACT AUTHORIZING THE PRESIDENT OF THE PHILIPPINES TO SUSPEND OR REDUCE THE EXCISE TAXES ON PETROLEUM PRODUCTS DURING NATIONAL OR GLOBAL ECONOMIC EMERGENCIES, AMENDING FOR THE PURPOSE THE NATIONAL INTERNAL REVENUE CODE OF 1997, AS AMENDED"
     }
    ],
    "totalOnRecord": 148,
@@ -26708,11 +26708,11 @@
      "count": 14
     },
     {
-     "label": "Public Order and Safety",
+     "label": "Social Welfare",
      "count": 9
     },
     {
-     "label": "Social Welfare",
+     "label": "Public Order and Safety",
      "count": 9
     }
    ],
@@ -26895,14 +26895,14 @@
    "becameLaw": 2,
    "laws": [
     {
-     "number": "HB04058",
-     "ra": "12314",
-     "title": "AN ACT APPROPRIATING FUNDS FOR THE OPERATION OF THE GOVERNMENT OF THE REPUBLIC OF THE PHILIPPINES FROM JANUARY ONE TO DECEMBER THIRTY ONE, TWO THOUSAND AND TWENTY SIX"
-    },
-    {
      "number": "HB10971",
      "ra": "12326",
      "title": "AN ACT FIXING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN TO FIVE (5) YEARS, AMENDING REPUBLIC ACT NO. 12232 OR “AN ACT SETTING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN, AND FOR OTHER PURPOSES”"
+    },
+    {
+     "number": "HB04058",
+     "ra": "12314",
+     "title": "AN ACT APPROPRIATING FUNDS FOR THE OPERATION OF THE GOVERNMENT OF THE REPUBLIC OF THE PHILIPPINES FROM JANUARY ONE TO DECEMBER THIRTY ONE, TWO THOUSAND AND TWENTY SIX"
     }
    ],
    "totalOnRecord": 30,
@@ -27262,7 +27262,7 @@
      "count": 8
     },
     {
-     "name": "OVERSEAS WORKERS AFFAIRS",
+     "name": "LABOR AND EMPLOYMENT",
      "count": 7
     }
    ]
@@ -27815,7 +27815,7 @@
      "count": 2
     },
     {
-     "label": "Social Welfare",
+     "label": "Appropriations and Public Finance",
      "count": 1
     }
    ],
