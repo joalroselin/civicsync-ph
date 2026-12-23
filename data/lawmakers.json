@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T23:31:27.656Z",
+ "generatedAt": "2026-12-23T23:29:54.149Z",
  "congress": 20,
  "billsScanned": 14146,
  "members": [
@@ -1244,11 +1244,11 @@
      "count": 1
     },
     {
-     "label": "Human Rights",
+     "label": "Local Government",
      "count": 1
     },
     {
-     "label": "Local Government",
+     "label": "Human Rights",
      "count": 1
     }
    ],
@@ -1263,7 +1263,7 @@
      "count": 1
     },
     {
-     "name": "INFORMATION AND COMMUNICATIONS TECHNOLOGY",
+     "name": "LOCAL GOVERNMENT",
      "count": 1
     }
    ]
@@ -1336,7 +1336,7 @@
      "count": 2
     },
     {
-     "name": "SOCIAL SERVICES",
+     "name": "LOCAL GOVERNMENT",
      "count": 2
     }
    ]
@@ -1693,13 +1693,13 @@
      "count": 3
     },
     {
-     "id": "01K5ST45SJJQDQ75QYYW6WDX84",
-     "name": "Edgar Erice",
+     "id": "01K5ST41CD3MBD3DVHRR59MQNP",
+     "name": "Arlene Bag-Ao",
      "count": 2
     },
     {
-     "id": "01K5ST41CD3MBD3DVHRR59MQNP",
-     "name": "Arlene Bag-Ao",
+     "id": "01K5ST48HXZ73WMJFRQB9801SA",
+     "name": "Cielo Lagman",
      "count": 2
     }
    ],
@@ -1980,11 +1980,11 @@
      "count": 3
     },
     {
-     "label": "Energy",
+     "label": "Health",
      "count": 2
     },
     {
-     "label": "Health",
+     "label": "Energy",
      "count": 2
     },
     {
@@ -2278,15 +2278,15 @@
      "count": 8
     },
     {
-     "label": "Energy",
-     "count": 4
-    },
-    {
      "label": "Public Works and Infrastructure",
      "count": 4
     },
     {
      "label": "Environment and Natural Resources",
+     "count": 4
+    },
+    {
+     "label": "Energy",
      "count": 4
     },
     {
@@ -2458,11 +2458,11 @@
      "count": 1
     },
     {
-     "label": "Culture, Arts and Heritage",
+     "label": "Local Government",
      "count": 1
     },
     {
-     "label": "Local Government",
+     "label": "Culture, Arts and Heritage",
      "count": 1
     }
    ],
@@ -4872,7 +4872,7 @@
      "count": 2
     },
     {
-     "label": "Culture, Arts and Heritage",
+     "label": "Human Rights",
      "count": 1
     }
    ],
@@ -7693,7 +7693,7 @@
      "count": 2
     },
     {
-     "label": "Energy",
+     "label": "Public Order and Safety",
      "count": 2
     }
    ],
@@ -8109,11 +8109,11 @@
      "count": 4
     },
     {
-     "label": "Energy",
+     "label": "Taxation",
      "count": 3
     },
     {
-     "label": "Taxation",
+     "label": "Energy",
      "count": 3
     }
    ],
@@ -8201,7 +8201,7 @@
      "count": 1
     },
     {
-     "label": "Taxation",
+     "label": "Constitutional and Electoral Matters",
      "count": 1
     }
    ],
@@ -8277,7 +8277,7 @@
      "count": 3
     },
     {
-     "label": "Energy",
+     "label": "Education",
      "count": 3
     }
    ],
@@ -8349,11 +8349,11 @@
    ],
    "committees": [
     {
-     "name": "REVISION OF LAWS",
+     "name": "AQUACULTURE AND FISHERIES RESOURCES",
      "count": 2
     },
     {
-     "name": "AQUACULTURE AND FISHERIES RESOURCES",
+     "name": "REVISION OF LAWS",
      "count": 2
     },
     {
@@ -9295,6 +9295,11 @@
      "count": 3
     },
     {
+     "id": "01K5ST48HXZ73WMJFRQB9801SA",
+     "name": "Cielo Lagman",
+     "count": 2
+    },
+    {
      "id": "01K5ST40MTJ5DQC88TGTFJJYM9",
      "name": "Adrian Michael Amatong",
      "count": 2
@@ -9302,11 +9307,6 @@
     {
      "id": "01K5ST46HA4JNANCY88PHMK2Z9",
      "name": "Jaime Fresnedi",
-     "count": 2
-    },
-    {
-     "id": "01K5ST48HXZ73WMJFRQB9801SA",
-     "name": "Cielo Lagman",
      "count": 2
     }
    ],
@@ -9713,11 +9713,11 @@
      "count": 1
     },
     {
-     "label": "Health",
+     "label": "Constitutional and Electoral Matters",
      "count": 1
     },
     {
-     "label": "Constitutional and Electoral Matters",
+     "label": "Culture, Arts and Heritage",
      "count": 1
     }
    ],
@@ -13951,11 +13951,11 @@
      "count": 4
     },
     {
-     "label": "Public Works and Infrastructure",
+     "label": "Public Order and Safety",
      "count": 4
     },
     {
-     "label": "Public Order and Safety",
+     "label": "Public Works and Infrastructure",
      "count": 4
     },
     {
@@ -14598,11 +14598,11 @@
      "count": 6
     },
     {
-     "label": "Energy",
+     "label": "Public Works and Infrastructure",
      "count": 5
     },
     {
-     "label": "Public Works and Infrastructure",
+     "label": "Energy",
      "count": 5
     }
    ],
@@ -14765,7 +14765,7 @@
      "count": 1
     },
     {
-     "label": "Taxation",
+     "label": "Government Administration",
      "count": 1
     },
     {
@@ -14784,7 +14784,7 @@
      "count": 1
     },
     {
-     "name": "AD HOC COMMITTEE ON LEGISLATIVE ENERGY ACTION AND DEVELOPMENT (LEAD)",
+     "name": "SUFFRAGE AND ELECTORAL REFORMS",
      "count": 1
     }
    ]
@@ -15703,6 +15703,11 @@
      "title": "AN ACT FIXING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN TO FIVE (5) YEARS, AMENDING REPUBLIC ACT NO. 12232 OR “AN ACT SETTING THE TERM OF OFFICE OF BARANGAY OFFICIALS AND MEMBERS OF THE SANGGUNIANG KABATAAN, AND FOR OTHER PURPOSES”"
     },
     {
+     "number": "HB04745",
+     "ra": "12321",
+     "title": "AN ACT ESTABLISHING PUBLIC BASIC EDUCATION SCHOOLS IN GEOGRAPHICALLY ISOLATED AND DISADVANTAGED AND CONFLICT-AFFECTED AREAS, PROVIDING ACCESS ROADS LEADING TO LAST MILE SCHOOLS, AND APPROPRIATING FUNDS THEREFOR"
+    },
+    {
      "number": "HB06644",
      "ra": "12324",
      "title": "AN ACT GRANTING PHILIPPINE CITIZENSHIP TO MATTHEW JAMES RAMOS"
@@ -15721,11 +15726,6 @@
      "number": "HB06639",
      "ra": "12323",
      "title": "AN ACT GRANTING PHILIPPINE CITIZENSHIP TO BENNIE FRANCOIS BOATWRIGHT III"
-    },
-    {
-     "number": "HB04745",
-     "ra": "12321",
-     "title": "AN ACT ESTABLISHING PUBLIC BASIC EDUCATION SCHOOLS IN GEOGRAPHICALLY ISOLATED AND DISADVANTAGED AND CONFLICT-AFFECTED AREAS, PROVIDING ACCESS ROADS LEADING TO LAST MILE SCHOOLS, AND APPROPRIATING FUNDS THEREFOR"
     }
    ],
    "totalOnRecord": 461,
@@ -15920,11 +15920,6 @@
      "title": "AN ACT EXPANDING THE COVERAGE OF THE TERTIARY EDUCATION SUBSIDY, AMENDING FOR THE PURPOSE REPUBLIC ACT NO. 10931, OTHERWISE KNOWN AS THE “UNIVERSAL ACCESS TO QUALITY TERTIARY EDUCATION ACT”, AND APPROPRIATING FUNDS THEREFOR"
     },
     {
-     "number": "HB07301",
-     "ra": "12320",
-     "title": "AN ACT DECLARING THE MONTH OF APRIL EVERY YEAR AS THE \" PHILIPPINE VETERANS' MONTH \""
-    },
-    {
      "number": "HB04745",
      "ra": "12321",
      "title": "AN ACT ESTABLISHING PUBLIC BASIC EDUCATION SCHOOLS IN GEOGRAPHICALLY ISOLATED AND DISADVANTAGED AND CONFLICT-AFFECTED AREAS, PROVIDING ACCESS ROADS LEADING TO LAST MILE SCHOOLS, AND APPROPRIATING FUNDS THEREFOR"
@@ -15933,6 +15928,11 @@
      "number": "HB04058",
      "ra": "12314",
      "title": "AN ACT APPROPRIATING FUNDS FOR THE OPERATION OF THE GOVERNMENT OF THE REPUBLIC OF THE PHILIPPINES FROM JANUARY ONE TO DECEMBER THIRTY ONE, TWO THOUSAND AND TWENTY SIX"
+    },
+    {
+     "number": "HB07301",
+     "ra": "12320",
+     "title": "AN ACT DECLARING THE MONTH OF APRIL EVERY YEAR AS THE \" PHILIPPINE VETERANS' MONTH \""
     }
    ],
    "totalOnRecord": 495,
@@ -16748,15 +16748,15 @@
      "count": 5
     },
     {
-     "label": "Public Order and Safety",
-     "count": 2
-    },
-    {
-     "label": "Government Administration",
-     "count": 2
-    },
-    {
      "label": "Taxation",
+     "count": 2
+    },
+    {
+     "label": "Environment and Natural Resources",
+     "count": 2
+    },
+    {
+     "label": "Public Order and Safety",
      "count": 2
     }
    ],
@@ -16771,7 +16771,7 @@
      "count": 3
     },
     {
-     "name": "JUSTICE AND HUMAN RIGHTS",
+     "name": "WAYS AND MEANS",
      "count": 2
     }
    ]
@@ -18963,7 +18963,7 @@
      "count": 7
     },
     {
-     "label": "Health",
+     "label": "Human Rights",
      "count": 5
     }
    ],
@@ -21980,10 +21980,6 @@
      "count": 13
     },
     {
-     "label": "Energy",
-     "count": 1
-    },
-    {
      "label": "Public Order and Safety",
      "count": 1
     },
@@ -21993,6 +21989,10 @@
     },
     {
      "label": "Environment and Natural Resources",
+     "count": 1
+    },
+    {
+     "label": "Constitutional and Electoral Matters",
      "count": 1
     }
    ],
@@ -22007,7 +22007,7 @@
      "count": 1
     },
     {
-     "name": "AD HOC COMMITTEE ON LEGISLATIVE ENERGY ACTION AND DEVELOPMENT (LEAD)",
+     "name": "REVISION OF LAWS",
      "count": 1
     }
    ]
@@ -22034,11 +22034,11 @@
    "congressesServed": 1,
    "topTopics": [
     {
-     "label": "Energy",
+     "label": "Public Works and Infrastructure",
      "count": 5
     },
     {
-     "label": "Public Works and Infrastructure",
+     "label": "Energy",
      "count": 5
     },
     {
@@ -24919,14 +24919,14 @@
    "becameLaw": 2,
    "laws": [
     {
-     "number": "HB07301",
-     "ra": "12320",
-     "title": "AN ACT DECLARING THE MONTH OF APRIL EVERY YEAR AS THE \" PHILIPPINE VETERANS' MONTH \""
-    },
-    {
      "number": "HB04058",
      "ra": "12314",
      "title": "AN ACT APPROPRIATING FUNDS FOR THE OPERATION OF THE GOVERNMENT OF THE REPUBLIC OF THE PHILIPPINES FROM JANUARY ONE TO DECEMBER THIRTY ONE, TWO THOUSAND AND TWENTY SIX"
+    },
+    {
+     "number": "HB07301",
+     "ra": "12320",
+     "title": "AN ACT DECLARING THE MONTH OF APRIL EVERY YEAR AS THE \" PHILIPPINE VETERANS' MONTH \""
     }
    ],
    "totalOnRecord": 140,
@@ -25413,7 +25413,7 @@
      "count": 3
     },
     {
-     "name": "AD HOC COMMITTEE ON LEGISLATIVE ENERGY ACTION AND DEVELOPMENT (LEAD)",
+     "name": "CIVIL SERVICE AND PROFESSIONAL REGULATION",
      "count": 1
     }
    ]
@@ -25492,11 +25492,6 @@
      "count": 3
     },
     {
-     "id": "01K5ST45SJJQDQ75QYYW6WDX84",
-     "name": "Edgar Erice",
-     "count": 3
-    },
-    {
      "id": "01K5ST46HA4JNANCY88PHMK2Z9",
      "name": "Jaime Fresnedi",
      "count": 3
@@ -25504,6 +25499,11 @@
     {
      "id": "01K5ST48HXZ73WMJFRQB9801SA",
      "name": "Cielo Lagman",
+     "count": 3
+    },
+    {
+     "id": "01K5ST45SJJQDQ75QYYW6WDX84",
+     "name": "Edgar Erice",
      "count": 3
     }
    ],
@@ -26557,11 +26557,11 @@
      "count": 8
     },
     {
-     "label": "Public Order and Safety",
+     "label": "Health",
      "count": 7
     },
     {
-     "label": "Health",
+     "label": "Public Order and Safety",
      "count": 7
     }
    ],
