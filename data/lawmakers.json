@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T22:21:17.866Z",
+ "generatedAt": "2026-12-27T22:39:41.462Z",
  "congress": 20,
  "billsScanned": 14146,
  "members": [
@@ -1762,11 +1762,11 @@
      "count": 2
     },
     {
-     "label": "Local Government",
+     "label": "Social Welfare",
      "count": 2
     },
     {
-     "label": "Social Welfare",
+     "label": "Local Government",
      "count": 2
     }
    ],
@@ -3420,15 +3420,15 @@
      "count": 2
     },
     {
-     "label": "Social Welfare",
-     "count": 1
-    },
-    {
      "label": "Government Administration",
      "count": 1
     },
     {
      "label": "Environment and Natural Resources",
+     "count": 1
+    },
+    {
+     "label": "Local Government",
      "count": 1
     }
    ],
@@ -4856,11 +4856,11 @@
    "congressesServed": 3,
    "topTopics": [
     {
-     "label": "Social Welfare",
+     "label": "Education",
      "count": 3
     },
     {
-     "label": "Education",
+     "label": "Social Welfare",
      "count": 3
     },
     {
@@ -4872,7 +4872,7 @@
      "count": 2
     },
     {
-     "label": "Culture, Arts and Heritage",
+     "label": "Human Rights",
      "count": 1
     }
    ],
@@ -5127,11 +5127,11 @@
      "count": 5
     },
     {
-     "name": "BASIC EDUCATION",
+     "name": "HIGHER, TECHNICAL AND VOCATIONAL EDUCATION",
      "count": 3
     },
     {
-     "name": "HIGHER, TECHNICAL AND VOCATIONAL EDUCATION",
+     "name": "BASIC EDUCATION",
      "count": 3
     }
    ]
@@ -5194,11 +5194,11 @@
      "count": 8
     },
     {
-     "label": "Public Works and Infrastructure",
+     "label": "Social Welfare",
      "count": 5
     },
     {
-     "label": "Social Welfare",
+     "label": "Public Works and Infrastructure",
      "count": 5
     },
     {
@@ -8139,8 +8139,8 @@
      "count": 3
     },
     {
-     "id": "01K5ST3ZNFVW05HFRGTF1YP6AQ",
-     "name": "Bienvenido Abante",
+     "id": "01K5ST492NW635D360BN2G8XG4",
+     "name": "Gerville Luistro",
      "count": 3
     }
    ],
@@ -8323,15 +8323,15 @@
      "count": 2
     },
     {
-     "label": "Social Welfare",
-     "count": 1
-    },
-    {
      "label": "Constitutional and Electoral Matters",
      "count": 1
     },
     {
      "label": "Local Government",
+     "count": 1
+    },
+    {
+     "label": "Social Welfare",
      "count": 1
     }
    ],
@@ -9498,7 +9498,7 @@
      "count": 8
     },
     {
-     "name": "RULES",
+     "name": "JUSTICE AND HUMAN RIGHTS",
      "count": 8
     }
    ]
@@ -12622,11 +12622,11 @@
      "count": 2
     },
     {
-     "label": "Social Welfare",
+     "label": "Health",
      "count": 2
     },
     {
-     "label": "Health",
+     "label": "Social Welfare",
      "count": 2
     }
    ],
@@ -15920,11 +15920,6 @@
      "title": "AN ACT EXPANDING THE COVERAGE OF THE TERTIARY EDUCATION SUBSIDY, AMENDING FOR THE PURPOSE REPUBLIC ACT NO. 10931, OTHERWISE KNOWN AS THE “UNIVERSAL ACCESS TO QUALITY TERTIARY EDUCATION ACT”, AND APPROPRIATING FUNDS THEREFOR"
     },
     {
-     "number": "HB07301",
-     "ra": "12320",
-     "title": "AN ACT DECLARING THE MONTH OF APRIL EVERY YEAR AS THE \" PHILIPPINE VETERANS' MONTH \""
-    },
-    {
      "number": "HB04745",
      "ra": "12321",
      "title": "AN ACT ESTABLISHING PUBLIC BASIC EDUCATION SCHOOLS IN GEOGRAPHICALLY ISOLATED AND DISADVANTAGED AND CONFLICT-AFFECTED AREAS, PROVIDING ACCESS ROADS LEADING TO LAST MILE SCHOOLS, AND APPROPRIATING FUNDS THEREFOR"
@@ -15933,6 +15928,11 @@
      "number": "HB04058",
      "ra": "12314",
      "title": "AN ACT APPROPRIATING FUNDS FOR THE OPERATION OF THE GOVERNMENT OF THE REPUBLIC OF THE PHILIPPINES FROM JANUARY ONE TO DECEMBER THIRTY ONE, TWO THOUSAND AND TWENTY SIX"
+    },
+    {
+     "number": "HB07301",
+     "ra": "12320",
+     "title": "AN ACT DECLARING THE MONTH OF APRIL EVERY YEAR AS THE \" PHILIPPINE VETERANS' MONTH \""
     }
    ],
    "totalOnRecord": 495,
@@ -19188,11 +19188,11 @@
      "count": 11
     },
     {
-     "label": "Education",
+     "label": "Environment and Natural Resources",
      "count": 8
     },
     {
-     "label": "Environment and Natural Resources",
+     "label": "Education",
      "count": 8
     },
     {
@@ -21988,11 +21988,11 @@
      "count": 1
     },
     {
-     "label": "Government Administration",
+     "label": "Environment and Natural Resources",
      "count": 1
     },
     {
-     "label": "Environment and Natural Resources",
+     "label": "Constitutional and Electoral Matters",
      "count": 1
     }
    ],
@@ -22119,7 +22119,7 @@
      "count": 1
     },
     {
-     "label": "Government Administration",
+     "label": "Consumer Protection",
      "count": 1
     }
    ],
@@ -22490,11 +22490,11 @@
      "count": 7
     },
     {
-     "name": "BASIC EDUCATION AND CULTURE",
+     "name": "JUSTICE",
      "count": 3
     },
     {
-     "name": "JUSTICE",
+     "name": "BASIC EDUCATION AND CULTURE",
      "count": 3
     }
    ]
@@ -24919,14 +24919,14 @@
    "becameLaw": 2,
    "laws": [
     {
-     "number": "HB07301",
-     "ra": "12320",
-     "title": "AN ACT DECLARING THE MONTH OF APRIL EVERY YEAR AS THE \" PHILIPPINE VETERANS' MONTH \""
-    },
-    {
      "number": "HB04058",
      "ra": "12314",
      "title": "AN ACT APPROPRIATING FUNDS FOR THE OPERATION OF THE GOVERNMENT OF THE REPUBLIC OF THE PHILIPPINES FROM JANUARY ONE TO DECEMBER THIRTY ONE, TWO THOUSAND AND TWENTY SIX"
+    },
+    {
+     "number": "HB07301",
+     "ra": "12320",
+     "title": "AN ACT DECLARING THE MONTH OF APRIL EVERY YEAR AS THE \" PHILIPPINE VETERANS' MONTH \""
     }
    ],
    "totalOnRecord": 140,
@@ -25568,15 +25568,15 @@
      "count": 2
     },
     {
-     "label": "Social Welfare",
-     "count": 1
-    },
-    {
      "label": "Public Order and Safety",
      "count": 1
     },
     {
      "label": "Health",
+     "count": 1
+    },
+    {
+     "label": "Social Welfare",
      "count": 1
     }
    ],
@@ -25587,11 +25587,11 @@
      "count": 1
     },
     {
-     "name": "AQUACULTURE AND FISHERIES RESOURCES",
+     "name": "REVISION OF LAWS",
      "count": 1
     },
     {
-     "name": "REVISION OF LAWS",
+     "name": "YOUTH AND SPORTS DEVELOPMENT",
      "count": 1
     }
    ]
