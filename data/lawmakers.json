@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T23:57:29.601Z",
+ "generatedAt": "2026-12-30T23:58:32.114Z",
  "congress": 20,
  "billsScanned": 14146,
  "members": [
@@ -123,11 +123,11 @@
      "count": 7
     },
     {
-     "label": "Public Order and Safety",
+     "label": "Education",
      "count": 6
     },
     {
-     "label": "Education",
+     "label": "Public Order and Safety",
      "count": 6
     },
     {
@@ -679,7 +679,7 @@
      "count": 1
     },
     {
-     "label": "Labor and Employment",
+     "label": "Public Order and Safety",
      "count": 1
     }
    ],
@@ -1693,13 +1693,13 @@
      "count": 3
     },
     {
-     "id": "01K5ST45SJJQDQ75QYYW6WDX84",
-     "name": "Edgar Erice",
+     "id": "01K5ST41CD3MBD3DVHRR59MQNP",
+     "name": "Arlene Bag-Ao",
      "count": 2
     },
     {
-     "id": "01K5ST41CD3MBD3DVHRR59MQNP",
-     "name": "Arlene Bag-Ao",
+     "id": "01K5ST48HXZ73WMJFRQB9801SA",
+     "name": "Cielo Lagman",
      "count": 2
     }
    ],
@@ -1980,11 +1980,11 @@
      "count": 3
     },
     {
-     "label": "Health",
+     "label": "Energy",
      "count": 2
     },
     {
-     "label": "Energy",
+     "label": "Health",
      "count": 2
     },
     {
@@ -2054,7 +2054,7 @@
      "count": 5
     },
     {
-     "label": "Business, Trade and Industry",
+     "label": "Labor and Employment",
      "count": 4
     }
    ],
@@ -2278,11 +2278,11 @@
      "count": 8
     },
     {
-     "label": "Public Works and Infrastructure",
+     "label": "Energy",
      "count": 4
     },
     {
-     "label": "Energy",
+     "label": "Public Works and Infrastructure",
      "count": 4
     },
     {
@@ -2458,11 +2458,11 @@
      "count": 1
     },
     {
-     "label": "Culture, Arts and Heritage",
+     "label": "Local Government",
      "count": 1
     },
     {
-     "label": "Local Government",
+     "label": "Culture, Arts and Heritage",
      "count": 1
     }
    ],
@@ -2533,11 +2533,11 @@
      "count": 7
     },
     {
-     "label": "Environment and Natural Resources",
+     "label": "Health",
      "count": 5
     },
     {
-     "label": "Health",
+     "label": "Environment and Natural Resources",
      "count": 5
     },
     {
@@ -2853,15 +2853,15 @@
      "count": 1
     },
     {
+     "label": "Government Administration",
+     "count": 1
+    },
+    {
      "label": "Taxation",
      "count": 1
     },
     {
      "label": "Public Order and Safety",
-     "count": 1
-    },
-    {
-     "label": "Labor and Employment",
      "count": 1
     }
    ],
@@ -2882,7 +2882,7 @@
      "count": 1
     },
     {
-     "name": "TOURISM",
+     "name": "LOCAL GOVERNMENT",
      "count": 1
     }
    ]
@@ -2917,11 +2917,11 @@
      "count": 6
     },
     {
-     "label": "Local Government",
+     "label": "Education",
      "count": 6
     },
     {
-     "label": "Education",
+     "label": "Local Government",
      "count": 6
     },
     {
@@ -3227,11 +3227,11 @@
      "count": 8
     },
     {
-     "name": "PUBLIC WORKS AND HIGHWAYS",
+     "name": "LEGISLATIVE FRANCHISES",
      "count": 7
     },
     {
-     "name": "LEGISLATIVE FRANCHISES",
+     "name": "PUBLIC WORKS AND HIGHWAYS",
      "count": 7
     }
    ]
@@ -3420,15 +3420,15 @@
      "count": 2
     },
     {
-     "label": "Social Welfare",
-     "count": 1
-    },
-    {
      "label": "Government Administration",
      "count": 1
     },
     {
      "label": "Environment and Natural Resources",
+     "count": 1
+    },
+    {
+     "label": "Local Government",
      "count": 1
     }
    ],
@@ -3924,15 +3924,15 @@
      "count": 6
     },
     {
+     "label": "Public Order and Safety",
+     "count": 5
+    },
+    {
      "label": "Government Administration",
      "count": 5
     },
     {
      "label": "Education",
-     "count": 5
-    },
-    {
-     "label": "Public Order and Safety",
      "count": 5
     }
    ],
@@ -4320,7 +4320,7 @@
      "count": 8
     },
     {
-     "name": "LOCAL GOVERNMENT",
+     "name": "BASIC EDUCATION AND CULTURE",
      "count": 6
     }
    ]
@@ -4631,11 +4631,11 @@
      "count": 54
     },
     {
-     "label": "Energy",
+     "label": "Education",
      "count": 13
     },
     {
-     "label": "Education",
+     "label": "Energy",
      "count": 13
     },
     {
@@ -5127,11 +5127,11 @@
      "count": 5
     },
     {
-     "name": "HIGHER, TECHNICAL AND VOCATIONAL EDUCATION",
+     "name": "BASIC EDUCATION",
      "count": 3
     },
     {
-     "name": "BASIC EDUCATION",
+     "name": "HIGHER, TECHNICAL AND VOCATIONAL EDUCATION",
      "count": 3
     }
    ]
@@ -5217,7 +5217,7 @@
      "count": 5
     },
     {
-     "name": "SUSTAINABLE DEVELOPMENT GOALS, INNOVATION AND FUTURES THINKING",
+     "name": "HEALTH AND DEMOGRAPHY",
      "count": 5
     }
    ]
@@ -5352,11 +5352,11 @@
      "count": 3
     },
     {
-     "label": "Taxation",
+     "label": "Energy",
      "count": 2
     },
     {
-     "label": "Tourism",
+     "label": "Taxation",
      "count": 2
     }
    ],
@@ -5705,15 +5705,15 @@
      "count": 8
     },
     {
+     "label": "Culture, Arts and Heritage",
+     "count": 7
+    },
+    {
      "label": "Public Order and Safety",
      "count": 7
     },
     {
      "label": "Public Works and Infrastructure",
-     "count": 7
-    },
-    {
-     "label": "Culture, Arts and Heritage",
      "count": 7
     },
     {
@@ -6562,11 +6562,11 @@
      "count": 5
     },
     {
-     "label": "Energy",
+     "label": "Public Works and Infrastructure",
      "count": 4
     },
     {
-     "label": "Public Works and Infrastructure",
+     "label": "Energy",
      "count": 4
     },
     {
@@ -7388,7 +7388,7 @@
      "count": 4
     },
     {
-     "name": "JUSTICE",
+     "name": "PUBLIC WORKS AND HIGHWAYS",
      "count": 3
     }
    ]
@@ -7569,7 +7569,7 @@
      "count": 3
     },
     {
-     "label": "Agriculture and Fisheries",
+     "label": "Social Welfare",
      "count": 2
     }
    ],
@@ -7584,7 +7584,7 @@
      "count": 7
     },
     {
-     "name": "JUSTICE AND HUMAN RIGHTS",
+     "name": "NATIONAL DEFENSE AND SECURITY, PEACE, UNIFICATION AND RECONCILIATION",
      "count": 4
     }
    ]
@@ -7693,7 +7693,7 @@
      "count": 2
     },
     {
-     "label": "Public Order and Safety",
+     "label": "Energy",
      "count": 2
     }
    ],
@@ -8109,11 +8109,11 @@
      "count": 4
     },
     {
-     "label": "Taxation",
+     "label": "Energy",
      "count": 3
     },
     {
-     "label": "Energy",
+     "label": "Taxation",
      "count": 3
     }
    ],
@@ -8185,7 +8185,15 @@
    "congressesServed": 2,
    "topTopics": [
     {
+     "label": "Information and Communications Technology",
+     "count": 1
+    },
+    {
      "label": "Energy",
+     "count": 1
+    },
+    {
+     "label": "Public Order and Safety",
      "count": 1
     },
     {
@@ -8195,28 +8203,20 @@
     {
      "label": "Taxation",
      "count": 1
-    },
-    {
-     "label": "Constitutional and Electoral Matters",
-     "count": 1
-    },
-    {
-     "label": "Labor and Employment",
-     "count": 1
     }
    ],
    "coAuthors": [],
    "committees": [
     {
+     "name": "PUBLIC INFORMATION",
+     "count": 1
+    },
+    {
      "name": "SUFFRAGE AND ELECTORAL REFORMS",
      "count": 1
     },
     {
-     "name": "ENERGY",
-     "count": 1
-    },
-    {
-     "name": "WAYS AND MEANS",
+     "name": "REVISION OF LAWS",
      "count": 1
     }
    ]
@@ -8277,7 +8277,7 @@
      "count": 3
     },
     {
-     "label": "Education",
+     "label": "Energy",
      "count": 3
     }
    ],
@@ -8349,11 +8349,11 @@
    ],
    "committees": [
     {
-     "name": "AQUACULTURE AND FISHERIES RESOURCES",
+     "name": "REVISION OF LAWS",
      "count": 2
     },
     {
-     "name": "REVISION OF LAWS",
+     "name": "AQUACULTURE AND FISHERIES RESOURCES",
      "count": 2
     },
     {
@@ -8771,11 +8771,11 @@
      "count": 2
     },
     {
-     "name": "LEGISLATIVE FRANCHISES",
+     "name": "HIGHER AND TECHNICAL EDUCATION",
      "count": 2
     },
     {
-     "name": "HIGHER AND TECHNICAL EDUCATION",
+     "name": "LEGISLATIVE FRANCHISES",
      "count": 2
     }
    ]
@@ -9193,13 +9193,13 @@
    ],
    "coAuthors": [
     {
-     "id": "01K5ST4F0J4EHYPZRRRN80B4TB",
-     "name": "Keith Micah Tan",
+     "id": "01K5ST4A8HF7S6MXWZMPKM6HR9",
+     "name": "Iris Marie Montes",
      "count": 2
     },
     {
-     "id": "01K5ST4A8HF7S6MXWZMPKM6HR9",
-     "name": "Iris Marie Montes",
+     "id": "01K5ST4F0J4EHYPZRRRN80B4TB",
+     "name": "Keith Micah Tan",
      "count": 2
     },
     {
@@ -9295,6 +9295,11 @@
      "count": 3
     },
     {
+     "id": "01K5ST48HXZ73WMJFRQB9801SA",
+     "name": "Cielo Lagman",
+     "count": 2
+    },
+    {
      "id": "01K5ST40MTJ5DQC88TGTFJJYM9",
      "name": "Adrian Michael Amatong",
      "count": 2
@@ -9302,11 +9307,6 @@
     {
      "id": "01K5ST46HA4JNANCY88PHMK2Z9",
      "name": "Jaime Fresnedi",
-     "count": 2
-    },
-    {
-     "id": "01K5ST48HXZ73WMJFRQB9801SA",
-     "name": "Cielo Lagman",
      "count": 2
     }
    ],
@@ -9498,7 +9498,7 @@
      "count": 8
     },
     {
-     "name": "JUSTICE AND HUMAN RIGHTS",
+     "name": "RULES",
      "count": 8
     }
    ]
@@ -9639,11 +9639,11 @@
      "count": 7
     },
     {
-     "label": "Transportation",
+     "label": "Energy",
      "count": 4
     },
     {
-     "label": "Energy",
+     "label": "Transportation",
      "count": 4
     },
     {
@@ -9662,7 +9662,7 @@
      "count": 5
     },
     {
-     "name": "TRANSPORTATION",
+     "name": "BASIC EDUCATION AND CULTURE",
      "count": 3
     }
    ]
@@ -9713,11 +9713,11 @@
      "count": 1
     },
     {
-     "label": "Health",
+     "label": "Constitutional and Electoral Matters",
      "count": 1
     },
     {
-     "label": "Constitutional and Electoral Matters",
+     "label": "Culture, Arts and Heritage",
      "count": 1
     }
    ],
@@ -9865,11 +9865,11 @@
      "count": 3
     },
     {
-     "label": "Education",
+     "label": "Public Order and Safety",
      "count": 1
     },
     {
-     "label": "Environment and Natural Resources",
+     "label": "Education",
      "count": 1
     }
    ],
@@ -9910,7 +9910,7 @@
      "count": 3
     },
     {
-     "name": "ENERGY",
+     "name": "REVISION OF LAWS",
      "count": 1
     }
    ]
@@ -10322,7 +10322,7 @@
      "count": 4
     },
     {
-     "name": "PUBLIC ORDER AND SAFETY",
+     "name": "BASIC EDUCATION AND CULTURE",
      "count": 4
     }
    ]
@@ -10623,11 +10623,11 @@
      "count": 4
     },
     {
-     "label": "Public Works and Infrastructure",
+     "label": "Government Administration",
      "count": 4
     },
     {
-     "label": "Government Administration",
+     "label": "Public Works and Infrastructure",
      "count": 4
     }
    ],
@@ -10653,7 +10653,7 @@
      "count": 5
     },
     {
-     "name": "PUBLIC WORKS AND HIGHWAYS",
+     "name": "BASIC EDUCATION AND CULTURE",
      "count": 4
     }
    ]
@@ -11461,7 +11461,7 @@
      "count": 1
     },
     {
-     "label": "Energy",
+     "label": "Government Administration",
      "count": 1
     }
    ],
@@ -12024,11 +12024,11 @@
      "count": 9
     },
     {
-     "label": "Public Works and Infrastructure",
+     "label": "Health",
      "count": 5
     },
     {
-     "label": "Health",
+     "label": "Public Works and Infrastructure",
      "count": 5
     },
     {
@@ -12448,7 +12448,7 @@
      "count": 2
     },
     {
-     "label": "Public Order and Safety",
+     "label": "Government Administration",
      "count": 2
     }
    ],
@@ -12872,11 +12872,11 @@
      "count": 12
     },
     {
-     "label": "Social Welfare",
+     "label": "Labor and Employment",
      "count": 9
     },
     {
-     "label": "Labor and Employment",
+     "label": "Social Welfare",
      "count": 9
     },
     {
@@ -13703,7 +13703,7 @@
      "count": 2
     },
     {
-     "label": "Taxation",
+     "label": "Social Welfare",
      "count": 2
     }
    ],
@@ -13863,11 +13863,11 @@
      "count": 4
     },
     {
-     "label": "Energy",
+     "label": "Government Administration",
      "count": 4
     },
     {
-     "label": "Government Administration",
+     "label": "Energy",
      "count": 4
     },
     {
@@ -13951,11 +13951,11 @@
      "count": 4
     },
     {
-     "label": "Public Works and Infrastructure",
+     "label": "Public Order and Safety",
      "count": 4
     },
     {
-     "label": "Public Order and Safety",
+     "label": "Public Works and Infrastructure",
      "count": 4
     },
     {
@@ -14598,11 +14598,11 @@
      "count": 6
     },
     {
-     "label": "Public Works and Infrastructure",
+     "label": "Energy",
      "count": 5
     },
     {
-     "label": "Energy",
+     "label": "Public Works and Infrastructure",
      "count": 5
     }
    ],
@@ -14761,15 +14761,15 @@
      "count": 2
     },
     {
+     "label": "Information and Communications Technology",
+     "count": 1
+    },
+    {
      "label": "Taxation",
      "count": 1
     },
     {
      "label": "Government Administration",
-     "count": 1
-    },
-    {
-     "label": "Education",
      "count": 1
     }
    ],
@@ -14780,11 +14780,11 @@
      "count": 2
     },
     {
-     "name": "SUFFRAGE AND ELECTORAL REFORMS",
+     "name": "PUBLIC INFORMATION",
      "count": 1
     },
     {
-     "name": "WOMEN AND GENDER EQUALITY",
+     "name": "AD HOC COMMITTEE ON LEGISLATIVE ENERGY ACTION AND DEVELOPMENT (LEAD)",
      "count": 1
     }
    ]
@@ -14896,11 +14896,11 @@
      "count": 5
     },
     {
-     "label": "Culture, Arts and Heritage",
+     "label": "Health",
      "count": 4
     },
     {
-     "label": "Health",
+     "label": "Culture, Arts and Heritage",
      "count": 4
     }
    ],
@@ -14992,11 +14992,11 @@
      "count": 23
     },
     {
-     "label": "Social Welfare",
+     "label": "Health",
      "count": 10
     },
     {
-     "label": "Health",
+     "label": "Social Welfare",
      "count": 10
     }
    ],
@@ -15569,11 +15569,11 @@
      "count": 22
     },
     {
-     "label": "Public Works and Infrastructure",
+     "label": "Energy",
      "count": 12
     },
     {
-     "label": "Energy",
+     "label": "Public Works and Infrastructure",
      "count": 12
     },
     {
@@ -15581,7 +15581,7 @@
      "count": 11
     },
     {
-     "label": "Transportation",
+     "label": "Health",
      "count": 6
     }
    ],
@@ -15863,11 +15863,11 @@
      "count": 18
     },
     {
-     "name": "ENERGY",
+     "name": "LEGISLATIVE FRANCHISES",
      "count": 7
     },
     {
-     "name": "LEGISLATIVE FRANCHISES",
+     "name": "ENERGY",
      "count": 7
     }
    ]
@@ -16011,15 +16011,15 @@
      "count": 2
     },
     {
+     "label": "Energy",
+     "count": 2
+    },
+    {
      "label": "Government Administration",
      "count": 2
     },
     {
      "label": "Public Works and Infrastructure",
-     "count": 2
-    },
-    {
-     "label": "Energy",
      "count": 2
     }
    ],
@@ -16036,11 +16036,11 @@
      "count": 5
     },
     {
-     "name": "CIVIL SERVICE AND PROFESSIONAL REGULATION",
+     "name": "SUFFRAGE AND ELECTORAL REFORMS",
      "count": 2
     },
     {
-     "name": "POVERTY ALLEVIATION",
+     "name": "ENERGY",
      "count": 2
     }
    ]
@@ -16689,7 +16689,7 @@
      "count": 3
     },
     {
-     "name": "HIGHER AND TECHNICAL EDUCATION",
+     "name": "WAYS AND MEANS",
      "count": 3
     }
    ]
@@ -16756,7 +16756,7 @@
      "count": 2
     },
     {
-     "label": "Taxation",
+     "label": "Environment and Natural Resources",
      "count": 2
     }
    ],
@@ -17353,11 +17353,11 @@
      "count": 3
     },
     {
-     "label": "Agriculture and Fisheries",
+     "label": "Public Order and Safety",
      "count": 3
     },
     {
-     "label": "Public Order and Safety",
+     "label": "Agriculture and Fisheries",
      "count": 3
     }
    ],
@@ -17845,7 +17845,7 @@
      "count": 1
     },
     {
-     "label": "Government Administration",
+     "label": "Public Order and Safety",
      "count": 1
     }
    ],
@@ -18055,7 +18055,7 @@
      "count": 2
     },
     {
-     "name": "WAYS AND MEANS",
+     "name": "HEALTH",
      "count": 2
     }
    ]
@@ -18279,6 +18279,11 @@
    ],
    "coAuthors": [
     {
+     "id": "01K5ST47XGNNYXEDZ1F86X56ZT",
+     "name": "Charisse Anne Hernandez",
+     "count": 2
+    },
+    {
      "id": "01K5ST49E895TK8P4NZ8JP454X",
      "name": "Oscar Malapitan",
      "count": 2
@@ -18297,20 +18302,15 @@
      "id": "01K5ST41XDPSANCW8W47JY81JZ",
      "name": "Johanne Monich Bautista",
      "count": 2
-    },
-    {
-     "id": "01K5ST47XGNNYXEDZ1F86X56ZT",
-     "name": "Charisse Anne Hernandez",
-     "count": 2
     }
    ],
    "committees": [
     {
-     "name": "HEALTH",
+     "name": "WAYS AND MEANS",
      "count": 11
     },
     {
-     "name": "WAYS AND MEANS",
+     "name": "HEALTH",
      "count": 11
     },
     {
@@ -18729,7 +18729,7 @@
      "count": 3
     },
     {
-     "label": "Public Order and Safety",
+     "label": "Public Works and Infrastructure",
      "count": 3
     }
    ],
@@ -18963,7 +18963,7 @@
      "count": 7
     },
     {
-     "label": "Human Rights",
+     "label": "Health",
      "count": 5
     }
    ],
@@ -19318,15 +19318,15 @@
      "count": 2
     },
     {
+     "label": "Information and Communications Technology",
+     "count": 1
+    },
+    {
      "label": "Public Order and Safety",
      "count": 1
     },
     {
      "label": "Taxation",
-     "count": 1
-    },
-    {
-     "label": "Labor and Employment",
      "count": 1
     }
    ],
@@ -19337,11 +19337,11 @@
      "count": 2
     },
     {
-     "name": "PUBLIC ORDER AND SAFETY",
+     "name": "PUBLIC INFORMATION",
      "count": 1
     },
     {
-     "name": "TOURISM",
+     "name": "PUBLIC ORDER AND SAFETY",
      "count": 1
     }
    ]
@@ -19380,11 +19380,11 @@
      "count": 1
     },
     {
-     "label": "Health",
+     "label": "Public Order and Safety",
      "count": 1
     },
     {
-     "label": "Government Administration",
+     "label": "Health",
      "count": 1
     }
    ],
@@ -19876,15 +19876,15 @@
      "count": 2
     },
     {
+     "label": "Government Administration",
+     "count": 2
+    },
+    {
      "label": "Environment and Natural Resources",
      "count": 2
     },
     {
      "label": "Local Government",
-     "count": 2
-    },
-    {
-     "label": "Health",
      "count": 2
     }
    ],
@@ -19925,7 +19925,7 @@
      "count": 3
     },
     {
-     "name": "BANKS AND FINANCIAL INTERMEDIARIES",
+     "name": "PUBLIC INFORMATION",
      "count": 2
     }
    ]
@@ -19991,7 +19991,7 @@
      "count": 5
     },
     {
-     "label": "Environment and Natural Resources",
+     "label": "Public Works and Infrastructure",
      "count": 4
     }
    ],
@@ -20529,11 +20529,11 @@
      "count": 26
     },
     {
-     "label": "Social Welfare",
+     "label": "Health",
      "count": 16
     },
     {
-     "label": "Health",
+     "label": "Social Welfare",
      "count": 16
     },
     {
@@ -20631,7 +20631,7 @@
      "count": 11
     },
     {
-     "label": "Transportation",
+     "label": "Agriculture and Fisheries",
      "count": 11
     }
    ],
@@ -20736,11 +20736,11 @@
      "count": 7
     },
     {
-     "name": "ENERGY",
+     "name": "NATURAL RESOURCES",
      "count": 3
     },
     {
-     "name": "NATURAL RESOURCES",
+     "name": "ENERGY",
      "count": 3
     }
    ]
@@ -21845,11 +21845,11 @@
      "count": 2
     },
     {
-     "label": "Tourism",
+     "label": "Government Administration",
      "count": 2
     },
     {
-     "label": "Government Administration",
+     "label": "Tourism",
      "count": 2
     }
    ],
@@ -21980,7 +21980,11 @@
      "count": 13
     },
     {
-     "label": "Government Administration",
+     "label": "Energy",
+     "count": 1
+    },
+    {
+     "label": "Public Order and Safety",
      "count": 1
     },
     {
@@ -21989,10 +21993,6 @@
     },
     {
      "label": "Constitutional and Electoral Matters",
-     "count": 1
-    },
-    {
-     "label": "Energy",
      "count": 1
     }
    ],
@@ -22007,7 +22007,7 @@
      "count": 1
     },
     {
-     "name": "ENERGY",
+     "name": "AD HOC COMMITTEE ON LEGISLATIVE ENERGY ACTION AND DEVELOPMENT (LEAD)",
      "count": 1
     }
    ]
@@ -22034,11 +22034,11 @@
    "congressesServed": 1,
    "topTopics": [
     {
-     "label": "Public Works and Infrastructure",
+     "label": "Energy",
      "count": 5
     },
     {
-     "label": "Energy",
+     "label": "Public Works and Infrastructure",
      "count": 5
     },
     {
@@ -22119,7 +22119,7 @@
      "count": 1
     },
     {
-     "label": "Government Administration",
+     "label": "Consumer Protection",
      "count": 1
     }
    ],
@@ -22252,6 +22252,11 @@
    ],
    "coAuthors": [
     {
+     "id": "01K5ST44MXKET71MSHY245P1EW",
+     "name": "Niko Raul Daza",
+     "count": 2
+    },
+    {
      "id": "01K5ST441S2EA31PR8C0H7VY78",
      "name": "Renee Louise Co",
      "count": 2
@@ -22264,11 +22269,6 @@
     {
      "id": "01K5ST4F9FGNTWQRPPJ6JVGCDH",
      "name": "Antonio Tinio",
-     "count": 2
-    },
-    {
-     "id": "01K5ST44MXKET71MSHY245P1EW",
-     "name": "Niko Raul Daza",
      "count": 2
     }
    ],
@@ -22490,11 +22490,11 @@
      "count": 7
     },
     {
-     "name": "BASIC EDUCATION AND CULTURE",
+     "name": "JUSTICE",
      "count": 3
     },
     {
-     "name": "JUSTICE",
+     "name": "BASIC EDUCATION AND CULTURE",
      "count": 3
     }
    ]
@@ -22651,7 +22651,7 @@
      "count": 9
     },
     {
-     "name": "WAYS AND MEANS",
+     "name": "BASIC EDUCATION AND CULTURE",
      "count": 6
     }
    ]
@@ -22941,7 +22941,7 @@
      "count": 3
     },
     {
-     "label": "Health",
+     "label": "Government Administration",
      "count": 3
     }
    ],
@@ -23430,7 +23430,7 @@
      "count": 6
     },
     {
-     "label": "Labor and Employment",
+     "label": "Health",
      "count": 5
     }
    ],
@@ -23561,11 +23561,11 @@
      "count": 2
     },
     {
-     "label": "Local Government",
+     "label": "Social Welfare",
      "count": 2
     },
     {
-     "label": "Social Welfare",
+     "label": "Local Government",
      "count": 2
     }
    ],
@@ -23615,11 +23615,11 @@
      "count": 1
     },
     {
-     "label": "Energy",
+     "label": "Public Order and Safety",
      "count": 1
     },
     {
-     "label": "Public Order and Safety",
+     "label": "Energy",
      "count": 1
     }
    ],
@@ -24097,11 +24097,11 @@
      "count": 3
     },
     {
-     "label": "Taxation",
+     "label": "Energy",
      "count": 2
     },
     {
-     "label": "Energy",
+     "label": "Taxation",
      "count": 2
     },
     {
@@ -24116,11 +24116,11 @@
    "coAuthors": [],
    "committees": [
     {
-     "name": "AGRICULTURE AND FOOD",
+     "name": "ENERGY",
      "count": 3
     },
     {
-     "name": "ENERGY",
+     "name": "AGRICULTURE AND FOOD",
      "count": 3
     },
     {
@@ -25017,7 +25017,7 @@
      "count": 10
     },
     {
-     "label": "Public Order and Safety",
+     "label": "Government Administration",
      "count": 7
     }
    ],
@@ -25413,7 +25413,7 @@
      "count": 3
     },
     {
-     "name": "CIVIL SERVICE AND PROFESSIONAL REGULATION",
+     "name": "AD HOC COMMITTEE ON LEGISLATIVE ENERGY ACTION AND DEVELOPMENT (LEAD)",
      "count": 1
     }
    ]
@@ -25492,11 +25492,6 @@
      "count": 3
     },
     {
-     "id": "01K5ST45SJJQDQ75QYYW6WDX84",
-     "name": "Edgar Erice",
-     "count": 3
-    },
-    {
      "id": "01K5ST46HA4JNANCY88PHMK2Z9",
      "name": "Jaime Fresnedi",
      "count": 3
@@ -25504,6 +25499,11 @@
     {
      "id": "01K5ST48HXZ73WMJFRQB9801SA",
      "name": "Cielo Lagman",
+     "count": 3
+    },
+    {
+     "id": "01K5ST45SJJQDQ75QYYW6WDX84",
+     "name": "Edgar Erice",
      "count": 3
     }
    ],
@@ -25513,11 +25513,11 @@
      "count": 64
     },
     {
-     "name": "TRANSPORTATION",
+     "name": "PUBLIC INFORMATION",
      "count": 2
     },
     {
-     "name": "PUBLIC INFORMATION",
+     "name": "TRANSPORTATION",
      "count": 2
     }
    ]
@@ -26158,13 +26158,13 @@
      "count": 2
     },
     {
-     "id": "01K5ST4HC2ZN42AV18RRAYW8ZS",
-     "name": "Audrey Kay Zubiri",
+     "id": "01K5ST43KRYJ7VW795V7SZCC9Z",
+     "name": "Percival Cendaña",
      "count": 2
     },
     {
-     "id": "01K5ST4EAERY9HD54D7976NT43",
-     "name": "Steve Solon",
+     "id": "01K5ST41CD3MBD3DVHRR59MQNP",
+     "name": "Arlene Bag-Ao",
      "count": 2
     }
    ],
@@ -26463,7 +26463,7 @@
      "count": 11
     },
     {
-     "label": "Environment and Natural Resources",
+     "label": "Agriculture and Fisheries",
      "count": 11
     }
    ],
@@ -27448,7 +27448,7 @@
      "count": 24
     },
     {
-     "name": "HEALTH",
+     "name": "BASIC EDUCATION AND CULTURE",
      "count": 6
     }
    ]
@@ -28003,11 +28003,11 @@
      "count": 5
     },
     {
-     "label": "Environment and Natural Resources",
+     "label": "Defense and National Security",
      "count": 4
     },
     {
-     "label": "Defense and National Security",
+     "label": "Environment and Natural Resources",
      "count": 4
     },
     {
@@ -28026,7 +28026,7 @@
      "count": 5
     },
     {
-     "name": "LOCAL GOVERNMENT",
+     "name": "PUBLIC SERVICES",
      "count": 5
     }
    ]
