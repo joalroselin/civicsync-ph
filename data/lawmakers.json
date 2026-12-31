@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T23:58:32.114Z",
+ "generatedAt": "2026-12-31T23:54:30.178Z",
  "congress": 20,
  "billsScanned": 14146,
  "members": [
@@ -341,11 +341,11 @@
      "count": 1
     },
     {
-     "label": "Health",
+     "label": "Human Rights",
      "count": 1
     },
     {
-     "label": "Human Rights",
+     "label": "Health",
      "count": 1
     }
    ],
@@ -1203,7 +1203,7 @@
      "count": 8
     },
     {
-     "name": "PUBLIC ORDER AND SAFETY",
+     "name": "LEGISLATIVE FRANCHISES",
      "count": 7
     }
    ]
@@ -1693,13 +1693,13 @@
      "count": 3
     },
     {
-     "id": "01K5ST41CD3MBD3DVHRR59MQNP",
-     "name": "Arlene Bag-Ao",
+     "id": "01K5ST45SJJQDQ75QYYW6WDX84",
+     "name": "Edgar Erice",
      "count": 2
     },
     {
-     "id": "01K5ST48HXZ73WMJFRQB9801SA",
-     "name": "Cielo Lagman",
+     "id": "01K5ST41CD3MBD3DVHRR59MQNP",
+     "name": "Arlene Bag-Ao",
      "count": 2
     }
    ],
@@ -2458,11 +2458,11 @@
      "count": 1
     },
     {
-     "label": "Local Government",
+     "label": "Culture, Arts and Heritage",
      "count": 1
     },
     {
-     "label": "Culture, Arts and Heritage",
+     "label": "Local Government",
      "count": 1
     }
    ],
@@ -2673,11 +2673,6 @@
    ],
    "coAuthors": [
     {
-     "id": "01K5ST46A4TAVQZADVCVX86D8F",
-     "name": "Jeffrey Ferrer",
-     "count": 2
-    },
-    {
      "id": "01K5ST406XJDH929E9148CH1V9",
      "name": "Jose Manuel Alba",
      "count": 2
@@ -2695,6 +2690,11 @@
     {
      "id": "01K5ST4HC2ZN42AV18RRAYW8ZS",
      "name": "Audrey Kay Zubiri",
+     "count": 2
+    },
+    {
+     "id": "01K5ST46A4TAVQZADVCVX86D8F",
+     "name": "Jeffrey Ferrer",
      "count": 2
     }
    ],
@@ -3420,15 +3420,15 @@
      "count": 2
     },
     {
+     "label": "Social Welfare",
+     "count": 1
+    },
+    {
      "label": "Government Administration",
      "count": 1
     },
     {
      "label": "Environment and Natural Resources",
-     "count": 1
-    },
-    {
-     "label": "Local Government",
      "count": 1
     }
    ],
@@ -3953,7 +3953,7 @@
      "count": 4
     },
     {
-     "name": "YOUTH AND SPORTS DEVELOPMENT",
+     "name": "BASIC EDUCATION AND CULTURE",
      "count": 4
     }
    ]
@@ -4031,7 +4031,7 @@
      "count": 4
     },
     {
-     "name": "YOUTH AND SPORTS DEVELOPMENT",
+     "name": "BASIC EDUCATION AND CULTURE",
      "count": 4
     }
    ]
@@ -7388,7 +7388,7 @@
      "count": 4
     },
     {
-     "name": "PUBLIC WORKS AND HIGHWAYS",
+     "name": "JUSTICE",
      "count": 3
     }
    ]
@@ -7569,7 +7569,7 @@
      "count": 3
     },
     {
-     "label": "Social Welfare",
+     "label": "Agriculture and Fisheries",
      "count": 2
     }
    ],
@@ -8760,7 +8760,7 @@
      "count": 1
     },
     {
-     "label": "Taxation",
+     "label": "Health",
      "count": 1
     }
    ],
@@ -9187,7 +9187,7 @@
      "count": 2
     },
     {
-     "label": "Agriculture and Fisheries",
+     "label": "Health",
      "count": 2
     }
    ],
@@ -9295,11 +9295,6 @@
      "count": 3
     },
     {
-     "id": "01K5ST48HXZ73WMJFRQB9801SA",
-     "name": "Cielo Lagman",
-     "count": 2
-    },
-    {
      "id": "01K5ST40MTJ5DQC88TGTFJJYM9",
      "name": "Adrian Michael Amatong",
      "count": 2
@@ -9307,6 +9302,11 @@
     {
      "id": "01K5ST46HA4JNANCY88PHMK2Z9",
      "name": "Jaime Fresnedi",
+     "count": 2
+    },
+    {
+     "id": "01K5ST48HXZ73WMJFRQB9801SA",
+     "name": "Cielo Lagman",
      "count": 2
     }
    ],
@@ -9713,11 +9713,11 @@
      "count": 1
     },
     {
-     "label": "Constitutional and Electoral Matters",
+     "label": "Health",
      "count": 1
     },
     {
-     "label": "Culture, Arts and Heritage",
+     "label": "Constitutional and Electoral Matters",
      "count": 1
     }
    ],
@@ -13951,11 +13951,11 @@
      "count": 4
     },
     {
-     "label": "Public Order and Safety",
+     "label": "Public Works and Infrastructure",
      "count": 4
     },
     {
-     "label": "Public Works and Infrastructure",
+     "label": "Public Order and Safety",
      "count": 4
     },
     {
@@ -14769,7 +14769,7 @@
      "count": 1
     },
     {
-     "label": "Government Administration",
+     "label": "Education",
      "count": 1
     }
    ],
@@ -14896,11 +14896,11 @@
      "count": 5
     },
     {
-     "label": "Health",
+     "label": "Culture, Arts and Heritage",
      "count": 4
     },
     {
-     "label": "Culture, Arts and Heritage",
+     "label": "Health",
      "count": 4
     }
    ],
@@ -16756,7 +16756,7 @@
      "count": 2
     },
     {
-     "label": "Environment and Natural Resources",
+     "label": "Taxation",
      "count": 2
     }
    ],
@@ -18183,7 +18183,7 @@
      "count": 3
     },
     {
-     "label": "Public Order and Safety",
+     "label": "Government Administration",
      "count": 2
     }
    ],
@@ -19322,11 +19322,11 @@
      "count": 1
     },
     {
-     "label": "Public Order and Safety",
+     "label": "Taxation",
      "count": 1
     },
     {
-     "label": "Taxation",
+     "label": "Labor and Employment",
      "count": 1
     }
    ],
@@ -19341,7 +19341,7 @@
      "count": 1
     },
     {
-     "name": "PUBLIC ORDER AND SAFETY",
+     "name": "TOURISM",
      "count": 1
     }
    ]
@@ -20170,13 +20170,13 @@
    ],
    "coAuthors": [
     {
-     "id": "01K5ST4250P3XTJ15V1YAM6NR4",
-     "name": "Javier Miguel Benitez",
+     "id": "01K5ST4BN36DFQBX19ZHFDCXPM",
+     "name": "Brian Daniel Llamanzares",
      "count": 6
     },
     {
-     "id": "01K5ST4BN36DFQBX19ZHFDCXPM",
-     "name": "Brian Daniel Llamanzares",
+     "id": "01K5ST4250P3XTJ15V1YAM6NR4",
+     "name": "Javier Miguel Benitez",
      "count": 6
     }
    ],
@@ -21988,11 +21988,11 @@
      "count": 1
     },
     {
-     "label": "Environment and Natural Resources",
+     "label": "Government Administration",
      "count": 1
     },
     {
-     "label": "Constitutional and Electoral Matters",
+     "label": "Environment and Natural Resources",
      "count": 1
     }
    ],
@@ -22119,7 +22119,7 @@
      "count": 1
     },
     {
-     "label": "Consumer Protection",
+     "label": "Government Administration",
      "count": 1
     }
    ],
@@ -22490,11 +22490,11 @@
      "count": 7
     },
     {
-     "name": "JUSTICE",
+     "name": "BASIC EDUCATION AND CULTURE",
      "count": 3
     },
     {
-     "name": "BASIC EDUCATION AND CULTURE",
+     "name": "JUSTICE",
      "count": 3
     }
    ]
@@ -23561,11 +23561,11 @@
      "count": 2
     },
     {
-     "label": "Social Welfare",
+     "label": "Local Government",
      "count": 2
     },
     {
-     "label": "Local Government",
+     "label": "Social Welfare",
      "count": 2
     }
    ],
@@ -24870,6 +24870,11 @@
      "count": 4
     },
     {
+     "id": "01K5ST406XJDH929E9148CH1V9",
+     "name": "Jose Manuel Alba",
+     "count": 2
+    },
+    {
      "id": "01K5ST4FV2EHYZ7XATD4C0DSV6",
      "name": "Rolando Valeriano",
      "count": 2
@@ -24877,11 +24882,6 @@
     {
      "id": "01K5ST4BRTZM8Q91FEMXHZJSM4",
      "name": "Ronaldo Puno",
-     "count": 2
-    },
-    {
-     "id": "01K5ST48HE2MKZM7WEWQQWFVET",
-     "name": "Jennifer Lagbas",
      "count": 2
     }
    ],
@@ -25492,6 +25492,11 @@
      "count": 3
     },
     {
+     "id": "01K5ST45SJJQDQ75QYYW6WDX84",
+     "name": "Edgar Erice",
+     "count": 3
+    },
+    {
      "id": "01K5ST46HA4JNANCY88PHMK2Z9",
      "name": "Jaime Fresnedi",
      "count": 3
@@ -25499,11 +25504,6 @@
     {
      "id": "01K5ST48HXZ73WMJFRQB9801SA",
      "name": "Cielo Lagman",
-     "count": 3
-    },
-    {
-     "id": "01K5ST45SJJQDQ75QYYW6WDX84",
-     "name": "Edgar Erice",
      "count": 3
     }
    ],
