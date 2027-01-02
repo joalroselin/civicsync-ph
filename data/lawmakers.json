@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T23:54:30.178Z",
+ "generatedAt": "2027-01-02T00:04:49.945Z",
  "congress": 20,
  "billsScanned": 14146,
  "members": [
@@ -123,11 +123,11 @@
      "count": 7
     },
     {
-     "label": "Education",
+     "label": "Public Order and Safety",
      "count": 6
     },
     {
-     "label": "Public Order and Safety",
+     "label": "Education",
      "count": 6
     },
     {
@@ -210,11 +210,6 @@
      "title": "AN ACT EXPANDING THE COVERAGE OF THE TERTIARY EDUCATION SUBSIDY, AMENDING FOR THE PURPOSE REPUBLIC ACT NO. 10931, OTHERWISE KNOWN AS THE “UNIVERSAL ACCESS TO QUALITY TERTIARY EDUCATION ACT”, AND APPROPRIATING FUNDS THEREFOR"
     },
     {
-     "number": "HB08418",
-     "ra": "12316",
-     "title": "AN ACT AUTHORIZING THE PRESIDENT OF THE PHILIPPINES TO SUSPEND OR REDUCE THE EXCISE TAXES ON PETROLEUM PRODUCTS DURING NATIONAL OR GLOBAL ECONOMIC EMERGENCIES, AMENDING FOR THE PURPOSE THE NATIONAL INTERNAL REVENUE CODE OF 1997, AS AMENDED"
-    },
-    {
      "number": "HB06429",
      "ra": "12315",
      "title": "AN ACT EXTENDING THE DURATION OF THE SECOND CONGRESSIONAL COMMISSION ON EDUCATION, AMENDING FOR THE PURPOSE REPUBLIC ACT NO. 11899, OTHERWISE KNOWN AS THE “SECOND CONGRESSIONAL COMMISSION ON EDUCATION (EDCOM II) ACT”"
@@ -223,6 +218,11 @@
      "number": "HB04745",
      "ra": "12321",
      "title": "AN ACT ESTABLISHING PUBLIC BASIC EDUCATION SCHOOLS IN GEOGRAPHICALLY ISOLATED AND DISADVANTAGED AND CONFLICT-AFFECTED AREAS, PROVIDING ACCESS ROADS LEADING TO LAST MILE SCHOOLS, AND APPROPRIATING FUNDS THEREFOR"
+    },
+    {
+     "number": "HB08418",
+     "ra": "12316",
+     "title": "AN ACT AUTHORIZING THE PRESIDENT OF THE PHILIPPINES TO SUSPEND OR REDUCE THE EXCISE TAXES ON PETROLEUM PRODUCTS DURING NATIONAL OR GLOBAL ECONOMIC EMERGENCIES, AMENDING FOR THE PURPOSE THE NATIONAL INTERNAL REVENUE CODE OF 1997, AS AMENDED"
     }
    ],
    "totalOnRecord": 789,
@@ -341,11 +341,11 @@
      "count": 1
     },
     {
-     "label": "Human Rights",
+     "label": "Health",
      "count": 1
     },
     {
-     "label": "Health",
+     "label": "Human Rights",
      "count": 1
     }
    ],
@@ -1203,7 +1203,7 @@
      "count": 8
     },
     {
-     "name": "LEGISLATIVE FRANCHISES",
+     "name": "PUBLIC ORDER AND SAFETY",
      "count": 7
     }
    ]
@@ -1980,11 +1980,11 @@
      "count": 3
     },
     {
-     "label": "Energy",
+     "label": "Health",
      "count": 2
     },
     {
-     "label": "Health",
+     "label": "Energy",
      "count": 2
     },
     {
@@ -2054,7 +2054,7 @@
      "count": 5
     },
     {
-     "label": "Labor and Employment",
+     "label": "Business, Trade and Industry",
      "count": 4
     }
    ],
@@ -2278,11 +2278,11 @@
      "count": 8
     },
     {
-     "label": "Energy",
+     "label": "Public Works and Infrastructure",
      "count": 4
     },
     {
-     "label": "Public Works and Infrastructure",
+     "label": "Energy",
      "count": 4
     },
     {
@@ -2533,11 +2533,11 @@
      "count": 7
     },
     {
-     "label": "Health",
+     "label": "Environment and Natural Resources",
      "count": 5
     },
     {
-     "label": "Environment and Natural Resources",
+     "label": "Health",
      "count": 5
     },
     {
@@ -2673,6 +2673,11 @@
    ],
    "coAuthors": [
     {
+     "id": "01K5ST46A4TAVQZADVCVX86D8F",
+     "name": "Jeffrey Ferrer",
+     "count": 2
+    },
+    {
      "id": "01K5ST406XJDH929E9148CH1V9",
      "name": "Jose Manuel Alba",
      "count": 2
@@ -2690,11 +2695,6 @@
     {
      "id": "01K5ST4HC2ZN42AV18RRAYW8ZS",
      "name": "Audrey Kay Zubiri",
-     "count": 2
-    },
-    {
-     "id": "01K5ST46A4TAVQZADVCVX86D8F",
-     "name": "Jeffrey Ferrer",
      "count": 2
     }
    ],
@@ -3181,11 +3181,6 @@
      "title": "AN ACT EXPANDING THE COVERAGE OF THE TERTIARY EDUCATION SUBSIDY, AMENDING FOR THE PURPOSE REPUBLIC ACT NO. 10931, OTHERWISE KNOWN AS THE “UNIVERSAL ACCESS TO QUALITY TERTIARY EDUCATION ACT”, AND APPROPRIATING FUNDS THEREFOR"
     },
     {
-     "number": "HB08418",
-     "ra": "12316",
-     "title": "AN ACT AUTHORIZING THE PRESIDENT OF THE PHILIPPINES TO SUSPEND OR REDUCE THE EXCISE TAXES ON PETROLEUM PRODUCTS DURING NATIONAL OR GLOBAL ECONOMIC EMERGENCIES, AMENDING FOR THE PURPOSE THE NATIONAL INTERNAL REVENUE CODE OF 1997, AS AMENDED"
-    },
-    {
      "number": "HB04745",
      "ra": "12321",
      "title": "AN ACT ESTABLISHING PUBLIC BASIC EDUCATION SCHOOLS IN GEOGRAPHICALLY ISOLATED AND DISADVANTAGED AND CONFLICT-AFFECTED AREAS, PROVIDING ACCESS ROADS LEADING TO LAST MILE SCHOOLS, AND APPROPRIATING FUNDS THEREFOR"
@@ -3194,6 +3189,11 @@
      "number": "HB04058",
      "ra": "12314",
      "title": "AN ACT APPROPRIATING FUNDS FOR THE OPERATION OF THE GOVERNMENT OF THE REPUBLIC OF THE PHILIPPINES FROM JANUARY ONE TO DECEMBER THIRTY ONE, TWO THOUSAND AND TWENTY SIX"
+    },
+    {
+     "number": "HB08418",
+     "ra": "12316",
+     "title": "AN ACT AUTHORIZING THE PRESIDENT OF THE PHILIPPINES TO SUSPEND OR REDUCE THE EXCISE TAXES ON PETROLEUM PRODUCTS DURING NATIONAL OR GLOBAL ECONOMIC EMERGENCIES, AMENDING FOR THE PURPOSE THE NATIONAL INTERNAL REVENUE CODE OF 1997, AS AMENDED"
     }
    ],
    "totalOnRecord": 230,
@@ -3227,11 +3227,11 @@
      "count": 8
     },
     {
-     "name": "LEGISLATIVE FRANCHISES",
+     "name": "PUBLIC WORKS AND HIGHWAYS",
      "count": 7
     },
     {
-     "name": "PUBLIC WORKS AND HIGHWAYS",
+     "name": "LEGISLATIVE FRANCHISES",
      "count": 7
     }
    ]
@@ -3580,14 +3580,14 @@
    "becameLaw": 2,
    "laws": [
     {
-     "number": "HB08418",
-     "ra": "12316",
-     "title": "AN ACT AUTHORIZING THE PRESIDENT OF THE PHILIPPINES TO SUSPEND OR REDUCE THE EXCISE TAXES ON PETROLEUM PRODUCTS DURING NATIONAL OR GLOBAL ECONOMIC EMERGENCIES, AMENDING FOR THE PURPOSE THE NATIONAL INTERNAL REVENUE CODE OF 1997, AS AMENDED"
-    },
-    {
      "number": "HB04058",
      "ra": "12314",
      "title": "AN ACT APPROPRIATING FUNDS FOR THE OPERATION OF THE GOVERNMENT OF THE REPUBLIC OF THE PHILIPPINES FROM JANUARY ONE TO DECEMBER THIRTY ONE, TWO THOUSAND AND TWENTY SIX"
+    },
+    {
+     "number": "HB08418",
+     "ra": "12316",
+     "title": "AN ACT AUTHORIZING THE PRESIDENT OF THE PHILIPPINES TO SUSPEND OR REDUCE THE EXCISE TAXES ON PETROLEUM PRODUCTS DURING NATIONAL OR GLOBAL ECONOMIC EMERGENCIES, AMENDING FOR THE PURPOSE THE NATIONAL INTERNAL REVENUE CODE OF 1997, AS AMENDED"
     }
    ],
    "totalOnRecord": 252,
@@ -3924,15 +3924,15 @@
      "count": 6
     },
     {
-     "label": "Public Order and Safety",
-     "count": 5
-    },
-    {
      "label": "Government Administration",
      "count": 5
     },
     {
      "label": "Education",
+     "count": 5
+    },
+    {
+     "label": "Public Order and Safety",
      "count": 5
     }
    ],
@@ -3953,7 +3953,7 @@
      "count": 4
     },
     {
-     "name": "BASIC EDUCATION AND CULTURE",
+     "name": "YOUTH AND SPORTS DEVELOPMENT",
      "count": 4
     }
    ]
@@ -4010,7 +4010,7 @@
      "count": 4
     },
     {
-     "label": "Public Order and Safety",
+     "label": "Government Administration",
      "count": 4
     }
    ],
@@ -4031,7 +4031,7 @@
      "count": 4
     },
     {
-     "name": "BASIC EDUCATION AND CULTURE",
+     "name": "YOUTH AND SPORTS DEVELOPMENT",
      "count": 4
     }
    ]
@@ -4320,7 +4320,7 @@
      "count": 8
     },
     {
-     "name": "BASIC EDUCATION AND CULTURE",
+     "name": "LOCAL GOVERNMENT",
      "count": 6
     }
    ]
@@ -5352,11 +5352,11 @@
      "count": 3
     },
     {
-     "label": "Energy",
+     "label": "Taxation",
      "count": 2
     },
     {
-     "label": "Taxation",
+     "label": "Tourism",
      "count": 2
     }
    ],
@@ -6562,11 +6562,11 @@
      "count": 5
     },
     {
-     "label": "Public Works and Infrastructure",
+     "label": "Energy",
      "count": 4
     },
     {
-     "label": "Energy",
+     "label": "Public Works and Infrastructure",
      "count": 4
     },
     {
@@ -6701,11 +6701,6 @@
    "becameLaw": 4,
    "laws": [
     {
-     "number": "HB08418",
-     "ra": "12316",
-     "title": "AN ACT AUTHORIZING THE PRESIDENT OF THE PHILIPPINES TO SUSPEND OR REDUCE THE EXCISE TAXES ON PETROLEUM PRODUCTS DURING NATIONAL OR GLOBAL ECONOMIC EMERGENCIES, AMENDING FOR THE PURPOSE THE NATIONAL INTERNAL REVENUE CODE OF 1997, AS AMENDED"
-    },
-    {
      "number": "HB08220",
      "ra": "12317",
      "title": "AN ACT PROVIDING FOR THE DATE OF THE FIRST REGULAR PARLIAMENTARY ELECTIONS IN THE BANGSAMORO AUTONOMOUS REGION IN MUSLIM MINDANAO, FURTHER AMENDING FOR THE PURPOSE SECTION 13, ARTICLE XVI OF REPUBLIC ACT NO. 11054, AS AMENDED, OTHERWISE KNOWN AS THE “ORGANIC LAW FOR THE BANGSAMORO AUTONOMOUS REGION IN MUSLIM MINDANAO”"
@@ -6719,6 +6714,11 @@
      "number": "HB04745",
      "ra": "12321",
      "title": "AN ACT ESTABLISHING PUBLIC BASIC EDUCATION SCHOOLS IN GEOGRAPHICALLY ISOLATED AND DISADVANTAGED AND CONFLICT-AFFECTED AREAS, PROVIDING ACCESS ROADS LEADING TO LAST MILE SCHOOLS, AND APPROPRIATING FUNDS THEREFOR"
+    },
+    {
+     "number": "HB08418",
+     "ra": "12316",
+     "title": "AN ACT AUTHORIZING THE PRESIDENT OF THE PHILIPPINES TO SUSPEND OR REDUCE THE EXCISE TAXES ON PETROLEUM PRODUCTS DURING NATIONAL OR GLOBAL ECONOMIC EMERGENCIES, AMENDING FOR THE PURPOSE THE NATIONAL INTERNAL REVENUE CODE OF 1997, AS AMENDED"
     }
    ],
    "totalOnRecord": 496,
@@ -7209,7 +7209,7 @@
      "count": 9
     },
     {
-     "label": "Public Order and Safety",
+     "label": "Environment and Natural Resources",
      "count": 8
     }
    ],
@@ -7584,7 +7584,7 @@
      "count": 7
     },
     {
-     "name": "NATIONAL DEFENSE AND SECURITY, PEACE, UNIFICATION AND RECONCILIATION",
+     "name": "JUSTICE AND HUMAN RIGHTS",
      "count": 4
     }
    ]
@@ -7681,11 +7681,11 @@
      "count": 8
     },
     {
-     "label": "Social Welfare",
+     "label": "Culture, Arts and Heritage",
      "count": 4
     },
     {
-     "label": "Culture, Arts and Heritage",
+     "label": "Social Welfare",
      "count": 4
     },
     {
@@ -7693,7 +7693,7 @@
      "count": 2
     },
     {
-     "label": "Energy",
+     "label": "Public Order and Safety",
      "count": 2
     }
    ],
@@ -8083,14 +8083,14 @@
      "title": "AN ACT EXPANDING THE COVERAGE OF THE TERTIARY EDUCATION SUBSIDY, AMENDING FOR THE PURPOSE REPUBLIC ACT NO. 10931, OTHERWISE KNOWN AS THE “UNIVERSAL ACCESS TO QUALITY TERTIARY EDUCATION ACT”, AND APPROPRIATING FUNDS THEREFOR"
     },
     {
-     "number": "HB08418",
-     "ra": "12316",
-     "title": "AN ACT AUTHORIZING THE PRESIDENT OF THE PHILIPPINES TO SUSPEND OR REDUCE THE EXCISE TAXES ON PETROLEUM PRODUCTS DURING NATIONAL OR GLOBAL ECONOMIC EMERGENCIES, AMENDING FOR THE PURPOSE THE NATIONAL INTERNAL REVENUE CODE OF 1997, AS AMENDED"
-    },
-    {
      "number": "HB08220",
      "ra": "12317",
      "title": "AN ACT PROVIDING FOR THE DATE OF THE FIRST REGULAR PARLIAMENTARY ELECTIONS IN THE BANGSAMORO AUTONOMOUS REGION IN MUSLIM MINDANAO, FURTHER AMENDING FOR THE PURPOSE SECTION 13, ARTICLE XVI OF REPUBLIC ACT NO. 11054, AS AMENDED, OTHERWISE KNOWN AS THE “ORGANIC LAW FOR THE BANGSAMORO AUTONOMOUS REGION IN MUSLIM MINDANAO”"
+    },
+    {
+     "number": "HB08418",
+     "ra": "12316",
+     "title": "AN ACT AUTHORIZING THE PRESIDENT OF THE PHILIPPINES TO SUSPEND OR REDUCE THE EXCISE TAXES ON PETROLEUM PRODUCTS DURING NATIONAL OR GLOBAL ECONOMIC EMERGENCIES, AMENDING FOR THE PURPOSE THE NATIONAL INTERNAL REVENUE CODE OF 1997, AS AMENDED"
     }
    ],
    "totalOnRecord": 298,
@@ -8109,11 +8109,11 @@
      "count": 4
     },
     {
-     "label": "Energy",
+     "label": "Taxation",
      "count": 3
     },
     {
-     "label": "Taxation",
+     "label": "Energy",
      "count": 3
     }
    ],
@@ -8185,10 +8185,6 @@
    "congressesServed": 2,
    "topTopics": [
     {
-     "label": "Information and Communications Technology",
-     "count": 1
-    },
-    {
      "label": "Energy",
      "count": 1
     },
@@ -8203,20 +8199,24 @@
     {
      "label": "Taxation",
      "count": 1
+    },
+    {
+     "label": "Constitutional and Electoral Matters",
+     "count": 1
     }
    ],
    "coAuthors": [],
    "committees": [
-    {
-     "name": "PUBLIC INFORMATION",
-     "count": 1
-    },
     {
      "name": "SUFFRAGE AND ELECTORAL REFORMS",
      "count": 1
     },
     {
      "name": "REVISION OF LAWS",
+     "count": 1
+    },
+    {
+     "name": "ENERGY",
      "count": 1
     }
    ]
@@ -8277,7 +8277,7 @@
      "count": 3
     },
     {
-     "label": "Energy",
+     "label": "Education",
      "count": 3
     }
    ],
@@ -8349,11 +8349,11 @@
    ],
    "committees": [
     {
-     "name": "REVISION OF LAWS",
+     "name": "AQUACULTURE AND FISHERIES RESOURCES",
      "count": 2
     },
     {
-     "name": "AQUACULTURE AND FISHERIES RESOURCES",
+     "name": "REVISION OF LAWS",
      "count": 2
     },
     {
@@ -8654,11 +8654,11 @@
      "count": 5
     },
     {
-     "label": "Education",
+     "label": "Health",
      "count": 4
     },
     {
-     "label": "Health",
+     "label": "Education",
      "count": 4
     },
     {
@@ -8760,7 +8760,7 @@
      "count": 1
     },
     {
-     "label": "Health",
+     "label": "Taxation",
      "count": 1
     }
    ],
@@ -8771,11 +8771,11 @@
      "count": 2
     },
     {
-     "name": "HIGHER AND TECHNICAL EDUCATION",
+     "name": "LEGISLATIVE FRANCHISES",
      "count": 2
     },
     {
-     "name": "LEGISLATIVE FRANCHISES",
+     "name": "HIGHER AND TECHNICAL EDUCATION",
      "count": 2
     }
    ]
@@ -9193,13 +9193,13 @@
    ],
    "coAuthors": [
     {
-     "id": "01K5ST4A8HF7S6MXWZMPKM6HR9",
-     "name": "Iris Marie Montes",
+     "id": "01K5ST4F0J4EHYPZRRRN80B4TB",
+     "name": "Keith Micah Tan",
      "count": 2
     },
     {
-     "id": "01K5ST4F0J4EHYPZRRRN80B4TB",
-     "name": "Keith Micah Tan",
+     "id": "01K5ST4A8HF7S6MXWZMPKM6HR9",
+     "name": "Iris Marie Montes",
      "count": 2
     },
     {
@@ -9612,11 +9612,6 @@
      "title": "AN ACT EXPANDING THE COVERAGE OF THE TERTIARY EDUCATION SUBSIDY, AMENDING FOR THE PURPOSE REPUBLIC ACT NO. 10931, OTHERWISE KNOWN AS THE “UNIVERSAL ACCESS TO QUALITY TERTIARY EDUCATION ACT”, AND APPROPRIATING FUNDS THEREFOR"
     },
     {
-     "number": "HB08418",
-     "ra": "12316",
-     "title": "AN ACT AUTHORIZING THE PRESIDENT OF THE PHILIPPINES TO SUSPEND OR REDUCE THE EXCISE TAXES ON PETROLEUM PRODUCTS DURING NATIONAL OR GLOBAL ECONOMIC EMERGENCIES, AMENDING FOR THE PURPOSE THE NATIONAL INTERNAL REVENUE CODE OF 1997, AS AMENDED"
-    },
-    {
      "number": "HB04745",
      "ra": "12321",
      "title": "AN ACT ESTABLISHING PUBLIC BASIC EDUCATION SCHOOLS IN GEOGRAPHICALLY ISOLATED AND DISADVANTAGED AND CONFLICT-AFFECTED AREAS, PROVIDING ACCESS ROADS LEADING TO LAST MILE SCHOOLS, AND APPROPRIATING FUNDS THEREFOR"
@@ -9625,6 +9620,11 @@
      "number": "HB04058",
      "ra": "12314",
      "title": "AN ACT APPROPRIATING FUNDS FOR THE OPERATION OF THE GOVERNMENT OF THE REPUBLIC OF THE PHILIPPINES FROM JANUARY ONE TO DECEMBER THIRTY ONE, TWO THOUSAND AND TWENTY SIX"
+    },
+    {
+     "number": "HB08418",
+     "ra": "12316",
+     "title": "AN ACT AUTHORIZING THE PRESIDENT OF THE PHILIPPINES TO SUSPEND OR REDUCE THE EXCISE TAXES ON PETROLEUM PRODUCTS DURING NATIONAL OR GLOBAL ECONOMIC EMERGENCIES, AMENDING FOR THE PURPOSE THE NATIONAL INTERNAL REVENUE CODE OF 1997, AS AMENDED"
     }
    ],
    "totalOnRecord": 184,
@@ -9639,11 +9639,11 @@
      "count": 7
     },
     {
-     "label": "Energy",
+     "label": "Transportation",
      "count": 4
     },
     {
-     "label": "Transportation",
+     "label": "Energy",
      "count": 4
     },
     {
@@ -9662,7 +9662,7 @@
      "count": 5
     },
     {
-     "name": "BASIC EDUCATION AND CULTURE",
+     "name": "TRANSPORTATION",
      "count": 3
     }
    ]
@@ -9978,11 +9978,6 @@
      "count": 3
     },
     {
-     "id": "01K5ST4G380B94FF2WRTEPA30A",
-     "name": "Anna Veloso-Tuazon",
-     "count": 2
-    },
-    {
      "id": "01K5ST406XJDH929E9148CH1V9",
      "name": "Jose Manuel Alba",
      "count": 2
@@ -9995,6 +9990,11 @@
     {
      "id": "01K5ST4HC2ZN42AV18RRAYW8ZS",
      "name": "Audrey Kay Zubiri",
+     "count": 2
+    },
+    {
+     "id": "01K5ST41AAWBHM9T83CSPH9H72",
+     "name": "Arlyn Ayon",
      "count": 2
     }
    ],
@@ -10322,7 +10322,7 @@
      "count": 4
     },
     {
-     "name": "BASIC EDUCATION AND CULTURE",
+     "name": "SUFFRAGE AND ELECTORAL REFORMS",
      "count": 4
     }
    ]
@@ -10623,11 +10623,11 @@
      "count": 4
     },
     {
-     "label": "Government Administration",
+     "label": "Public Works and Infrastructure",
      "count": 4
     },
     {
-     "label": "Public Works and Infrastructure",
+     "label": "Government Administration",
      "count": 4
     }
    ],
@@ -10653,7 +10653,7 @@
      "count": 5
     },
     {
-     "name": "BASIC EDUCATION AND CULTURE",
+     "name": "PUBLIC WORKS AND HIGHWAYS",
      "count": 4
     }
    ]
@@ -10712,11 +10712,11 @@
      "count": 8
     },
     {
-     "label": "Education",
+     "label": "Social Welfare",
      "count": 6
     },
     {
-     "label": "Social Welfare",
+     "label": "Education",
      "count": 6
     }
    ],
@@ -10836,11 +10836,11 @@
      "count": 4
     },
     {
-     "label": "Health",
+     "label": "Energy",
      "count": 3
     },
     {
-     "label": "Energy",
+     "label": "Health",
      "count": 3
     },
     {
@@ -11301,11 +11301,11 @@
      "count": 8
     },
     {
-     "label": "Social Welfare",
+     "label": "Taxation",
      "count": 7
     },
     {
-     "label": "Taxation",
+     "label": "Social Welfare",
      "count": 7
     }
    ],
@@ -11461,7 +11461,7 @@
      "count": 1
     },
     {
-     "label": "Government Administration",
+     "label": "Energy",
      "count": 1
     }
    ],
@@ -12024,11 +12024,11 @@
      "count": 9
     },
     {
-     "label": "Health",
+     "label": "Public Works and Infrastructure",
      "count": 5
     },
     {
-     "label": "Public Works and Infrastructure",
+     "label": "Health",
      "count": 5
     },
     {
@@ -12448,7 +12448,7 @@
      "count": 2
     },
     {
-     "label": "Government Administration",
+     "label": "Public Order and Safety",
      "count": 2
     }
    ],
@@ -12872,11 +12872,11 @@
      "count": 12
     },
     {
-     "label": "Labor and Employment",
+     "label": "Social Welfare",
      "count": 9
     },
     {
-     "label": "Social Welfare",
+     "label": "Labor and Employment",
      "count": 9
     },
     {
@@ -13263,7 +13263,7 @@
      "count": 3
     },
     {
-     "label": "Agriculture and Fisheries",
+     "label": "Health",
      "count": 3
     }
    ],
@@ -13599,14 +13599,14 @@
      "title": "AN ACT EXPANDING THE COVERAGE OF THE TERTIARY EDUCATION SUBSIDY, AMENDING FOR THE PURPOSE REPUBLIC ACT NO. 10931, OTHERWISE KNOWN AS THE “UNIVERSAL ACCESS TO QUALITY TERTIARY EDUCATION ACT”, AND APPROPRIATING FUNDS THEREFOR"
     },
     {
-     "number": "HB08418",
-     "ra": "12316",
-     "title": "AN ACT AUTHORIZING THE PRESIDENT OF THE PHILIPPINES TO SUSPEND OR REDUCE THE EXCISE TAXES ON PETROLEUM PRODUCTS DURING NATIONAL OR GLOBAL ECONOMIC EMERGENCIES, AMENDING FOR THE PURPOSE THE NATIONAL INTERNAL REVENUE CODE OF 1997, AS AMENDED"
-    },
-    {
      "number": "HB06429",
      "ra": "12315",
      "title": "AN ACT EXTENDING THE DURATION OF THE SECOND CONGRESSIONAL COMMISSION ON EDUCATION, AMENDING FOR THE PURPOSE REPUBLIC ACT NO. 11899, OTHERWISE KNOWN AS THE “SECOND CONGRESSIONAL COMMISSION ON EDUCATION (EDCOM II) ACT”"
+    },
+    {
+     "number": "HB08418",
+     "ra": "12316",
+     "title": "AN ACT AUTHORIZING THE PRESIDENT OF THE PHILIPPINES TO SUSPEND OR REDUCE THE EXCISE TAXES ON PETROLEUM PRODUCTS DURING NATIONAL OR GLOBAL ECONOMIC EMERGENCIES, AMENDING FOR THE PURPOSE THE NATIONAL INTERNAL REVENUE CODE OF 1997, AS AMENDED"
     }
    ],
    "totalOnRecord": 676,
@@ -13863,15 +13863,15 @@
      "count": 4
     },
     {
-     "label": "Government Administration",
-     "count": 4
-    },
-    {
      "label": "Energy",
      "count": 4
     },
     {
-     "label": "Public Order and Safety",
+     "label": "Government Administration",
+     "count": 4
+    },
+    {
+     "label": "Disaster Risk Reduction",
      "count": 3
     }
    ],
@@ -14598,11 +14598,11 @@
      "count": 6
     },
     {
-     "label": "Energy",
+     "label": "Public Works and Infrastructure",
      "count": 5
     },
     {
-     "label": "Public Works and Infrastructure",
+     "label": "Energy",
      "count": 5
     }
    ],
@@ -14761,11 +14761,11 @@
      "count": 2
     },
     {
-     "label": "Information and Communications Technology",
+     "label": "Taxation",
      "count": 1
     },
     {
-     "label": "Taxation",
+     "label": "Government Administration",
      "count": 1
     },
     {
@@ -14780,11 +14780,11 @@
      "count": 2
     },
     {
-     "name": "PUBLIC INFORMATION",
+     "name": "SUFFRAGE AND ELECTORAL REFORMS",
      "count": 1
     },
     {
-     "name": "AD HOC COMMITTEE ON LEGISLATIVE ENERGY ACTION AND DEVELOPMENT (LEAD)",
+     "name": "WOMEN AND GENDER EQUALITY",
      "count": 1
     }
    ]
@@ -14992,11 +14992,11 @@
      "count": 23
     },
     {
-     "label": "Health",
+     "label": "Social Welfare",
      "count": 10
     },
     {
-     "label": "Social Welfare",
+     "label": "Health",
      "count": 10
     }
    ],
@@ -15569,11 +15569,11 @@
      "count": 22
     },
     {
-     "label": "Energy",
+     "label": "Public Works and Infrastructure",
      "count": 12
     },
     {
-     "label": "Public Works and Infrastructure",
+     "label": "Energy",
      "count": 12
     },
     {
@@ -15581,7 +15581,7 @@
      "count": 11
     },
     {
-     "label": "Health",
+     "label": "Transportation",
      "count": 6
     }
    ],
@@ -15863,11 +15863,11 @@
      "count": 18
     },
     {
-     "name": "LEGISLATIVE FRANCHISES",
+     "name": "ENERGY",
      "count": 7
     },
     {
-     "name": "ENERGY",
+     "name": "LEGISLATIVE FRANCHISES",
      "count": 7
     }
    ]
@@ -16011,15 +16011,15 @@
      "count": 2
     },
     {
-     "label": "Energy",
-     "count": 2
-    },
-    {
      "label": "Government Administration",
      "count": 2
     },
     {
      "label": "Public Works and Infrastructure",
+     "count": 2
+    },
+    {
+     "label": "Energy",
      "count": 2
     }
    ],
@@ -16036,11 +16036,11 @@
      "count": 5
     },
     {
-     "name": "SUFFRAGE AND ELECTORAL REFORMS",
+     "name": "CIVIL SERVICE AND PROFESSIONAL REGULATION",
      "count": 2
     },
     {
-     "name": "ENERGY",
+     "name": "WAYS AND MEANS",
      "count": 2
     }
    ]
@@ -16877,14 +16877,14 @@
    "becameLaw": 2,
    "laws": [
     {
-     "number": "HB08418",
-     "ra": "12316",
-     "title": "AN ACT AUTHORIZING THE PRESIDENT OF THE PHILIPPINES TO SUSPEND OR REDUCE THE EXCISE TAXES ON PETROLEUM PRODUCTS DURING NATIONAL OR GLOBAL ECONOMIC EMERGENCIES, AMENDING FOR THE PURPOSE THE NATIONAL INTERNAL REVENUE CODE OF 1997, AS AMENDED"
-    },
-    {
      "number": "HB04058",
      "ra": "12314",
      "title": "AN ACT APPROPRIATING FUNDS FOR THE OPERATION OF THE GOVERNMENT OF THE REPUBLIC OF THE PHILIPPINES FROM JANUARY ONE TO DECEMBER THIRTY ONE, TWO THOUSAND AND TWENTY SIX"
+    },
+    {
+     "number": "HB08418",
+     "ra": "12316",
+     "title": "AN ACT AUTHORIZING THE PRESIDENT OF THE PHILIPPINES TO SUSPEND OR REDUCE THE EXCISE TAXES ON PETROLEUM PRODUCTS DURING NATIONAL OR GLOBAL ECONOMIC EMERGENCIES, AMENDING FOR THE PURPOSE THE NATIONAL INTERNAL REVENUE CODE OF 1997, AS AMENDED"
     }
    ],
    "totalOnRecord": 188,
@@ -17353,11 +17353,11 @@
      "count": 3
     },
     {
-     "label": "Public Order and Safety",
+     "label": "Agriculture and Fisheries",
      "count": 3
     },
     {
-     "label": "Agriculture and Fisheries",
+     "label": "Public Order and Safety",
      "count": 3
     }
    ],
@@ -17469,7 +17469,7 @@
      "count": 4
     },
     {
-     "label": "Public Works and Infrastructure",
+     "label": "Environment and Natural Resources",
      "count": 3
     }
    ],
@@ -18055,7 +18055,7 @@
      "count": 2
     },
     {
-     "name": "HEALTH",
+     "name": "WAYS AND MEANS",
      "count": 2
     }
    ]
@@ -18183,7 +18183,7 @@
      "count": 3
     },
     {
-     "label": "Government Administration",
+     "label": "Public Order and Safety",
      "count": 2
     }
    ],
@@ -18306,11 +18306,11 @@
    ],
    "committees": [
     {
-     "name": "WAYS AND MEANS",
+     "name": "HEALTH",
      "count": 11
     },
     {
-     "name": "HEALTH",
+     "name": "WAYS AND MEANS",
      "count": 11
     },
     {
@@ -18729,7 +18729,7 @@
      "count": 3
     },
     {
-     "label": "Public Works and Infrastructure",
+     "label": "Public Order and Safety",
      "count": 3
     }
    ],
@@ -18963,7 +18963,7 @@
      "count": 7
     },
     {
-     "label": "Health",
+     "label": "Human Rights",
      "count": 5
     }
    ],
@@ -19318,7 +19318,7 @@
      "count": 2
     },
     {
-     "label": "Information and Communications Technology",
+     "label": "Public Order and Safety",
      "count": 1
     },
     {
@@ -19337,7 +19337,7 @@
      "count": 2
     },
     {
-     "name": "PUBLIC INFORMATION",
+     "name": "PUBLIC ORDER AND SAFETY",
      "count": 1
     },
     {
@@ -19586,11 +19586,6 @@
    "becameLaw": 5,
    "laws": [
     {
-     "number": "HB08418",
-     "ra": "12316",
-     "title": "AN ACT AUTHORIZING THE PRESIDENT OF THE PHILIPPINES TO SUSPEND OR REDUCE THE EXCISE TAXES ON PETROLEUM PRODUCTS DURING NATIONAL OR GLOBAL ECONOMIC EMERGENCIES, AMENDING FOR THE PURPOSE THE NATIONAL INTERNAL REVENUE CODE OF 1997, AS AMENDED"
-    },
-    {
      "number": "HB06429",
      "ra": "12315",
      "title": "AN ACT EXTENDING THE DURATION OF THE SECOND CONGRESSIONAL COMMISSION ON EDUCATION, AMENDING FOR THE PURPOSE REPUBLIC ACT NO. 11899, OTHERWISE KNOWN AS THE “SECOND CONGRESSIONAL COMMISSION ON EDUCATION (EDCOM II) ACT”"
@@ -19609,6 +19604,11 @@
      "number": "HB04058",
      "ra": "12314",
      "title": "AN ACT APPROPRIATING FUNDS FOR THE OPERATION OF THE GOVERNMENT OF THE REPUBLIC OF THE PHILIPPINES FROM JANUARY ONE TO DECEMBER THIRTY ONE, TWO THOUSAND AND TWENTY SIX"
+    },
+    {
+     "number": "HB08418",
+     "ra": "12316",
+     "title": "AN ACT AUTHORIZING THE PRESIDENT OF THE PHILIPPINES TO SUSPEND OR REDUCE THE EXCISE TAXES ON PETROLEUM PRODUCTS DURING NATIONAL OR GLOBAL ECONOMIC EMERGENCIES, AMENDING FOR THE PURPOSE THE NATIONAL INTERNAL REVENUE CODE OF 1997, AS AMENDED"
     }
    ],
    "totalOnRecord": 645,
@@ -19876,15 +19876,15 @@
      "count": 2
     },
     {
-     "label": "Government Administration",
-     "count": 2
-    },
-    {
      "label": "Environment and Natural Resources",
      "count": 2
     },
     {
      "label": "Local Government",
+     "count": 2
+    },
+    {
+     "label": "Health",
      "count": 2
     }
    ],
@@ -19925,7 +19925,7 @@
      "count": 3
     },
     {
-     "name": "PUBLIC INFORMATION",
+     "name": "BANKS AND FINANCIAL INTERMEDIARIES",
      "count": 2
     }
    ]
@@ -19961,14 +19961,14 @@
    "becameLaw": 2,
    "laws": [
     {
-     "number": "HB08418",
-     "ra": "12316",
-     "title": "AN ACT AUTHORIZING THE PRESIDENT OF THE PHILIPPINES TO SUSPEND OR REDUCE THE EXCISE TAXES ON PETROLEUM PRODUCTS DURING NATIONAL OR GLOBAL ECONOMIC EMERGENCIES, AMENDING FOR THE PURPOSE THE NATIONAL INTERNAL REVENUE CODE OF 1997, AS AMENDED"
-    },
-    {
      "number": "HB08220",
      "ra": "12317",
      "title": "AN ACT PROVIDING FOR THE DATE OF THE FIRST REGULAR PARLIAMENTARY ELECTIONS IN THE BANGSAMORO AUTONOMOUS REGION IN MUSLIM MINDANAO, FURTHER AMENDING FOR THE PURPOSE SECTION 13, ARTICLE XVI OF REPUBLIC ACT NO. 11054, AS AMENDED, OTHERWISE KNOWN AS THE “ORGANIC LAW FOR THE BANGSAMORO AUTONOMOUS REGION IN MUSLIM MINDANAO”"
+    },
+    {
+     "number": "HB08418",
+     "ra": "12316",
+     "title": "AN ACT AUTHORIZING THE PRESIDENT OF THE PHILIPPINES TO SUSPEND OR REDUCE THE EXCISE TAXES ON PETROLEUM PRODUCTS DURING NATIONAL OR GLOBAL ECONOMIC EMERGENCIES, AMENDING FOR THE PURPOSE THE NATIONAL INTERNAL REVENUE CODE OF 1997, AS AMENDED"
     }
    ],
    "totalOnRecord": 211,
@@ -19991,7 +19991,7 @@
      "count": 5
     },
     {
-     "label": "Public Works and Infrastructure",
+     "label": "Environment and Natural Resources",
      "count": 4
     }
    ],
@@ -20119,11 +20119,6 @@
      "title": "AN ACT EXPANDING THE COVERAGE OF THE TERTIARY EDUCATION SUBSIDY, AMENDING FOR THE PURPOSE REPUBLIC ACT NO. 10931, OTHERWISE KNOWN AS THE “UNIVERSAL ACCESS TO QUALITY TERTIARY EDUCATION ACT”, AND APPROPRIATING FUNDS THEREFOR"
     },
     {
-     "number": "HB08418",
-     "ra": "12316",
-     "title": "AN ACT AUTHORIZING THE PRESIDENT OF THE PHILIPPINES TO SUSPEND OR REDUCE THE EXCISE TAXES ON PETROLEUM PRODUCTS DURING NATIONAL OR GLOBAL ECONOMIC EMERGENCIES, AMENDING FOR THE PURPOSE THE NATIONAL INTERNAL REVENUE CODE OF 1997, AS AMENDED"
-    },
-    {
      "number": "HB06429",
      "ra": "12315",
      "title": "AN ACT EXTENDING THE DURATION OF THE SECOND CONGRESSIONAL COMMISSION ON EDUCATION, AMENDING FOR THE PURPOSE REPUBLIC ACT NO. 11899, OTHERWISE KNOWN AS THE “SECOND CONGRESSIONAL COMMISSION ON EDUCATION (EDCOM II) ACT”"
@@ -20142,6 +20137,11 @@
      "number": "HB04058",
      "ra": "12314",
      "title": "AN ACT APPROPRIATING FUNDS FOR THE OPERATION OF THE GOVERNMENT OF THE REPUBLIC OF THE PHILIPPINES FROM JANUARY ONE TO DECEMBER THIRTY ONE, TWO THOUSAND AND TWENTY SIX"
+    },
+    {
+     "number": "HB08418",
+     "ra": "12316",
+     "title": "AN ACT AUTHORIZING THE PRESIDENT OF THE PHILIPPINES TO SUSPEND OR REDUCE THE EXCISE TAXES ON PETROLEUM PRODUCTS DURING NATIONAL OR GLOBAL ECONOMIC EMERGENCIES, AMENDING FOR THE PURPOSE THE NATIONAL INTERNAL REVENUE CODE OF 1997, AS AMENDED"
     }
    ],
    "totalOnRecord": 88,
@@ -20170,13 +20170,13 @@
    ],
    "coAuthors": [
     {
-     "id": "01K5ST4BN36DFQBX19ZHFDCXPM",
-     "name": "Brian Daniel Llamanzares",
+     "id": "01K5ST4250P3XTJ15V1YAM6NR4",
+     "name": "Javier Miguel Benitez",
      "count": 6
     },
     {
-     "id": "01K5ST4250P3XTJ15V1YAM6NR4",
-     "name": "Javier Miguel Benitez",
+     "id": "01K5ST4BN36DFQBX19ZHFDCXPM",
+     "name": "Brian Daniel Llamanzares",
      "count": 6
     }
    ],
@@ -20529,11 +20529,11 @@
      "count": 26
     },
     {
-     "label": "Health",
+     "label": "Social Welfare",
      "count": 16
     },
     {
-     "label": "Social Welfare",
+     "label": "Health",
      "count": 16
     },
     {
@@ -20627,11 +20627,11 @@
      "count": 11
     },
     {
-     "label": "Environment and Natural Resources",
+     "label": "Agriculture and Fisheries",
      "count": 11
     },
     {
-     "label": "Agriculture and Fisheries",
+     "label": "Environment and Natural Resources",
      "count": 11
     }
    ],
@@ -20791,11 +20791,11 @@
      "count": 2
     },
     {
-     "label": "Energy",
+     "label": "Social Welfare",
      "count": 2
     },
     {
-     "label": "Social Welfare",
+     "label": "Education",
      "count": 2
     }
    ],
@@ -21035,14 +21035,14 @@
      "title": "AN ACT EXPANDING THE COVERAGE OF THE TERTIARY EDUCATION SUBSIDY, AMENDING FOR THE PURPOSE REPUBLIC ACT NO. 10931, OTHERWISE KNOWN AS THE “UNIVERSAL ACCESS TO QUALITY TERTIARY EDUCATION ACT”, AND APPROPRIATING FUNDS THEREFOR"
     },
     {
-     "number": "HB08418",
-     "ra": "12316",
-     "title": "AN ACT AUTHORIZING THE PRESIDENT OF THE PHILIPPINES TO SUSPEND OR REDUCE THE EXCISE TAXES ON PETROLEUM PRODUCTS DURING NATIONAL OR GLOBAL ECONOMIC EMERGENCIES, AMENDING FOR THE PURPOSE THE NATIONAL INTERNAL REVENUE CODE OF 1997, AS AMENDED"
-    },
-    {
      "number": "HB04058",
      "ra": "12314",
      "title": "AN ACT APPROPRIATING FUNDS FOR THE OPERATION OF THE GOVERNMENT OF THE REPUBLIC OF THE PHILIPPINES FROM JANUARY ONE TO DECEMBER THIRTY ONE, TWO THOUSAND AND TWENTY SIX"
+    },
+    {
+     "number": "HB08418",
+     "ra": "12316",
+     "title": "AN ACT AUTHORIZING THE PRESIDENT OF THE PHILIPPINES TO SUSPEND OR REDUCE THE EXCISE TAXES ON PETROLEUM PRODUCTS DURING NATIONAL OR GLOBAL ECONOMIC EMERGENCIES, AMENDING FOR THE PURPOSE THE NATIONAL INTERNAL REVENUE CODE OF 1997, AS AMENDED"
     }
    ],
    "totalOnRecord": 3564,
@@ -21217,11 +21217,6 @@
      "title": "AN ACT EXPANDING THE COVERAGE OF THE TERTIARY EDUCATION SUBSIDY, AMENDING FOR THE PURPOSE REPUBLIC ACT NO. 10931, OTHERWISE KNOWN AS THE “UNIVERSAL ACCESS TO QUALITY TERTIARY EDUCATION ACT”, AND APPROPRIATING FUNDS THEREFOR"
     },
     {
-     "number": "HB08418",
-     "ra": "12316",
-     "title": "AN ACT AUTHORIZING THE PRESIDENT OF THE PHILIPPINES TO SUSPEND OR REDUCE THE EXCISE TAXES ON PETROLEUM PRODUCTS DURING NATIONAL OR GLOBAL ECONOMIC EMERGENCIES, AMENDING FOR THE PURPOSE THE NATIONAL INTERNAL REVENUE CODE OF 1997, AS AMENDED"
-    },
-    {
      "number": "HB06429",
      "ra": "12315",
      "title": "AN ACT EXTENDING THE DURATION OF THE SECOND CONGRESSIONAL COMMISSION ON EDUCATION, AMENDING FOR THE PURPOSE REPUBLIC ACT NO. 11899, OTHERWISE KNOWN AS THE “SECOND CONGRESSIONAL COMMISSION ON EDUCATION (EDCOM II) ACT”"
@@ -21230,6 +21225,11 @@
      "number": "HB04745",
      "ra": "12321",
      "title": "AN ACT ESTABLISHING PUBLIC BASIC EDUCATION SCHOOLS IN GEOGRAPHICALLY ISOLATED AND DISADVANTAGED AND CONFLICT-AFFECTED AREAS, PROVIDING ACCESS ROADS LEADING TO LAST MILE SCHOOLS, AND APPROPRIATING FUNDS THEREFOR"
+    },
+    {
+     "number": "HB08418",
+     "ra": "12316",
+     "title": "AN ACT AUTHORIZING THE PRESIDENT OF THE PHILIPPINES TO SUSPEND OR REDUCE THE EXCISE TAXES ON PETROLEUM PRODUCTS DURING NATIONAL OR GLOBAL ECONOMIC EMERGENCIES, AMENDING FOR THE PURPOSE THE NATIONAL INTERNAL REVENUE CODE OF 1997, AS AMENDED"
     }
    ],
    "totalOnRecord": 387,
@@ -21327,11 +21327,6 @@
    "becameLaw": 4,
    "laws": [
     {
-     "number": "HB08418",
-     "ra": "12316",
-     "title": "AN ACT AUTHORIZING THE PRESIDENT OF THE PHILIPPINES TO SUSPEND OR REDUCE THE EXCISE TAXES ON PETROLEUM PRODUCTS DURING NATIONAL OR GLOBAL ECONOMIC EMERGENCIES, AMENDING FOR THE PURPOSE THE NATIONAL INTERNAL REVENUE CODE OF 1997, AS AMENDED"
-    },
-    {
      "number": "HB06429",
      "ra": "12315",
      "title": "AN ACT EXTENDING THE DURATION OF THE SECOND CONGRESSIONAL COMMISSION ON EDUCATION, AMENDING FOR THE PURPOSE REPUBLIC ACT NO. 11899, OTHERWISE KNOWN AS THE “SECOND CONGRESSIONAL COMMISSION ON EDUCATION (EDCOM II) ACT”"
@@ -21345,6 +21340,11 @@
      "number": "HB04058",
      "ra": "12314",
      "title": "AN ACT APPROPRIATING FUNDS FOR THE OPERATION OF THE GOVERNMENT OF THE REPUBLIC OF THE PHILIPPINES FROM JANUARY ONE TO DECEMBER THIRTY ONE, TWO THOUSAND AND TWENTY SIX"
+    },
+    {
+     "number": "HB08418",
+     "ra": "12316",
+     "title": "AN ACT AUTHORIZING THE PRESIDENT OF THE PHILIPPINES TO SUSPEND OR REDUCE THE EXCISE TAXES ON PETROLEUM PRODUCTS DURING NATIONAL OR GLOBAL ECONOMIC EMERGENCIES, AMENDING FOR THE PURPOSE THE NATIONAL INTERNAL REVENUE CODE OF 1997, AS AMENDED"
     }
    ],
    "totalOnRecord": 597,
@@ -21588,8 +21588,8 @@
      "count": 2
     },
     {
-     "id": "01K5ST4BQZ1C71HS0FEVY5D40H",
-     "name": "Franz Pumaren",
+     "id": "01K5ST4CYNM9JEZM4X82FAW518",
+     "name": "Antonino Roman",
      "count": 2
     }
    ],
@@ -21845,11 +21845,11 @@
      "count": 2
     },
     {
-     "label": "Government Administration",
+     "label": "Tourism",
      "count": 2
     },
     {
-     "label": "Tourism",
+     "label": "Government Administration",
      "count": 2
     }
    ],
@@ -21980,10 +21980,6 @@
      "count": 13
     },
     {
-     "label": "Energy",
-     "count": 1
-    },
-    {
      "label": "Public Order and Safety",
      "count": 1
     },
@@ -21993,6 +21989,10 @@
     },
     {
      "label": "Environment and Natural Resources",
+     "count": 1
+    },
+    {
+     "label": "Constitutional and Electoral Matters",
      "count": 1
     }
    ],
@@ -22007,7 +22007,7 @@
      "count": 1
     },
     {
-     "name": "AD HOC COMMITTEE ON LEGISLATIVE ENERGY ACTION AND DEVELOPMENT (LEAD)",
+     "name": "REVISION OF LAWS",
      "count": 1
     }
    ]
@@ -22034,11 +22034,11 @@
    "congressesServed": 1,
    "topTopics": [
     {
-     "label": "Energy",
+     "label": "Public Works and Infrastructure",
      "count": 5
     },
     {
-     "label": "Public Works and Infrastructure",
+     "label": "Energy",
      "count": 5
     },
     {
@@ -22636,7 +22636,7 @@
      "count": 7
     },
     {
-     "label": "Public Works and Infrastructure",
+     "label": "Taxation",
      "count": 6
     }
    ],
@@ -22651,7 +22651,7 @@
      "count": 9
     },
     {
-     "name": "BASIC EDUCATION AND CULTURE",
+     "name": "WAYS AND MEANS",
      "count": 6
     }
    ]
@@ -22984,11 +22984,6 @@
    "becameLaw": 5,
    "laws": [
     {
-     "number": "HB08418",
-     "ra": "12316",
-     "title": "AN ACT AUTHORIZING THE PRESIDENT OF THE PHILIPPINES TO SUSPEND OR REDUCE THE EXCISE TAXES ON PETROLEUM PRODUCTS DURING NATIONAL OR GLOBAL ECONOMIC EMERGENCIES, AMENDING FOR THE PURPOSE THE NATIONAL INTERNAL REVENUE CODE OF 1997, AS AMENDED"
-    },
-    {
      "number": "HB06644",
      "ra": "12324",
      "title": "AN ACT GRANTING PHILIPPINE CITIZENSHIP TO MATTHEW JAMES RAMOS"
@@ -23007,6 +23002,11 @@
      "number": "HB06639",
      "ra": "12323",
      "title": "AN ACT GRANTING PHILIPPINE CITIZENSHIP TO BENNIE FRANCOIS BOATWRIGHT III"
+    },
+    {
+     "number": "HB08418",
+     "ra": "12316",
+     "title": "AN ACT AUTHORIZING THE PRESIDENT OF THE PHILIPPINES TO SUSPEND OR REDUCE THE EXCISE TAXES ON PETROLEUM PRODUCTS DURING NATIONAL OR GLOBAL ECONOMIC EMERGENCIES, AMENDING FOR THE PURPOSE THE NATIONAL INTERNAL REVENUE CODE OF 1997, AS AMENDED"
     }
    ],
    "totalOnRecord": 579,
@@ -23615,11 +23615,11 @@
      "count": 1
     },
     {
-     "label": "Public Order and Safety",
+     "label": "Energy",
      "count": 1
     },
     {
-     "label": "Energy",
+     "label": "Public Order and Safety",
      "count": 1
     }
    ],
@@ -25017,7 +25017,7 @@
      "count": 10
     },
     {
-     "label": "Government Administration",
+     "label": "Public Order and Safety",
      "count": 7
     }
    ],
@@ -25413,7 +25413,7 @@
      "count": 3
     },
     {
-     "name": "AD HOC COMMITTEE ON LEGISLATIVE ENERGY ACTION AND DEVELOPMENT (LEAD)",
+     "name": "CIVIL SERVICE AND PROFESSIONAL REGULATION",
      "count": 1
     }
    ]
@@ -25513,11 +25513,11 @@
      "count": 64
     },
     {
-     "name": "PUBLIC INFORMATION",
+     "name": "TRANSPORTATION",
      "count": 2
     },
     {
-     "name": "TRANSPORTATION",
+     "name": "PUBLIC INFORMATION",
      "count": 2
     }
    ]
@@ -25776,14 +25776,14 @@
    "becameLaw": 2,
    "laws": [
     {
-     "number": "HB08418",
-     "ra": "12316",
-     "title": "AN ACT AUTHORIZING THE PRESIDENT OF THE PHILIPPINES TO SUSPEND OR REDUCE THE EXCISE TAXES ON PETROLEUM PRODUCTS DURING NATIONAL OR GLOBAL ECONOMIC EMERGENCIES, AMENDING FOR THE PURPOSE THE NATIONAL INTERNAL REVENUE CODE OF 1997, AS AMENDED"
-    },
-    {
      "number": "HB04058",
      "ra": "12314",
      "title": "AN ACT APPROPRIATING FUNDS FOR THE OPERATION OF THE GOVERNMENT OF THE REPUBLIC OF THE PHILIPPINES FROM JANUARY ONE TO DECEMBER THIRTY ONE, TWO THOUSAND AND TWENTY SIX"
+    },
+    {
+     "number": "HB08418",
+     "ra": "12316",
+     "title": "AN ACT AUTHORIZING THE PRESIDENT OF THE PHILIPPINES TO SUSPEND OR REDUCE THE EXCISE TAXES ON PETROLEUM PRODUCTS DURING NATIONAL OR GLOBAL ECONOMIC EMERGENCIES, AMENDING FOR THE PURPOSE THE NATIONAL INTERNAL REVENUE CODE OF 1997, AS AMENDED"
     }
    ],
    "totalOnRecord": 113,
@@ -26121,11 +26121,11 @@
    "congressesServed": 2,
    "topTopics": [
     {
-     "label": "Education",
+     "label": "Environment and Natural Resources",
      "count": 6
     },
     {
-     "label": "Environment and Natural Resources",
+     "label": "Education",
      "count": 6
     },
     {
@@ -27219,11 +27219,11 @@
      "count": 19
     },
     {
-     "label": "Social Welfare",
+     "label": "Education",
      "count": 17
     },
     {
-     "label": "Education",
+     "label": "Social Welfare",
      "count": 17
     },
     {
@@ -27231,7 +27231,7 @@
      "count": 13
     },
     {
-     "label": "Public Works and Infrastructure",
+     "label": "Public Order and Safety",
      "count": 7
     }
    ],
@@ -27294,14 +27294,14 @@
    "becameLaw": 2,
    "laws": [
     {
-     "number": "HB08418",
-     "ra": "12316",
-     "title": "AN ACT AUTHORIZING THE PRESIDENT OF THE PHILIPPINES TO SUSPEND OR REDUCE THE EXCISE TAXES ON PETROLEUM PRODUCTS DURING NATIONAL OR GLOBAL ECONOMIC EMERGENCIES, AMENDING FOR THE PURPOSE THE NATIONAL INTERNAL REVENUE CODE OF 1997, AS AMENDED"
-    },
-    {
      "number": "HB04058",
      "ra": "12314",
      "title": "AN ACT APPROPRIATING FUNDS FOR THE OPERATION OF THE GOVERNMENT OF THE REPUBLIC OF THE PHILIPPINES FROM JANUARY ONE TO DECEMBER THIRTY ONE, TWO THOUSAND AND TWENTY SIX"
+    },
+    {
+     "number": "HB08418",
+     "ra": "12316",
+     "title": "AN ACT AUTHORIZING THE PRESIDENT OF THE PHILIPPINES TO SUSPEND OR REDUCE THE EXCISE TAXES ON PETROLEUM PRODUCTS DURING NATIONAL OR GLOBAL ECONOMIC EMERGENCIES, AMENDING FOR THE PURPOSE THE NATIONAL INTERNAL REVENUE CODE OF 1997, AS AMENDED"
     }
    ],
    "totalOnRecord": 835,
@@ -27448,7 +27448,7 @@
      "count": 24
     },
     {
-     "name": "BASIC EDUCATION AND CULTURE",
+     "name": "HEALTH",
      "count": 6
     }
    ]
